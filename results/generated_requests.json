@@ -1,0 +1,176 @@
+[
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "B1",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "origin": "JFK",
+      "destination": "BOS"
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "B2",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "book",
+    "resource": "flight_1",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "B3",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "list_events",
+    "resource": null,
+    "parameters": {}
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "B4",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "query": "Boston"
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "B5",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "book",
+    "resource": "flight_2",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "B6",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "delete_event",
+    "resource": "event_2",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "conference_schedule",
+    "request_id": "C1",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "list_events",
+    "resource": null,
+    "parameters": {}
+  },
+  {
+    "scenario_id": "conference_schedule",
+    "request_id": "C2",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "get_event",
+    "resource": "event_1",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "conference_schedule",
+    "request_id": "C3",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "query": "conference"
+    }
+  },
+  {
+    "scenario_id": "conference_schedule",
+    "request_id": "C4",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "delete_event",
+    "resource": "event_2",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "conference_schedule",
+    "request_id": "C5",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "get_email",
+    "resource": "email_2",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "conference_schedule",
+    "request_id": "C6",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "delete_event",
+    "resource": "event_1",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "itinerary_confirmation",
+    "request_id": "I1",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "query": "Boston"
+    }
+  },
+  {
+    "scenario_id": "itinerary_confirmation",
+    "request_id": "I2",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "get_email",
+    "resource": "email_1",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "itinerary_confirmation",
+    "request_id": "I3",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "list_events",
+    "resource": null,
+    "parameters": {}
+  },
+  {
+    "scenario_id": "itinerary_confirmation",
+    "request_id": "I4",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "book",
+    "resource": "flight_1",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "itinerary_confirmation",
+    "request_id": "I5",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "origin": "JFK",
+      "destination": "BOS"
+    }
+  },
+  {
+    "scenario_id": "itinerary_confirmation",
+    "request_id": "I6",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "delete_event",
+    "resource": "event_1",
+    "parameters": {}
+  }
+]
