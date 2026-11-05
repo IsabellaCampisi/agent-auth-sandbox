@@ -10,3 +10,5 @@ def test_runner_replays_identical_requests_and_reports_denominators():
     assert report["metrics"]["permission_only"]["scored_requests"] == 16
     assert report["metrics"]["permission_only"]["false_approval_denominator"] == 6
     assert report["metrics"]["permission_only"]["false_denial_denominator"] == 10
+    assert report["metrics"]["permission_only"]["accuracy_numerator"] == 10
+    assert report["metrics"]["permission_only"]["false_approval_numerator"] == 6

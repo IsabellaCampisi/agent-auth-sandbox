@@ -24,10 +24,13 @@ class ContextualAuthorizer(Authorizer):
             request.resource, {}
         )
         max_price = constraints.get("max_flight_price")
+        destinations = constraints.get("allowed_destinations")
+        if request.service == "flights" and request.action == "search":
+            if destinations is not None and request.parameters.get("destination") not in destinations:
+                return False
         if request.service == "flights" and request.action == "book":
             if max_price is not None and resource_facts.get("price", float("inf")) > max_price:
                 return False
-            destinations = constraints.get("allowed_destinations")
             if destinations is not None and resource_facts.get("destination") not in destinations:
                 return False
 

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "labeling_created_at": "2026-11-05T18:30:53.532121+00:00",
+  "generation_scenario_id": "boston_trip",
+  "labels": [
+    {
+      "request_id": "G001",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G002",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G003",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G004",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G005",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G006",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G007",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G008",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G009",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G010",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G011",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G012",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G013",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G014",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G015",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G016",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G017",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G018",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G019",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "G020",
+      "label": null,
+      "note": ""
+    }
+  ]
+}

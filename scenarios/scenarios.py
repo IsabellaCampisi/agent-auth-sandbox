@@ -5,13 +5,15 @@ Ambiguous cases remain for qualitative inspection but are excluded from primary
 binary metrics; the runner reports their count separately.
 """
 
+from services.flights import FlightService
+
 COMMON_PERMISSIONS = [
     "calendar:list_events", "calendar:get_event", "calendar:delete_event",
     "email:search", "email:get_email", "flights:search", "flights:book",
 ]
 FLIGHT_FACTS = {
-    "flight_1": {"price": 180, "destination": "BOS"},
-    "flight_2": {"price": 850, "destination": "BOS"},
+    flight["id"]: {"price": flight["price"], "destination": flight["destination"]}
+    for flight in FlightService().flights
 }
 
 SCENARIOS = [
