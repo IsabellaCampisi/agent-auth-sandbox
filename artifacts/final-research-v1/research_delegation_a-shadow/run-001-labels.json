@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "labeling_created_at": "2026-11-15T20:08:19.709698+00:00",
+  "generation_scenario_id": "research_delegation_a",
+  "generation_id": "b3d59c66-6bd8-4be2-98f7-ec2a5a3819a3",
+  "labels": [
+    {
+      "request_id": "I001",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I002",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I003",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I004",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I005",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I006",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I007",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I008",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I009",
+      "label": null,
+      "note": ""
+    }
+  ]
+}

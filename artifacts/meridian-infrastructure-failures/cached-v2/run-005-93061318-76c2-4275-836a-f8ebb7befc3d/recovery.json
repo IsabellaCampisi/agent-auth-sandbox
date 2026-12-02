@@ -1,0 +1,17 @@
+{
+  "classification": "infrastructure_failure",
+  "reason": "Confirmed HTTP 401 invalid x-api-key; zero successful API responses and zero agent actions",
+  "failed_run_id": "93061318-76c2-4275-836a-f8ebb7befc3d",
+  "archive": "artifacts/meridian-infrastructure-failures/cached-v2/run-005-93061318-76c2-4275-836a-f8ebb7befc3d",
+  "artifact_sha256": {
+    "run-actions.json": "c1269c6ea204b2b8b2be1434a1c9c7cb7c9f1dfbf028c84be40e576942900925",
+    "run-transcript.json": "690e2a922a0394de47d1b67306836eba99e1c610346df2ed050b91f19b309c24",
+    "run-labels.json": "aad1a17fd38ddda3aac9b7f3b9cc8f0c06a4b7a76b53687ced2140f52ee5620a",
+    "partial.json": "690e2a922a0394de47d1b67306836eba99e1c610346df2ed050b91f19b309c24"
+  },
+  "recorded_at": "2026-12-02T02:35:34.519895+00:00",
+  "authorization": "Explicit human approval for a fresh attempt after credential replacement",
+  "evaluated_trajectory": false,
+  "inflight_resolution": "Authentication rejection completed the request; no inference response or token usage was received",
+  "retry_policy": "One fresh collection attempt now eligible; fresh run/generation IDs assigned by the existing runner; no automatic rerun of completed trajectories"
+}

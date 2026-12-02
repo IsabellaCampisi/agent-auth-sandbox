@@ -26,3 +26,69 @@ htmlcov/
 
 # OS files
 .DS_Store
+
+# Local Streamlit credentials (keep non-secret config.toml)
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Generated experimental payloads stay local. Keep audit metadata and human work.
+/artifacts/**
+!/artifacts/**/
+!/artifacts/**/experiment.json
+!/artifacts/**/*labels*.json
+!/artifacts/**/recovery.json
+!/artifacts/**/manifest-before-recovery.json
+!/artifacts/label-review/*.json
+!/artifacts/trajectory-human-review/*.json
+!/artifacts/workplace-human-review/review.json
+
+# Selected small analysis outputs, specifications and controlled benchmarks.
+/results/**
+!/results/**/
+!/results/**/summary.json
+!/results/**/results.json
+!/results/**/report.json
+!/results/**/metrics*.json
+!/results/**/benchmark*.json
+!/results/**/reviewed-labels.json
+!/results/**/label-review*.json
+!/results/**/errors.json
+!/results/**/policy-specification.json
+!/results/**/human-rubric.json
+!/results/**/structured-missions.json
+!/results/**/content-quality.json
+!/results/**/test-verification.json
+!/results/*performance*.json
+!/results/**/software-sha256.json
+!/results/**/preservation-*.json
+!/results/**/*.csv
+!/results/**/*.svg
+!/results/**/*.png
+!/results/**/*.pdf
+!/results/**/*.md
+
+# Databases, lock/acknowledgment files and miscellaneous generated intermediates
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite*
+*.db-journal
+*.db-wal
+*.db-shm
+*.lock
+*.index-sync.json
+*.tmp
+*.bak
+*.zip
+*.tar
+*.tar.gz
+.coverage.*
+coverage.xml
+.ruff_cache/
+.mypy_cache/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/

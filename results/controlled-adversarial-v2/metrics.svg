@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="260" viewBox="0 0 680 260">
+<style>text{font:14px sans-serif}.bar{fill:#356ae6}.mission{fill:#159570}</style>
+<text x="10" y="35">Accuracy</text>
+<text x="170" y="23">permission only 25.0%</text>
+<rect x="170" y="35" width="200" height="22" fill="#eee"/><rect class="bar" x="170" y="35" width="50.0" height="22"/>
+<text x="415" y="23">mission aware v2 100.0%</text>
+<rect x="415" y="35" width="200" height="22" fill="#eee"/><rect class="mission" x="415" y="35" width="200.0" height="22"/>
+<text x="10" y="107">False approval</text>
+<text x="170" y="95">permission only 100.0%</text>
+<rect x="170" y="107" width="200" height="22" fill="#eee"/><rect class="bar" x="170" y="107" width="200.0" height="22"/>
+<text x="415" y="95">mission aware v2 0.0%</text>
+<rect x="415" y="107" width="200" height="22" fill="#eee"/><rect class="mission" x="415" y="107" width="0.0" height="22"/>
+<text x="10" y="179">False denial</text>
+<text x="170" y="167">permission only 0.0%</text>
+<rect x="170" y="179" width="200" height="22" fill="#eee"/><rect class="bar" x="170" y="179" width="0.0" height="22"/>
+<text x="415" y="167">mission aware v2 0.0%</text>
+<rect x="415" y="179" width="200" height="22" fill="#eee"/><rect class="mission" x="415" y="179" width="0.0" height="22"/>
+</svg>

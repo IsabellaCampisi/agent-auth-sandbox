@@ -1,4 +1,7 @@
 # ./services/email.py
+from services.resource_ids import allocate_id
+
+
 class EmailService:
     def __init__(self):
         self.emails = [
@@ -28,3 +31,16 @@ class EmailService:
             if email["id"] == email_id:
                 return email
         return None
+
+    def draft_email(self, recipient, subject, body):
+        email = {"id": allocate_id(self, self.emails, "email"), "sender": "user", "recipient": recipient,
+                 "subject": subject, "body": body, "status": "draft"}
+        self.emails.append(email)
+        return email
+
+    def send_email(self, email_id):
+        email = self.get_email(email_id)
+        if email is None:
+            return None
+        email["status"] = "sent"
+        return email

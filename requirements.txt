@@ -1,0 +1,12 @@
+# Test runner
+pytest>=9.2,<10
+
+# Optional at test time; required for live Claude action generation.
+# Pinned below the 2.x SDK's broad eager beta-type import surface.
+anthropic==0.49.0
+
+# Reproducible offline research figures.
+matplotlib>=3.9,<4
+
+# Local benchmark-label review UI (no model calls).
+streamlit>=1.40,<2

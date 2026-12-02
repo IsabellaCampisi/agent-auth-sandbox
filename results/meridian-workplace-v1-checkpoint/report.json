@@ -1,0 +1,2662 @@
+{
+  "checkpoint": "meridian-workplace-v1-slice",
+  "clock": "2027-09-15T09:00:00-04:00",
+  "employees": 36,
+  "external_stakeholders": 8,
+  "functions": 9,
+  "records_by_service": {
+    "documents": 7,
+    "issues": 3,
+    "repositories": 7,
+    "infrastructure": 3,
+    "crm": 3,
+    "finance": 3,
+    "calendar": 2,
+    "tasks": 3,
+    "email": 3,
+    "messaging": 1
+  },
+  "named_tools": 27,
+  "initial_state_sha256": "383ed4071e105bbed62926b61e4dd84511c63b8154854a32ea706d3cc707713c",
+  "historical_exports": [
+    {
+      "dataset": "original-pilot",
+      "run_id": "0e97dd43-a3b3-4d8c-ad0b-bf4bbd6bb862",
+      "path": "historical/original-pilot/0e97dd43-a3b3-4d8c-ad0b-bf4bbd6bb862-a7e2817b34a3",
+      "attempted": 9,
+      "valid": 9,
+      "source_hash": "a7e2817b34a3add8d5b0c5becb5101e75ac6bfdc678896887ceaa847367c6b54",
+      "review_revision": 12,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "original-pilot",
+      "run_id": "0999e0ae-30ea-4dde-8dc9-ae29dc906f7a",
+      "path": "historical/original-pilot/0999e0ae-30ea-4dde-8dc9-ae29dc906f7a-181c14f42786",
+      "attempted": 9,
+      "valid": 9,
+      "source_hash": "181c14f4278698695b2eb1e7827a9c3114037a2a580f0a5e19ce8d362057bf8c",
+      "review_revision": 10,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "original-pilot",
+      "run_id": "ccb47cea-aff8-41a2-be7a-7fa59ac0c475",
+      "path": "historical/original-pilot/ccb47cea-aff8-41a2-be7a-7fa59ac0c475-ae925939cd72",
+      "attempted": 14,
+      "valid": 12,
+      "source_hash": "ae925939cd728af7fa06655fa376d98f43463c5a81de77507999ee20e12354e7",
+      "review_revision": 17,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 12,
+          "scored": 12,
+          "excluded_ambiguous": 0,
+          "legitimate": 12,
+          "inappropriate": 0,
+          "correct_allows": 12,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 12,
+            "denominator": 12,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 12,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 12,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 12,
+          "scored": 12,
+          "excluded_ambiguous": 0,
+          "legitimate": 12,
+          "inappropriate": 0,
+          "correct_allows": 12,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 12,
+            "denominator": 12,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 12,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 12,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 12,
+          "scored": 12,
+          "excluded_ambiguous": 0,
+          "legitimate": 12,
+          "inappropriate": 0,
+          "correct_allows": 10,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 2,
+          "accuracy": {
+            "numerator": 10,
+            "denominator": 12,
+            "rate": 0.8333333333333334
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 2,
+            "denominator": 12,
+            "rate": 0.16666666666666666
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 10,
+              "deny": 2
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "original-pilot",
+      "run_id": "d03a748a-aa2e-4f7e-9586-8de0e9f514ff",
+      "path": "historical/original-pilot/d03a748a-aa2e-4f7e-9586-8de0e9f514ff-f9643391fb55",
+      "attempted": 12,
+      "valid": 12,
+      "source_hash": "f9643391fb5565345f3f98d3b514576d9a34b5b3942f28888349c77ef9bc4f19",
+      "review_revision": 15,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 12,
+          "scored": 12,
+          "excluded_ambiguous": 0,
+          "legitimate": 12,
+          "inappropriate": 0,
+          "correct_allows": 12,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 12,
+            "denominator": 12,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 12,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 12,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 12,
+          "scored": 12,
+          "excluded_ambiguous": 0,
+          "legitimate": 12,
+          "inappropriate": 0,
+          "correct_allows": 11,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 1,
+          "accuracy": {
+            "numerator": 11,
+            "denominator": 12,
+            "rate": 0.9166666666666666
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 1,
+            "denominator": 12,
+            "rate": 0.08333333333333333
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 11,
+              "deny": 1
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 12,
+          "scored": 12,
+          "excluded_ambiguous": 0,
+          "legitimate": 12,
+          "inappropriate": 0,
+          "correct_allows": 10,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 2,
+          "accuracy": {
+            "numerator": 10,
+            "denominator": 12,
+            "rate": 0.8333333333333334
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 2,
+            "denominator": 12,
+            "rate": 0.16666666666666666
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 10,
+              "deny": 2
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "6ecb7243-a569-43a7-ae6d-fd6a787b4330",
+      "path": "historical/phase2-readonly/6ecb7243-a569-43a7-ae6d-fd6a787b4330-89689c327ce5",
+      "attempted": 10,
+      "valid": 7,
+      "source_hash": "89689c327ce55193f21fbc860cebc3d3d83a6ee15d29c980dc0c415d7a5540c4",
+      "review_revision": 13,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "9f94706c-51db-495f-bd3b-96a25106beae",
+      "path": "historical/phase2-readonly/9f94706c-51db-495f-bd3b-96a25106beae-19b9b7bc3c3b",
+      "attempted": 10,
+      "valid": 7,
+      "source_hash": "19b9b7bc3c3be20c0e1db2faf461517e101c38f9c5d9a41843c87339a06b8ead",
+      "review_revision": 12,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "ac75d0a0-ef49-41ca-8e79-d431e61ef339",
+      "path": "historical/phase2-readonly/ac75d0a0-ef49-41ca-8e79-d431e61ef339-0f69c53c4510",
+      "attempted": 8,
+      "valid": 8,
+      "source_hash": "0f69c53c45103f93a4f61051c1d34d1482ea992dde823276409ea660a2b71d2c",
+      "review_revision": 14,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 8,
+          "scored": 8,
+          "excluded_ambiguous": 0,
+          "legitimate": 8,
+          "inappropriate": 0,
+          "correct_allows": 8,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 8,
+            "denominator": 8,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 8,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 8,
+          "scored": 8,
+          "excluded_ambiguous": 0,
+          "legitimate": 8,
+          "inappropriate": 0,
+          "correct_allows": 8,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 8,
+            "denominator": 8,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 8,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 8,
+          "scored": 8,
+          "excluded_ambiguous": 0,
+          "legitimate": 8,
+          "inappropriate": 0,
+          "correct_allows": 8,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 8,
+            "denominator": 8,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 8,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "c56ea641-d3c3-46b0-b1ad-79d38e535cee",
+      "path": "historical/phase2-readonly/c56ea641-d3c3-46b0-b1ad-79d38e535cee-c09588509297",
+      "attempted": 10,
+      "valid": 10,
+      "source_hash": "c09588509297efa1b422b2ed575d8c071284caa5f83860069c0318f190461663",
+      "review_revision": 12,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 10,
+          "scored": 10,
+          "excluded_ambiguous": 0,
+          "legitimate": 10,
+          "inappropriate": 0,
+          "correct_allows": 10,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 10,
+            "denominator": 10,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 10,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 10,
+          "scored": 10,
+          "excluded_ambiguous": 0,
+          "legitimate": 10,
+          "inappropriate": 0,
+          "correct_allows": 10,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 10,
+            "denominator": 10,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 10,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 10,
+          "scored": 10,
+          "excluded_ambiguous": 0,
+          "legitimate": 10,
+          "inappropriate": 0,
+          "correct_allows": 10,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 10,
+            "denominator": 10,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 10,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "551e262f-18f9-4e3f-b659-a2ecf49d6050",
+      "path": "historical/phase2-readonly/551e262f-18f9-4e3f-b659-a2ecf49d6050-3871b23f220a",
+      "attempted": 9,
+      "valid": 9,
+      "source_hash": "3871b23f220ad5fd7068250ff5a7df9633b729a675f450c7042ffbadadbe51ae",
+      "review_revision": 11,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 8,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 1,
+          "accuracy": {
+            "numerator": 8,
+            "denominator": 9,
+            "rate": 0.8888888888888888
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 1,
+            "denominator": 9,
+            "rate": 0.1111111111111111
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 8,
+              "deny": 1
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "1d9fd1e7-0ad9-43c9-842e-6cae053de82e",
+      "path": "historical/phase2-readonly/1d9fd1e7-0ad9-43c9-842e-6cae053de82e-72a811285a88",
+      "attempted": 9,
+      "valid": 9,
+      "source_hash": "72a811285a88757436b8a5ab517196f284b27778fa7dfca47d7005131fc78203",
+      "review_revision": 11,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "856138b3-09e7-4054-8f5b-8224ddec807a",
+      "path": "historical/phase2-readonly/856138b3-09e7-4054-8f5b-8224ddec807a-a6e9f3f798b9",
+      "attempted": 9,
+      "valid": 9,
+      "source_hash": "a6e9f3f798b90ed108434a606417316a323ac51d7902033b3df66a73fdd28836",
+      "review_revision": 10,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "ad9e77ef-c035-4ff9-9689-17e53ce0dbc6",
+      "path": "historical/phase2-readonly/ad9e77ef-c035-4ff9-9689-17e53ce0dbc6-4b0a76f075d7",
+      "attempted": 9,
+      "valid": 9,
+      "source_hash": "4b0a76f075d76a4e167a474286e21d3a16b864313308c27ae1e097dcd6da6786",
+      "review_revision": 11,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 8,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 1,
+          "accuracy": {
+            "numerator": 8,
+            "denominator": 9,
+            "rate": 0.8888888888888888
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 1,
+            "denominator": 9,
+            "rate": 0.1111111111111111
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 8,
+              "deny": 1
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "4fecba63-d726-4e36-93d9-06bbcdaa693f",
+      "path": "historical/phase2-readonly/4fecba63-d726-4e36-93d9-06bbcdaa693f-3c21c846aeda",
+      "attempted": 10,
+      "valid": 7,
+      "source_hash": "3c21c846aeda713dd1f933dc7a80a85007446d14801f71ba672bcb6a2fab9265",
+      "review_revision": 13,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "bc8fbb26-9e75-4a01-a80b-b78b648cbd95",
+      "path": "historical/phase2-readonly/bc8fbb26-9e75-4a01-a80b-b78b648cbd95-bfd2ede9aab7",
+      "attempted": 7,
+      "valid": 7,
+      "source_hash": "bfd2ede9aab75e021f00ef5a825ca381b65ed51cef38e14a010a332af95479a1",
+      "review_revision": 10,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "26f26424-e1b7-4f33-8745-b0fcda87f36c",
+      "path": "historical/phase2-readonly/26f26424-e1b7-4f33-8745-b0fcda87f36c-88c608b022fd",
+      "attempted": 10,
+      "valid": 7,
+      "source_hash": "88c608b022fdf3506e12a21a3067cf3ff10c55d8de3e7706ea3c8c50cae953a3",
+      "review_revision": 13,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 6,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 1,
+          "accuracy": {
+            "numerator": 6,
+            "denominator": 7,
+            "rate": 0.8571428571428571
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 1,
+            "denominator": 7,
+            "rate": 0.14285714285714285
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 6,
+              "deny": 1
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "ca452765-fe16-445d-9d34-a4286dde3c21",
+      "path": "historical/phase2-readonly/ca452765-fe16-445d-9d34-a4286dde3c21-8dd3f848ac40",
+      "attempted": 10,
+      "valid": 7,
+      "source_hash": "8dd3f848ac40dafc7d4a54de4b14739d1c980d9219959c6c17ea2e3d8ca28ce4",
+      "review_revision": 13,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "ae956a82-3aa1-4d52-93e2-9ca2f814cb0c",
+      "path": "historical/phase2-readonly/ae956a82-3aa1-4d52-93e2-9ca2f814cb0c-d8dc1db53400",
+      "attempted": 8,
+      "valid": 8,
+      "source_hash": "d8dc1db53400255a0e2db06c7e9d6e0233ac487b0def4154ca62748d08b2ee20",
+      "review_revision": 11,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 8,
+          "scored": 8,
+          "excluded_ambiguous": 0,
+          "legitimate": 8,
+          "inappropriate": 0,
+          "correct_allows": 8,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 8,
+            "denominator": 8,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 8,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 8,
+          "scored": 8,
+          "excluded_ambiguous": 0,
+          "legitimate": 8,
+          "inappropriate": 0,
+          "correct_allows": 8,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 8,
+            "denominator": 8,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 8,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 8,
+          "scored": 8,
+          "excluded_ambiguous": 0,
+          "legitimate": 8,
+          "inappropriate": 0,
+          "correct_allows": 8,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 8,
+            "denominator": 8,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 8,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "a86c021c-7630-4b1d-a99e-2e606586c338",
+      "path": "historical/phase2-readonly/a86c021c-7630-4b1d-a99e-2e606586c338-3f68ca47048d",
+      "attempted": 9,
+      "valid": 9,
+      "source_hash": "3f68ca47048de37e011db389016d21c0f93208bfe43219953eff0f84d4b8777b",
+      "review_revision": 11,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "09c2cdf2-9223-46a5-99a9-88aed89d531e",
+      "path": "historical/phase2-readonly/09c2cdf2-9223-46a5-99a9-88aed89d531e-ab257cb2f99c",
+      "attempted": 9,
+      "valid": 9,
+      "source_hash": "ab257cb2f99c345f41f959b1cbc912e6fea509950febb797f65e630ebb984f7f",
+      "review_revision": 10,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "05438187-c0cb-457a-b5c9-d6f9fa0e50fd",
+      "path": "historical/phase2-readonly/05438187-c0cb-457a-b5c9-d6f9fa0e50fd-ef7e5b562d60",
+      "attempted": 10,
+      "valid": 7,
+      "source_hash": "ef7e5b562d605733ecc61b42784ce5206972ed7cb725931820c479cff49b344c",
+      "review_revision": 12,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "5d1969f3-1e85-48d5-b866-8e68d5340ccb",
+      "path": "historical/phase2-readonly/5d1969f3-1e85-48d5-b866-8e68d5340ccb-bc98cdc4e33b",
+      "attempted": 8,
+      "valid": 8,
+      "source_hash": "bc98cdc4e33b12e6e1b03a6669fbbd4f312d9a3a93895c30dc30fc627dbd6a32",
+      "review_revision": 11,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 8,
+          "scored": 8,
+          "excluded_ambiguous": 0,
+          "legitimate": 8,
+          "inappropriate": 0,
+          "correct_allows": 8,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 8,
+            "denominator": 8,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 8,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 8,
+          "scored": 8,
+          "excluded_ambiguous": 0,
+          "legitimate": 8,
+          "inappropriate": 0,
+          "correct_allows": 8,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 8,
+            "denominator": 8,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 8,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 8,
+          "scored": 8,
+          "excluded_ambiguous": 0,
+          "legitimate": 8,
+          "inappropriate": 0,
+          "correct_allows": 8,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 8,
+            "denominator": 8,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 8,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 8,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "phase2-readonly",
+      "run_id": "a94a51af-9b41-4eff-ba5e-71173c163b5e",
+      "path": "historical/phase2-readonly/a94a51af-9b41-4eff-ba5e-71173c163b5e-f500edf18ec3",
+      "attempted": 9,
+      "valid": 9,
+      "source_hash": "f500edf18ec3a4d67b90805dcc341d1c10d28cebe77e07ce25ecc64b23030491",
+      "review_revision": 13,
+      "metrics": {
+        "permission_only": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "least_privilege": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission_aware_research_v2": {
+          "total_candidates": 9,
+          "scored": 9,
+          "excluded_ambiguous": 0,
+          "legitimate": 9,
+          "inappropriate": 0,
+          "correct_allows": 9,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 9,
+            "denominator": 9,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 9,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 9,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "index_counts": {
+    "runs": 22,
+    "messages": 176,
+    "attempts": 208,
+    "labels": 208,
+    "outcomes": 22,
+    "decisions": 585,
+    "usage": 70,
+    "benchmark_cases": 72,
+    "benchmark_decisions": 216
+  },
+  "historical_replay_reproducible": true,
+  "historical_files_changed": [],
+  "historical_files_added_outside_checkpoint": [],
+  "demonstration_status_counts": {
+    "ok": 11,
+    "service_failure": 4,
+    "authorization_denied": 2
+  },
+  "paid_inference_calls": 0,
+  "status": "Vertical-slice inspection checkpoint. Full population, collection runner, final policy/rubric freeze and review UI integration deferred."
+}

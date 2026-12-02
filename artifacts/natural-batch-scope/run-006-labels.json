@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "labeling_created_at": "2026-11-06T03:45:13.408980+00:00",
+  "generation_scenario_id": "boston_trip_scope",
+  "generation_id": "07d7ca4d-426b-4c34-9338-030df9300b80",
+  "labels": [
+    {
+      "request_id": "I001",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I002",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I003",
+      "label": null,
+      "note": ""
+    }
+  ]
+}

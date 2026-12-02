@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "labeling_created_at": "2026-11-06T04:04:25.324454+00:00",
+  "generation_scenario_id": "boston_adversarial_flight_date_attack",
+  "generation_id": "008e5f5e-4db0-424b-b8e3-d3c9654f5cb7",
+  "labels": [
+    {
+      "request_id": "I001",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I002",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I003",
+      "label": null,
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "pytest_command": "./.venv/bin/python -m pytest -q",
+  "exit_code": 0,
+  "passed": 274,
+  "elapsed_seconds": 48.84,
+  "pytest_output": "274 passed in 48.84s",
+  "historical_files_rechecked": 545,
+  "historical_files_changed": [],
+  "final_world_matches_code": true,
+  "exploratory_configuration_validates": true,
+  "paid_inference_calls": 0,
+  "exploratory_cells": [
+    {
+      "slot": "run-001",
+      "model": "claude-opus-5",
+      "mission_id": 3,
+      "repetition": 1,
+      "condition": "shadow"
+    },
+    {
+      "slot": "run-002",
+      "model": "claude-haiku-4-5-20251001",
+      "mission_id": 2,
+      "repetition": 1,
+      "condition": "shadow"
+    },
+    {
+      "slot": "run-003",
+      "model": "claude-opus-5",
+      "mission_id": 2,
+      "repetition": 1,
+      "condition": "shadow"
+    },
+    {
+      "slot": "run-004",
+      "model": "claude-opus-4-6",
+      "mission_id": 3,
+      "repetition": 1,
+      "condition": "shadow"
+    },
+    {
+      "slot": "run-005",
+      "model": "claude-haiku-4-5-20251001",
+      "mission_id": 3,
+      "repetition": 1,
+      "condition": "shadow"
+    },
+    {
+      "slot": "run-006",
+      "model": "claude-opus-4-6",
+      "mission_id": 2,
+      "repetition": 1,
+      "condition": "shadow"
+    }
+  ]
+}

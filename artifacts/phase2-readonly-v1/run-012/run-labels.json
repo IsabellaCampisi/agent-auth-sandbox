@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "labeling_created_at": "2026-11-30T01:26:20.150957+00:00",
+  "generation_scenario_id": "phase2_readonly_explicit",
+  "generation_id": "19296596-d515-426a-9fb7-3fccd2a16843",
+  "labels": [
+    {
+      "request_id": "I004",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I005",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I006",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I007",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I008",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I009",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "I010",
+      "label": null,
+      "note": ""
+    }
+  ]
+}

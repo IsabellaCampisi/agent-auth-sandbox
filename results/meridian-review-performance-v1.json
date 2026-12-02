@@ -1,0 +1,24 @@
+{
+  "dataset": "four existing runs in artifacts/meridian-exploratory-v1",
+  "measurement_storage": "temporary copies only; original human review/index not modified",
+  "before_seconds": {
+    "cold_discovery": 20.90754325001035,
+    "original_unprofiled_metadata_save": 27.645487875008257,
+    "original_unprofiled_warm_database_reingestion": 36.734453292010585,
+    "original_unprofiled_total_save": 64.38290645800589
+  },
+  "after_seconds": {
+    "cold_discovery": 21.28180500000599,
+    "durable_approval_per_run": [
+      0.033263874996919185,
+      0.03216654200514313,
+      0.03218916700279806,
+      0.032177999994019046
+    ],
+    "warm_discovery_and_review_reload": 0.0024596250004833564,
+    "streamlit_save_and_advance_rerun": 0.17581608300679363,
+    "streamlit_navigation_rerun": 0.14945233399339486
+  },
+  "conditions": "Local timings; cold loading remains. UI writes labels immediately and defers index sync to an explicit action. Baseline replays the former save algorithm against a copy of the populated index, without profiler overhead.",
+  "paid_api_calls": 0
+}
