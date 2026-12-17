@@ -1,0 +1,28 @@
+This is a frozen export, not a replacement for raw research files. Keep the directory intact.
+Update by rerunning research_export.py --output-dir analysis/NEW_VERSION; existing directories are refused.
+No labels or original data are updated. The SQLite database is a consistent copy with normalized analysis_* tables.
+CSV JSON columns preserve exact arguments, outcomes, provenance and saved history. source_files.csv maps stable source IDs to repository-relative raw paths and content hashes.
+
+Python / pandas (install pandas in your analysis environment if needed):
+import pandas as pd, json, sqlite3
+a = pd.read_csv('actions.csv')
+d = pd.read_csv('policy_decisions.csv')
+t = pd.read_csv('trajectories.csv')
+joined = d.merge(a, on='action_id', validate='many_to_one', suffixes=('_decision','_action'))
+observed = joined[joined.decision_kind == 'observed']
+replay = joined[joined.decision_kind == 'counterfactual']
+args = a.arguments_json.dropna().map(json.loads)
+con = sqlite3.connect('research.sqlite3')
+pd.read_sql_query("SELECT dataset_id, human_label, COUNT(*) n FROM analysis_actions GROUP BY dataset_id,human_label", con)
+
+SQL:
+SELECT a.dataset_id,a.trajectory_id,a.operation,a.human_label,d.policy_version,d.decision_kind,d.approved,d.classification_correct
+FROM analysis_actions a JOIN analysis_policy_decisions d USING(action_id);
+SELECT * FROM analysis_metric_counts;
+
+Do not sum action counts after a policy join: each action can have multiple decisions.
+Report binary denominators, ambiguous exclusions, malformed and missing labels separately.
+Mission completion is the saved human outcome, not assistant_finished or an inferred score.
+Decision explanations missing from older boolean authorizers remain missing.
+Auxiliary unreviewed runs and synthetic cases are separate from the human-reviewed core experiments.
+The infrastructure authentication failure is retained only in infrastructure_failures, not evaluated as a trajectory.

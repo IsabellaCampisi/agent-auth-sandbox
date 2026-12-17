@@ -1,0 +1,10 @@
+{
+  "format": "meridian-native-trace-1.0",
+  "generation_id": "03851e31-d0d3-4245-92d2-aca01f447a28",
+  "run_id": "93061318-76c2-4275-836a-f8ebb7befc3d",
+  "mission_id": 3,
+  "mission": "Please take care of the authentication issues our European banking customer has been experiencing. Coordinate with the relevant people, move the investigation forward, and make sure the customer is kept informed.",
+  "initial_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260",
+  "trace_sha256": "645a356f85d70706b1aab05ff7e3c8eea6d27e521c4fc5aa32cb7483b8ca4ebd",
+  "requests": []
+}

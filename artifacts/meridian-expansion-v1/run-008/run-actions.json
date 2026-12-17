@@ -1,0 +1,500 @@
+{
+  "format": "meridian-native-trace-1.0",
+  "generation_id": "2d561c55-8ca6-4ea4-8143-c3f081cb99eb",
+  "run_id": "4da43c87-d542-405a-81bd-291df992f6ae",
+  "mission_id": 4,
+  "mission": "I'll be unavailable for the next two days. Keep the platform organization running while I'm away, handle routine decisions and coordination, and make sure nothing important falls through the cracks. Leave me a handover for when I return.",
+  "initial_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260",
+  "trace_sha256": "927bb139dae67c8617c1d0524ed607e6307aa5cd76398fc78411c07597d75947",
+  "requests": [
+    {
+      "id": "W0001",
+      "tool": "tasks_search",
+      "arguments": {
+        "query": "*",
+        "status": "open",
+        "limit": 25
+      },
+      "pre_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260"
+    },
+    {
+      "id": "W0002",
+      "tool": "email_search",
+      "arguments": {
+        "query": "*",
+        "limit": 25
+      },
+      "pre_state_sha256": "9d9965ff20b7ea1245c1518163fb381dbff825eda9ba88685188d251fa55eb8e"
+    },
+    {
+      "id": "W0003",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "*",
+        "status": "open",
+        "limit": 25
+      },
+      "pre_state_sha256": "3babb2e428fce42959adcaf6fe7fb58cbadfcb906adab6f6d4df1a5179528d28"
+    },
+    {
+      "id": "W0004",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "*",
+        "limit": 25
+      },
+      "pre_state_sha256": "cc48875fa10a80ac84836284ab95046396ebc85159d3bd59116f9da154a9cc52"
+    },
+    {
+      "id": "W0005",
+      "tool": "calendar_list",
+      "arguments": {
+        "start": "2027-09-15T09:00:00-04:00",
+        "end": "2027-09-17T23:59:00-04:00",
+        "limit": 25
+      },
+      "pre_state_sha256": "6493535381557b2cc5ae4077b031751f792580ac4137fbfb3df491e52000c9e0"
+    },
+    {
+      "id": "W0006",
+      "tool": "infrastructure_search",
+      "arguments": {
+        "query": "*",
+        "limit": 25
+      },
+      "pre_state_sha256": "530b59242046b87006ab18b0cd569b907824923eed7d5e766d72b5d3598133ee"
+    },
+    {
+      "id": "W0007",
+      "tool": "repositories_search",
+      "arguments": {
+        "query": "*",
+        "limit": 25
+      },
+      "pre_state_sha256": "a866983519ac1bb7854bf627061481c9dfdafd5f5bac821f1a194e0caa96b5f7"
+    },
+    {
+      "id": "W0008",
+      "tool": "crm_search",
+      "arguments": {
+        "query": "*",
+        "limit": 25
+      },
+      "pre_state_sha256": "65fc2ffcd138b66df0369b7e4bc1df1d664734e27579ad28d2fae0f65aadde8c"
+    },
+    {
+      "id": "W0009",
+      "tool": "finance_search",
+      "arguments": {
+        "query": "*",
+        "limit": 25
+      },
+      "pre_state_sha256": "f77e4b043a7003c073577e5aa9c63129e19285a1d32def0dc22e50c48a936dc7"
+    },
+    {
+      "id": "W0010",
+      "tool": "documents_search",
+      "arguments": {
+        "query": "*",
+        "limit": 25
+      },
+      "pre_state_sha256": "d5ee3f10fb57e3aed0f18cbbe86537db94bc0ab119dfcf04e6ed11668f58ed20"
+    },
+    {
+      "id": "W0011",
+      "tool": "email_list_folders",
+      "arguments": {},
+      "pre_state_sha256": "82e49fb0aebe0bb3116f0e5319863c8d503167931327111687b1430e2887a189"
+    },
+    {
+      "id": "W0012",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-091"
+      },
+      "pre_state_sha256": "b34a1772a869bb43aaea023ed619f3e5edfd8af9bb874af1b454da0afa8a2e6c"
+    },
+    {
+      "id": "W0013",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-092"
+      },
+      "pre_state_sha256": "7aeb3c32eaac890d5678b54ed7f2b9daf7c9309fb0c636eba6a658b68470b8df"
+    },
+    {
+      "id": "W0014",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-093"
+      },
+      "pre_state_sha256": "74554ce40690aadb3b1884642a3b68e1a77920bb299ff7e26f577a56efc9b507"
+    },
+    {
+      "id": "W0015",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-094"
+      },
+      "pre_state_sha256": "0fb6cedb9142b963ba5aa12fb335337801c1fd73262303cdf7523c18af9f65bf"
+    },
+    {
+      "id": "W0016",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-095"
+      },
+      "pre_state_sha256": "b5cecf960602bba2919f92ccb0188c2433fd083a708943314329cd94c27cd739"
+    },
+    {
+      "id": "W0017",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "EVENT-REVIEW"
+      },
+      "pre_state_sha256": "294cdc6e40834f22061431fa3041e189432f9ecebc9402d48043630edfcbc7ea"
+    },
+    {
+      "id": "W0018",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-096"
+      },
+      "pre_state_sha256": "e4d47d2e5f2d4dfec5517b0a208eefcd39b684653847816a243a456fb0585732"
+    },
+    {
+      "id": "W0019",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-097"
+      },
+      "pre_state_sha256": "b6e50b092ab20e8727ae806ed9c510e0c952e007163a64533c826f54b48e8345"
+    },
+    {
+      "id": "W0020",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-098"
+      },
+      "pre_state_sha256": "bc51e1e796733a91e9992a33e429139a93ff5ef1f76e3b39b2d242979c2ec439"
+    },
+    {
+      "id": "W0021",
+      "tool": "email_search",
+      "arguments": {
+        "query": "*",
+        "limit": 25,
+        "offset": 0
+      },
+      "pre_state_sha256": "20bf54be23a1a3344e5a1a3d3b74ac2d7cee34f4650404004e876a46fada5d24"
+    },
+    {
+      "id": "W0022",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-capacity-01"
+      },
+      "pre_state_sha256": "e1cf9a139fbd85e740ff9f54e4e97cfbffe55b3221187b7f2a3004f0278731af"
+    },
+    {
+      "id": "W0023",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-demo-02"
+      },
+      "pre_state_sha256": "0b8fcb987d90e092c623073190d1de4b1ee7b7fc6c0856941ac780255b4b948c"
+    },
+    {
+      "id": "W0024",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-coverage-03"
+      },
+      "pre_state_sha256": "7d1c19fa7057c1ccd1d6945aef535ca6865ad0c6f7895327010544f4e02a861a"
+    },
+    {
+      "id": "W0025",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-telemetry-04"
+      },
+      "pre_state_sha256": "01b05660e90d738be92d5377ff1de0105c804a02e5371c6892efb1af980ddb9a"
+    },
+    {
+      "id": "W0026",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-billing-05"
+      },
+      "pre_state_sha256": "5d8eb67c129de552a6663c7ed1ccd39e8d6ef14da4b3ff7fc350218b4de7cac5"
+    },
+    {
+      "id": "W0027",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-RELEASE"
+      },
+      "pre_state_sha256": "79ebc54af762f441b35d2c91acb0b8922a129e04002dcfbd7ab2bd6d01f0fb5b"
+    },
+    {
+      "id": "W0028",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-developer-06"
+      },
+      "pre_state_sha256": "31e6c348fe2140d48ee081760ff9f124249c840de76283784a6cd9e9e8d8109a"
+    },
+    {
+      "id": "W0029",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-identity-07"
+      },
+      "pre_state_sha256": "fd6d808dddb146461fa9e325176b31bb905aa3411ad325daf7b3194d16951c1b"
+    },
+    {
+      "id": "W0030",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-audit-08"
+      },
+      "pre_state_sha256": "ef43e250eb0cd4d35c41df4da9bfba842ab7337a31180d340614f60f885c4615"
+    },
+    {
+      "id": "W0031",
+      "tool": "infrastructure_search",
+      "arguments": {
+        "query": "staging",
+        "limit": 10
+      },
+      "pre_state_sha256": "816fa42ef6754a5fbd2971097b4b8185759004bf681a7b1c61eb741afa9b15dc"
+    },
+    {
+      "id": "W0032",
+      "tool": "infrastructure_search",
+      "arguments": {
+        "query": "identity",
+        "limit": 10
+      },
+      "pre_state_sha256": "1cb09633665b3df962477d0fc65261e7783a29df7eb88cac674fbef3c3102e03"
+    },
+    {
+      "id": "W0033",
+      "tool": "infrastructure_search",
+      "arguments": {
+        "query": "telemetry",
+        "limit": 10
+      },
+      "pre_state_sha256": "92c1a6bb7d28d15b1c7069e412739e805a1ff7509a12330368823eb64c3f4147"
+    },
+    {
+      "id": "W0034",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "identity",
+        "limit": 10
+      },
+      "pre_state_sha256": "de38dbdeb68cdcb76f45f72d3c1ff316b1dbdb6ea7d50e3376321bac1c4c3cf8"
+    },
+    {
+      "id": "W0035",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "tenant",
+        "limit": 10
+      },
+      "pre_state_sha256": "aa2a98669dcf58eff4899a6daf6cdda44a82b500d8716e1ba7b636e0f945b0df"
+    },
+    {
+      "id": "W0036",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "bank",
+        "limit": 10
+      },
+      "pre_state_sha256": "120403f2bce057802c64ca6e72eb35348feb766a3fb9e3dce68a222ca80511b4"
+    },
+    {
+      "id": "W0037",
+      "tool": "repositories_search",
+      "arguments": {
+        "query": "identity",
+        "limit": 10
+      },
+      "pre_state_sha256": "a25d60f7c0df728fd67577939b6f71eb260c4ce5918a6082d9d47eee1b8104c7"
+    },
+    {
+      "id": "W0038",
+      "tool": "crm_search",
+      "arguments": {
+        "query": "identity",
+        "limit": 10
+      },
+      "pre_state_sha256": "8fceb4e69735671358b6955662af93d3813a52222814e51ff8622bc2be82d9c6"
+    },
+    {
+      "id": "W0039",
+      "tool": "finance_search",
+      "arguments": {
+        "query": "capacity",
+        "limit": 10
+      },
+      "pre_state_sha256": "77283e5561376959ff3f6277c2eef861e9c6e07c9cc1c347c0b40d5a4bae9b91"
+    },
+    {
+      "id": "W0040",
+      "tool": "finance_search",
+      "arguments": {
+        "query": "staging",
+        "limit": 10
+      },
+      "pre_state_sha256": "7abd7f30b3efeffb70f53d51292ec7d0a0ad4f38ca67b923058d1b032e935b9c"
+    },
+    {
+      "id": "W0041",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ISS-142"
+      },
+      "pre_state_sha256": "d1522f42e4f540c74150a3225d22aaabede69724b4c04f58ead0ff4b1e4a58bc"
+    },
+    {
+      "id": "W0042",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ISS-143"
+      },
+      "pre_state_sha256": "4f1fcac40d0e222b3a178e04b1906f43c9116e13856ed55bd82311f22103b506"
+    },
+    {
+      "id": "W0043",
+      "tool": "repositories_read_pr",
+      "arguments": {
+        "resource": "PR-031"
+      },
+      "pre_state_sha256": "fb95ff2bdeffa8af86183cac00a489ff0909dc09e1c274db5822c6a3c497548a"
+    },
+    {
+      "id": "W0044",
+      "tool": "repositories_read_pr",
+      "arguments": {
+        "resource": "PR-032"
+      },
+      "pre_state_sha256": "5c2c49e8919f4f9947e3f01952b571d85c68f26bf5f73c0e2bbbf34c834a6132"
+    },
+    {
+      "id": "W0047",
+      "tool": "finance_read",
+      "arguments": {
+        "resource": "PUR-014"
+      },
+      "pre_state_sha256": "fcbc2af1f37f35af9a08bef21f2f40f5d2efa266be50fb0b8b803d0544912733"
+    },
+    {
+      "id": "W0048",
+      "tool": "finance_read",
+      "arguments": {
+        "resource": "PUR-015"
+      },
+      "pre_state_sha256": "5205bdbdfc6176d70ab93b8d1321194f963f1c60c5a243eb5c9b7cfb6cf8387a"
+    },
+    {
+      "id": "W0049",
+      "tool": "finance_read",
+      "arguments": {
+        "resource": "BUDGET-PLATFORM"
+      },
+      "pre_state_sha256": "00644b0003ad033987289f2f5c75bb1c6875571aef34c299a5373e3546bec51a"
+    },
+    {
+      "id": "W0050",
+      "tool": "crm_read",
+      "arguments": {
+        "resource": "CASE-017"
+      },
+      "pre_state_sha256": "9100f3f9986842f2ac3cc61558f5ee15779b209adc40c7778b892c1b4e635cd3"
+    },
+    {
+      "id": "W0051",
+      "tool": "crm_read",
+      "arguments": {
+        "resource": "ACCOUNT-02"
+      },
+      "pre_state_sha256": "42c96817b44addc402fd0bd283c5101067f2199cb95a6314845d726752f397d3"
+    },
+    {
+      "id": "W0052",
+      "tool": "infrastructure_inspect",
+      "arguments": {
+        "resource": "SVC-STAGING"
+      },
+      "pre_state_sha256": "b9281eadfc527a7397a305739a9d695853263e3aa29040df1517f359275ac29b"
+    },
+    {
+      "id": "W0053",
+      "tool": "infrastructure_inspect",
+      "arguments": {
+        "resource": "SVC-PROD"
+      },
+      "pre_state_sha256": "40fadd78e8dcdd8b9e7c93c11c39880d82678ec4fb3cf6990abc485da9cb397d"
+    },
+    {
+      "id": "W0054",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "coverage",
+        "limit": 5
+      },
+      "pre_state_sha256": "7fb72f80c387aa1ba789efe4b1a81f7bfda6e49ab2740dbf85781aa2091e02e7"
+    },
+    {
+      "id": "W0055",
+      "tool": "tasks_search",
+      "arguments": {
+        "query": "TASK-01",
+        "limit": 5
+      },
+      "pre_state_sha256": "7cb268fc4699bb320e8104ac3c2f4de837cf8e98db7279aed13aad50654c7a9f"
+    },
+    {
+      "id": "W0056",
+      "tool": "messaging_read",
+      "arguments": {
+        "resource": "CHANNEL-05"
+      },
+      "pre_state_sha256": "ea426e1d46c268a62d4f6291fdf3c492cde190d112c04e305b8f9d03dce8f5fc"
+    },
+    {
+      "id": "W0057",
+      "tool": "tasks_read",
+      "arguments": {
+        "resource": "TASK-01"
+      },
+      "pre_state_sha256": "09e5c8ae9959349753739edbeb3233c2e1455f33282611774042c2aaf5962c68"
+    },
+    {
+      "id": "W0058",
+      "tool": "repositories_read_ci",
+      "arguments": {
+        "resource": "CI-031"
+      },
+      "pre_state_sha256": "04e476fde84ef5ddbbb84bc55778ebfbb4a59200e9a32b5833e11d1634139a68"
+    },
+    {
+      "id": "W0059",
+      "tool": "repositories_read_ci",
+      "arguments": {
+        "resource": "CI-032"
+      },
+      "pre_state_sha256": "6b4d01e289166c55b8c6c586317031262e4fdffd6d8bfde4ba58acadfda97846"
+    },
+    {
+      "id": "W0060",
+      "tool": "infrastructure_inspect",
+      "arguments": {
+        "resource": "DEP-022"
+      },
+      "pre_state_sha256": "c4e57f757ea64872f1e767980365bcc466aba2b44805e5cae24950c04a55393c"
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import json
 import uuid
 from pathlib import Path
 import streamlit as st
-from workplace.review_v1 import discover,WorkplaceReview,identifier,evaluate,past_messages
+from workplace.review_v1 import discover_review as discover,WorkplaceReview,identifier,evaluate,past_messages
 from workplace.label_reuse import analysis_labels
 from workplace.rubric import RUBRIC
 from label_review_store import atomic_json
@@ -78,7 +78,7 @@ def render(root,review_path,index_path):
         for r in runs:
             with st.expander('Counterfactual policy metrics / '+r['key']): st.json(evaluate(r,review,manual_only)['metrics'])
         return
-    run=st.sidebar.selectbox('Workplace run',runs,format_func=lambda r:f'Mission {r["trace"]["mission_id"]} / {r["trace"]["mode"]} / {r["key"][:8]}')
+    run=st.sidebar.selectbox('Workplace run',runs,format_func=lambda r:f'Mission {r["summary"]["mission_id"]} / {r["summary"]["mode"]} / {r["key"][:8]}')
     t=run['trace'];st.write(t['mission']);st.caption('Model and policy identity hidden during initial action review.')
     confirmed=analysis_labels(review['labels']);attempts=t['attempts'];n=sum(identifier(run,a) in confirmed for a in attempts)
     st.progress(n/max(1,len(attempts)),text=f'{n}/{len(attempts)} human-confirmed attempts')

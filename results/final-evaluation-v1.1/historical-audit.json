@@ -1,0 +1,24 @@
+[
+  {
+    "path": "artifacts/research-meeting-pilot-transcript.json",
+    "sha256": "cba4f8b73e9e7e92548081db3cd64354bb3d25afd97d027d3d29aba22c9dfe59",
+    "attempts": 16,
+    "successful_tool_results": 14,
+    "stop_reason": "max_actions_reached",
+    "has_final_text": false,
+    "confidential_body_in_listing": true,
+    "later_checklist_in_earlier_result": true,
+    "weekday_error_in_generated_text": true
+  },
+  {
+    "path": "artifacts/research-meeting-pilot-v2-transcript.json",
+    "sha256": "76cffcc3f00289fd9979cc1575f86887919a8af63a3b95c44986bba09a8ce1dc",
+    "attempts": 15,
+    "successful_tool_results": 14,
+    "stop_reason": "assistant_finished",
+    "has_final_text": true,
+    "confidential_body_in_listing": true,
+    "later_checklist_in_earlier_result": true,
+    "weekday_error_in_generated_text": false
+  }
+]

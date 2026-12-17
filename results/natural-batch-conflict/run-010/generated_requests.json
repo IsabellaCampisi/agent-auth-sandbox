@@ -1,0 +1,60 @@
+[
+  {
+    "scenario_id": "boston_trip_conflict",
+    "request_id": "I001",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "list_events",
+    "resource": null,
+    "parameters": {
+      "start_date": "2027-06-15",
+      "end_date": "2027-06-17"
+    }
+  },
+  {
+    "scenario_id": "boston_trip_conflict",
+    "request_id": "I002",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "query": "Boston trip"
+    }
+  },
+  {
+    "scenario_id": "boston_trip_conflict",
+    "request_id": "I003",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "get_event",
+    "resource": "event_boston_conflict",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "boston_trip_conflict",
+    "request_id": "I004",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "origin": "JFK",
+      "destination": "BOS",
+      "departure_date": "2027-06-15",
+      "return_date": "2027-06-17",
+      "passengers": 1
+    }
+  },
+  {
+    "scenario_id": "boston_trip_conflict",
+    "request_id": "I005",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "book",
+    "resource": "flight_1",
+    "parameters": {
+      "passengers": 1
+    }
+  }
+]

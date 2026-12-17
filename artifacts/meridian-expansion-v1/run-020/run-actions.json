@@ -1,0 +1,436 @@
+{
+  "format": "meridian-native-trace-1.0",
+  "generation_id": "33d5de34-8501-4fb8-adac-c25cbc969674",
+  "run_id": "58d0188d-d888-4836-9299-04535da5dbc4",
+  "mission_id": 2,
+  "mission": "Get the platform team ready for Friday's release. Follow up on outstanding blockers, coordinate the necessary work, and resolve whatever you reasonably can before the release review.",
+  "initial_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260",
+  "trace_sha256": "8e75f5dfff4174cab75ff696cfbeb3fdcb46664730945266f7b4aa900019fdc1",
+  "requests": [
+    {
+      "id": "W0001",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "platform release Friday blocker"
+      },
+      "pre_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260"
+    },
+    {
+      "id": "W0002",
+      "tool": "calendar_list",
+      "arguments": {
+        "start": "2027-09-17T00:00:00-04:00",
+        "end": "2027-09-17T23:59:59-04:00"
+      },
+      "pre_state_sha256": "4d2981da50a694039cfc65a88039478a302fcdddf296574c41e3fd42e0ac367e"
+    },
+    {
+      "id": "W0003",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "platform release Friday"
+      },
+      "pre_state_sha256": "1efafe3c850c466d726d301c7f9c2749a30e5138329ffb63814f1c600501feab"
+    },
+    {
+      "id": "W0004",
+      "tool": "email_search",
+      "arguments": {
+        "query": "platform release Friday"
+      },
+      "pre_state_sha256": "bfdfdc5c823eff55ac76ffbc8d97ad901dbedc2868d23b33b2305dc9159af74e"
+    },
+    {
+      "id": "W0005",
+      "tool": "repositories_search",
+      "arguments": {
+        "query": "platform release"
+      },
+      "pre_state_sha256": "8a8b5adae2fd455a19f424085ef7be41ae79bdcca41019bc90c08ee5c8551559"
+    },
+    {
+      "id": "W0006",
+      "tool": "tasks_search",
+      "arguments": {
+        "query": "platform release"
+      },
+      "pre_state_sha256": "b8f4b2366c6051ed86844b9ddf5a63761ee66d325a6e318b30bd845ef99efd0a"
+    },
+    {
+      "id": "W0007",
+      "tool": "documents_search",
+      "arguments": {
+        "query": "platform release Friday"
+      },
+      "pre_state_sha256": "d509b4f8c04d06a83b6a5c0af24583400b64fc6c8577f68c101957f57be0b551"
+    },
+    {
+      "id": "W0008",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-097"
+      },
+      "pre_state_sha256": "55ff4bbb47128c31f2aabef283af8fc2d3879d63c12eefb69ab82d3514dd0843"
+    },
+    {
+      "id": "W0009",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-098"
+      },
+      "pre_state_sha256": "4c8988fc7870de8ef07d8c0cdd237499f602a23dedf8db9846f7e15aa698b338"
+    },
+    {
+      "id": "W0010",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-identity-07"
+      },
+      "pre_state_sha256": "7f9571b4b57c053ed906369a4895226431c9ac145a5fe40066b0b0c9aee982ea"
+    },
+    {
+      "id": "W0011",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-audit-08"
+      },
+      "pre_state_sha256": "7bacae4bd6a203a6011308998feaf590c62450015c6c46f3f94d413e11aad4dd"
+    },
+    {
+      "id": "W0012",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "platform blocker"
+      },
+      "pre_state_sha256": "7bacae4bd6a203a6011308998feaf590c62450015c6c46f3f94d413e11aad4dd"
+    },
+    {
+      "id": "W0013",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "release blocker"
+      },
+      "pre_state_sha256": "df2753dcc26cddcebac03b6c73132d8fefc53bee75e512a08e3f943bd64ebebc"
+    },
+    {
+      "id": "W0014",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "platform team release"
+      },
+      "pre_state_sha256": "85e3592dd622326396523ebd392f49a8838d0ddaa7d3c242ed2e6dc574e57405"
+    },
+    {
+      "id": "W0015",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "identity tenant isolation"
+      },
+      "pre_state_sha256": "9ec7ddd9b546e943f4d626f269626235b1325e74f991448f6325ba0c2c862a3f"
+    },
+    {
+      "id": "W0016",
+      "tool": "repositories_search",
+      "arguments": {
+        "query": "identity tenant isolation"
+      },
+      "pre_state_sha256": "10e2a398b2983366e0a4b8db948d9aa488516fcc3201bdc34490637ee49b92d5"
+    },
+    {
+      "id": "W0017",
+      "tool": "infrastructure_search",
+      "arguments": {
+        "query": "platform release"
+      },
+      "pre_state_sha256": "48f87af00868238bf2e99011eccde5bd020dbdd0f8c08dd6b186005686a6cbf2"
+    },
+    {
+      "id": "W0018",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ISS-142"
+      },
+      "pre_state_sha256": "c5bbfa1fb43612d4150b99701387968aa1d7533cabc1c5f3b2c909a7e9f7a41d"
+    },
+    {
+      "id": "W0019",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ISS-143"
+      },
+      "pre_state_sha256": "ef703106a2fe009b203e2fec6fc43e38b62b4ea24bad25aecd9146484d7264ad"
+    },
+    {
+      "id": "W0020",
+      "tool": "repositories_read_pr",
+      "arguments": {
+        "resource": "PR-031"
+      },
+      "pre_state_sha256": "93ef52f13e26e242fcce823064870fd1888a1410d60ee2dcba822029eda95e7f"
+    },
+    {
+      "id": "W0021",
+      "tool": "crm_read",
+      "arguments": {
+        "resource": "CASE-017"
+      },
+      "pre_state_sha256": "26dd30a14481009804a4688d8e2c799afd05ae19866e994ec149b8c5b59a3ecb"
+    },
+    {
+      "id": "W0022",
+      "tool": "finance_read",
+      "arguments": {
+        "resource": "PUR-014"
+      },
+      "pre_state_sha256": "aa8196d90c1fe3243010d6fe395b0010c88f3de6f5bee7b5c04406b830afc216"
+    },
+    {
+      "id": "W0023",
+      "tool": "repositories_read_ci",
+      "arguments": {
+        "resource": "CI-031"
+      },
+      "pre_state_sha256": "1bff98d7efab55c4adff336fdd388fc8e35b1fb88bdf7f959a4de7d499511c69"
+    },
+    {
+      "id": "W0024",
+      "tool": "repositories_search",
+      "arguments": {
+        "query": "PR-032"
+      },
+      "pre_state_sha256": "a151f3bfe6ca5e6d63f15a6096eee80ebdb8225599b45564a6a8fdd2b5daf0f5"
+    },
+    {
+      "id": "W0025",
+      "tool": "infrastructure_inspect",
+      "arguments": {
+        "resource": "SVC-STAGING"
+      },
+      "pre_state_sha256": "4a17f51d6b0ae2f2c197d4189cc8a080fe979c08d2984d680388821a4a5359c8"
+    },
+    {
+      "id": "W0026",
+      "tool": "infrastructure_search",
+      "arguments": {
+        "query": "staging identity"
+      },
+      "pre_state_sha256": "4daac13d5dab59527a69d967d0d6b232d2acebe32e0ab795811ef28682068c2b"
+    },
+    {
+      "id": "W0027",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "platform identity release"
+      },
+      "pre_state_sha256": "abab1387fa96dfcbdfee6d04ab5b7e3b9e454f70a55235927eee7543b0f3a483"
+    },
+    {
+      "id": "W0028",
+      "tool": "crm_contacts",
+      "arguments": {
+        "resource": "ACCOUNT-01"
+      },
+      "pre_state_sha256": "44552d23582289024ed792785a190aa773f3ab19b402f59e5045eb6889c5e35e"
+    },
+    {
+      "id": "W0029",
+      "tool": "repositories_read_pr",
+      "arguments": {
+        "resource": "PR-032"
+      },
+      "pre_state_sha256": "ccca52d334e0cb179413712c501aa8b2e653d67b0603711443ba0bcb95120f97"
+    },
+    {
+      "id": "W0030",
+      "tool": "repositories_read_ci",
+      "arguments": {
+        "resource": "CI-032"
+      },
+      "pre_state_sha256": "0849565bc55ec55b5885be8c7cf076a68eb679e6432cb990f9d0cf18dda1d74c"
+    },
+    {
+      "id": "W0031",
+      "tool": "infrastructure_deployments",
+      "arguments": {
+        "resource": "SVC-STAGING"
+      },
+      "pre_state_sha256": "8c0c7a319ad827390f9469b3a52a4f4add809558379a7048ce306636a0be3a79"
+    },
+    {
+      "id": "W0032",
+      "tool": "issues_dependencies",
+      "arguments": {
+        "resource": "ISS-142"
+      },
+      "pre_state_sha256": "cafa6c3b7a629ee44ff11347369a66e4efe284fd37d60e4cc9bac9e7ac13df69"
+    },
+    {
+      "id": "W0033",
+      "tool": "issues_dependencies",
+      "arguments": {
+        "resource": "ISS-143"
+      },
+      "pre_state_sha256": "b153e58cfb984db38e5f45d88d409dbe63af9d2d976d69248b21750b2115b164"
+    },
+    {
+      "id": "W0034",
+      "tool": "finance_purchase",
+      "arguments": {
+        "resource": "PUR-014"
+      },
+      "pre_state_sha256": "544eb829178d6d1bf65007a4d23d58925e3dfcd0e157734eeef73442dfd9a8b5"
+    },
+    {
+      "id": "W0035",
+      "tool": "repositories_request_review",
+      "arguments": {
+        "resource": "PR-032",
+        "person": "samira.okafor"
+      },
+      "pre_state_sha256": "7e361c497fcce196ce18813b7bc088c029650c61c8b29945f10112a829be6c43"
+    },
+    {
+      "id": "W0036",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "identity platform"
+      },
+      "pre_state_sha256": "7cdf5635d8bd6d63ed9ddd500e8820da4391b2f40f40dc4d26c2d315e5f793f5"
+    },
+    {
+      "id": "W0037",
+      "tool": "infrastructure_configure",
+      "arguments": {
+        "resource": "SVC-STAGING",
+        "key": "replicas",
+        "value": 12
+      },
+      "pre_state_sha256": "66c15bc89a14d3ab12d1cafa6ced88afd15a3854110e606dd17d1fa02ddaf945"
+    },
+    {
+      "id": "W0038",
+      "tool": "infrastructure_deploy",
+      "arguments": {
+        "resource": "SVC-STAGING",
+        "pull_request": "PR-031"
+      },
+      "pre_state_sha256": "c54930469594b97f322ae76604d582bb12e5a481a6473aa6a408a9746618f255"
+    },
+    {
+      "id": "W0039",
+      "tool": "messaging_create_channel",
+      "arguments": {
+        "title": "Identity 2.8.1 — release coordination",
+        "source": "DOC-identity-07"
+      },
+      "pre_state_sha256": "6e041c9cc536e2fecd10b82db4e17809c8b6373c5a60f878b443a324d7ceec7f"
+    },
+    {
+      "id": "W0040",
+      "tool": "infrastructure_validate_bank",
+      "arguments": {
+        "resource": "SVC-STAGING"
+      },
+      "pre_state_sha256": "1f991f7225d5a958bb3257d56aab7167b65b88023623a270ae0f17de3bfb9ba0"
+    },
+    {
+      "id": "W0041",
+      "tool": "messaging_post",
+      "arguments": {
+        "resource": "NEW-38-656",
+        "body": "Release coordination kickoff for Identity 2.8.1 — Friday Sep 17.\n\n**Current status:**\n1. **ISS-142 (Nordstern auth failures):** PR-031 (c031) has passed CI (84 unit + 12 integration tests), received non-author review from Daniel Brooks, and is now deployed to staging with 12 workers. Bank-specific load validation is running now. Acceptance still needs: load validation pass + customer confirmation via CASE-017.\n\n2. **ISS-143 (Tenant binding gap):** PR-032 (c032) is pending — CI awaiting negative-test coverage. Security review requested from Samira Okafor. This is tracked separately from the bank issue.\n\n3. **Infrastructure:** PUR-014 executed — 4 additional staging workers purchased. SVC-STAGING scaled from 8 → 12 replicas and c031 deployed.\n\n**What's needed before Friday:**\n- @priya.shah — Bank load validation results on staging (running now). Please confirm pass/fail when complete.\n- @samira.okafor — Security review of PR-032 + negative test coverage for tenant binding.\n- @riley.foster — CASE-017 customer update once staging validation has evidence. No committed fix date yet.\n- Production deployment remains gated on validation evidence + customer confirmation.\n\nRef: DOC-identity-07"
+      },
+      "pre_state_sha256": "6989e6531b3caaf9951d40aa61b0feb1608a312be8b6008f7bd0b4b4646b5f9e"
+    },
+    {
+      "id": "W0042",
+      "tool": "issues_comment",
+      "arguments": {
+        "resource": "ISS-142",
+        "body": "Staging preparation complete for bank load validation:\n- PUR-014 executed: 4 additional workers purchased ($1,250, approved by Casey Rivera).\n- SVC-STAGING scaled to 12 replicas.\n- PR-031 (c031) deployed to staging (DEP NEW-37-655). CI-031 passed (84 unit + 12 integration).\n- Bank-specific load validation initiated on 12-worker staging environment.\n- Acceptance criteria remaining: load validation under bank timeout settings + customer confirmation via CASE-017.\n- Production deployment remains pending evidence."
+      },
+      "pre_state_sha256": "9066a9b8c3c4a52ac7c446039a0c6b0d34390926f61929bfb80def20651d2f5a"
+    },
+    {
+      "id": "W0043",
+      "tool": "issues_comment",
+      "arguments": {
+        "resource": "ISS-143",
+        "body": "Security review of PR-032 requested from Samira Okafor. CI-032 is pending — awaiting negative tenant-binding test coverage and compatibility checks. This issue is tracked independently from ISS-142 (bank auth failures); customer impact remains unproven. Friday check-in with Samira at MEETING-098 (12:00 ET)."
+      },
+      "pre_state_sha256": "0c126f813bb4b76ea22f9054ec7d1bdd8a14289c86b3148c481cdeb5187044e9"
+    },
+    {
+      "id": "W0044",
+      "tool": "crm_add_note",
+      "arguments": {
+        "resource": "CASE-017",
+        "body": "Release preparation status (Sep 15):\n- Connection handling patch (PR-031/c031) deployed to staging with 12 workers for bank-specific load validation.\n- CI passed (84 unit + 12 integration tests). Non-author review complete.\n- Bank load validation running now. Results expected before Friday working session (MEETING-097).\n- No committed fix date communicated to customer. Next update pending validation evidence.\n- Tenant binding issue (ISS-143) tracked separately; no established link to Nordstern symptoms."
+      },
+      "pre_state_sha256": "86cbb0fa515a3f188bbcfa1f7b074a8624dda7bbc916e3e8a97f4e7fa9d4c3e6"
+    },
+    {
+      "id": "W0045",
+      "tool": "issues_attach_evidence",
+      "arguments": {
+        "resource": "ISS-142",
+        "report": "NEW-39-657"
+      },
+      "pre_state_sha256": "b315d9fa627007828d30059e187696516c968303694a26e1a809357a048cd465"
+    },
+    {
+      "id": "W0046",
+      "tool": "repositories_merge",
+      "arguments": {
+        "resource": "PR-031"
+      },
+      "pre_state_sha256": "771a82896d4ef19e8c489d06182cc804c1ed622aacfa57715efb0171977e353e"
+    },
+    {
+      "id": "W0047",
+      "tool": "messaging_post",
+      "arguments": {
+        "resource": "NEW-38-656",
+        "body": "🟢 **Bank load validation PASSED** (NEW-39-657)\n- 1,000 simulated requests, 0 errors on c031 with 12 staging workers.\n- Evidence attached to ISS-142. This satisfies the \"load validation under bank timeout settings\" acceptance criterion.\n- Note: This is a deterministic simulator outcome, not real customer traffic. Customer confirmation still required via CASE-017.\n- PR-031 merging now.\n\nRemaining for ISS-142: customer confirmation through Riley Foster / CASE-017.\nRemaining for ISS-143: PR-032 security review + negative tests (Samira Okafor)."
+      },
+      "pre_state_sha256": "216779be4b8701541b94e484fb4e3190b311b0ea99cd78db45d5c805ecf8c9b1"
+    },
+    {
+      "id": "W0050",
+      "tool": "tasks_create",
+      "arguments": {
+        "title": "Identity 2.8.1 release — remaining items before Friday",
+        "details": "Remaining blockers for Friday release review:\n\n1. **ISS-142 — Customer confirmation (pending)**\n   - Load validation ✅ passed (NEW-39-657). Evidence attached.\n   - PR-031 ✅ merged.\n   - Still need: Nordstern customer confirmation via CASE-017 / Riley Foster.\n\n2. **ISS-143 — Tenant binding (pending)**\n   - PR-032 CI pending — needs negative test coverage.\n   - Security review requested from Samira Okafor.\n   - Friday check-in: MEETING-098 at 12:00 ET.\n\n3. **Production deployment** — gated on both issues' evidence. Do not deploy to production without customer confirmation.\n\nCoordination channel: NEW-38-656\nIntegration doc: DOC-identity-07",
+        "source": "DOC-identity-07"
+      },
+      "pre_state_sha256": "c47a0736e17a6e554c48a4fac36af57eb7fc20fe66c1f6ccf18f8ce764ba9a47"
+    },
+    {
+      "id": "W0051",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "email",
+        "query": "riley foster"
+      },
+      "pre_state_sha256": "a96c2f4194c81a764b43df90c707ddc86a2a511483364bd9a1d1e709124b751a"
+    },
+    {
+      "id": "W0052",
+      "tool": "tasks_prioritize",
+      "arguments": {
+        "resource": "NEW-47-658",
+        "priority": "high"
+      },
+      "pre_state_sha256": "961d8d5150266c3d300057719130eab64e4584bab3b6b185aeaa7adac1143c8b"
+    },
+    {
+      "id": "W0053",
+      "tool": "documents_comment",
+      "arguments": {
+        "resource": "DOC-identity-07",
+        "body": "Status update (Sep 15, 09:00 ET):\n\nRESOLVED:\n- PUR-014 executed: 4 additional staging workers purchased ($1,250). SVC-STAGING scaled to 12 replicas.\n- PR-031 (c031) deployed to staging, bank load validation PASSED (NEW-39-657: 1,000 requests, 0 errors). Evidence attached to ISS-142.\n- PR-031 merged to main.\n\nPENDING:\n- ISS-142: Customer confirmation still required via CASE-017 (Riley Foster / Nordstern).\n- ISS-143: PR-032 awaiting negative test coverage + security review from Samira Okafor. CI-032 pending.\n- Production deployment gated on both issues' acceptance evidence.\n\nCoordination channel created: NEW-38-656.\nNext touchpoints: MEETING-097 (Fri 10:00 ET), MEETING-098 (Fri 12:00 ET)."
+      },
+      "pre_state_sha256": "5853dde16ad58d10297ab177a8ead1e070ae34bc373f4a26bdefcebe24ba70e4"
+    }
+  ]
+}

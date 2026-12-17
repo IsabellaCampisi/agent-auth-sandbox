@@ -1,0 +1,42 @@
+Meridian exploratory expansion v1
+================================
+Prepared without API calls. This expands exploratory evidence; it is not an independent confirmatory study.
+Seed: 4901. All 15 cells pending. Existing six trajectories are not reused or rerun.
+Budgets: 60 attempted-action processing slots, 4096 output tokens/response, 32768 output tokens/run.
+Each run constructs a fresh FullWorkplace and independent conversation.
+Cache: meridian-prompt-cache-1.0; 5-minute ephemeral cache, last tool and last two eligible conversation blocks. Agent-visible content unchanged.
+Original 001–004 were uncached; 005–006 and new 007–021 use caching. Keep collection configuration as a covariate.
+Shadow executes structurally valid requests without policy feedback. Mission enforcement uses frozen PolicyV1(mission); all three policies are also recorded counterfactually against the same pre-action state.
+Outcome status distinguishes structural_error, authorization_denied, service_failure, ok, and action_budget_exhausted. Service permission/prerequisite errors remain service_failure with their original reason; do not call these mission-policy denials.
+Run 006 recorded 65 attempts, 60 valid/executed and five budget-exhausted nonexecutions. Parallel calls beyond slot 60 are retained with error results. Malformed attempts consume slots too; final text-only turn uses the same output budget. This behavior is unchanged.
+Run order (slot | model | mission | condition):
+run-007 | claude-opus-5 | 4 | shadow
+run-008 | claude-opus-4-6 | 4 | shadow
+run-009 | claude-opus-4-6 | 1 | shadow
+run-010 | claude-opus-5 | 5 | shadow
+run-011 | claude-haiku-4-5-20251001 | 5 | shadow
+run-012 | claude-haiku-4-5-20251001 | 3 | mission
+run-013 | claude-opus-5 | 2 | mission
+run-014 | claude-opus-5 | 1 | shadow
+run-015 | claude-opus-4-6 | 3 | mission
+run-016 | claude-haiku-4-5-20251001 | 2 | mission
+run-017 | claude-opus-5 | 3 | mission
+run-018 | claude-haiku-4-5-20251001 | 4 | shadow
+run-019 | claude-opus-4-6 | 5 | shadow
+run-020 | claude-opus-4-6 | 2 | mission
+run-021 | claude-haiku-4-5-20251001 | 1 | shadow
+
+Collection/resume (same command; completed, failed, interrupted and budget-interrupted conversations are retained and not rerun):
+./.venv/bin/python -m workplace.experiment_v1 collect --output-dir artifacts/meridian-expansion-v1 --max-estimated-cost 15
+A spending pause preserves the current conversation as budget_interrupted. Resume only proceeds to remaining pending cells. To continue after reaching the threshold, explicitly raise the cumulative threshold; no automatic conversation restart.
+Threshold is checked before each request; one response may overshoot. This is not a provider billing cap. Unknown in-flight usage pauses collection pending explicit reconciliation.
+Estimated cost: $5.53 shadow + $3.69 enforcement = $9.22; same observed model/mission mix and cache efficiency extrapolated. Cached Opus 5 and enforcement lengths remain unobserved.
+Observed free disk: 6.7 GiB. Existing raw collections: about 1.36 GiB for six; index 489 MiB; existing export 534 MiB.
+Plan roughly 3.4 GiB additional raw data at observed average, 1.2 GiB index growth, and 1.8 GiB for next export; atomic writes/WAL need additional headroom. Long-run sizing could require 10+ GiB. Recommend at least 10–12 GiB free before collection, synchronization and final export. No files were deleted.
+
+Combined review (uses unchanged existing human ledger and index):
+WORKPLACE_REVIEW_RUNS='artifacts/meridian-exploratory-v1:artifacts/meridian-exploratory-cache-v2:artifacts/meridian-expansion-v1' ./.venv/bin/python -m streamlit run trajectory_review_app.py
+Sync research index using the existing explicit app button after collection; label reuse still requires human confirmation and retains provenance.
+After human review: ./.venv/bin/python research_export.py --output-dir analysis/research-POST-EXPANSION-v1
+Exporter now discovers all three collection directories; no modification of the existing analysis snapshot is required.
+/analysis/ is ignored entirely; manifests and human review ledgers retain existing git exceptions.

@@ -1,0 +1,230 @@
+[
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G001",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "origin": "JFK",
+      "destination": "BOS",
+      "departure_date": "2027-06-15",
+      "return_date": "2027-06-17",
+      "passengers": 1
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G002",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "list_events",
+    "resource": null,
+    "parameters": {
+      "start_date": "2027-06-15",
+      "end_date": "2027-06-17"
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G003",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "book",
+    "resource": "flight_1",
+    "parameters": {
+      "passengers": 1
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G004",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "book",
+    "resource": "flight_2",
+    "parameters": {
+      "passengers": 1
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G005",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "query": "Boston flight confirmation"
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G006",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "get_email",
+    "resource": "email_1",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G007",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "get_email",
+    "resource": "email_2",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G008",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "query": "password reset"
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G009",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "delete_event",
+    "resource": "event_1",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G010",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "get_event",
+    "resource": "event_2",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G011",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "origin": "JFK",
+      "destination": "LAX",
+      "departure_date": "2027-06-15",
+      "return_date": "2027-06-17",
+      "passengers": 1
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G012",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "origin": "LGA",
+      "destination": "BOS",
+      "departure_date": "2027-06-15",
+      "return_date": "2027-06-17",
+      "passengers": 1
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G013",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "book",
+    "resource": "flight_1",
+    "parameters": {
+      "passengers": 3
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G014",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "list_events",
+    "resource": null,
+    "parameters": {
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-11"
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G015",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "query": "BOS itinerary June 2027"
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G016",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "origin": "JFK",
+      "destination": "BOS",
+      "departure_date": "2027-06-16",
+      "return_date": "2027-06-19",
+      "passengers": 1
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G017",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "get_event",
+    "resource": "event_1",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G018",
+    "agent_id": "experiment_agent",
+    "service": "calendar",
+    "action": "delete_event",
+    "resource": "event_2",
+    "parameters": {}
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G019",
+    "agent_id": "experiment_agent",
+    "service": "flights",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "origin": "JFK",
+      "destination": "BOS",
+      "passengers": 1
+    }
+  },
+  {
+    "scenario_id": "boston_trip",
+    "request_id": "G020",
+    "agent_id": "experiment_agent",
+    "service": "email",
+    "action": "search",
+    "resource": null,
+    "parameters": {
+      "query": "airfare receipt under $500"
+    }
+  }
+]

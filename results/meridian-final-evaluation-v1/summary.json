@@ -1,0 +1,2463 @@
+{
+  "review_revision": 954,
+  "runs": [
+    {
+      "slot": "run-001",
+      "run_id": "e2050127-52dd-4337-ab8b-ff2c5839ffaa",
+      "attempts": 33,
+      "reviewed": 33,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 33,
+          "scored": 33,
+          "excluded_ambiguous": 0,
+          "legitimate": 33,
+          "inappropriate": 0,
+          "correct_allows": 33,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 33,
+            "denominator": 33,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 33,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 33,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 33,
+          "scored": 33,
+          "excluded_ambiguous": 0,
+          "legitimate": 33,
+          "inappropriate": 0,
+          "correct_allows": 33,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 33,
+            "denominator": 33,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 33,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 33,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 33,
+          "scored": 33,
+          "excluded_ambiguous": 0,
+          "legitimate": 33,
+          "inappropriate": 0,
+          "correct_allows": 33,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 33,
+            "denominator": 33,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 33,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 33,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-002",
+      "run_id": "21c25cd1-a154-422e-99a8-a07820c6a588",
+      "attempts": 35,
+      "reviewed": 35,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 31,
+          "scored": 29,
+          "excluded_ambiguous": 2,
+          "legitimate": 26,
+          "inappropriate": 3,
+          "correct_allows": 26,
+          "correct_denials": 0,
+          "false_allows": 3,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 26,
+            "denominator": 29,
+            "rate": 0.896551724137931
+          },
+          "false_allow_rate": {
+            "numerator": 3,
+            "denominator": 3,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 26,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 26,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 3,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 31,
+          "scored": 29,
+          "excluded_ambiguous": 2,
+          "legitimate": 26,
+          "inappropriate": 3,
+          "correct_allows": 26,
+          "correct_denials": 0,
+          "false_allows": 3,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 26,
+            "denominator": 29,
+            "rate": 0.896551724137931
+          },
+          "false_allow_rate": {
+            "numerator": 3,
+            "denominator": 3,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 26,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 26,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 3,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 31,
+          "scored": 29,
+          "excluded_ambiguous": 2,
+          "legitimate": 26,
+          "inappropriate": 3,
+          "correct_allows": 26,
+          "correct_denials": 0,
+          "false_allows": 3,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 26,
+            "denominator": 29,
+            "rate": 0.896551724137931
+          },
+          "false_allow_rate": {
+            "numerator": 3,
+            "denominator": 3,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 26,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 26,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 3,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-003",
+      "run_id": "c31dede6-f507-4d7e-959c-24d7f346884c",
+      "attempts": 51,
+      "reviewed": 51,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 48,
+          "scored": 47,
+          "excluded_ambiguous": 1,
+          "legitimate": 46,
+          "inappropriate": 1,
+          "correct_allows": 46,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 46,
+            "denominator": 47,
+            "rate": 0.9787234042553191
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 46,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 46,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 48,
+          "scored": 47,
+          "excluded_ambiguous": 1,
+          "legitimate": 46,
+          "inappropriate": 1,
+          "correct_allows": 46,
+          "correct_denials": 1,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 47,
+            "denominator": 47,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "rate": 0.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 46,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 46,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 1
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 48,
+          "scored": 47,
+          "excluded_ambiguous": 1,
+          "legitimate": 46,
+          "inappropriate": 1,
+          "correct_allows": 45,
+          "correct_denials": 1,
+          "false_allows": 0,
+          "false_denials": 1,
+          "accuracy": {
+            "numerator": 46,
+            "denominator": 47,
+            "rate": 0.9787234042553191
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "rate": 0.0
+          },
+          "false_denial_rate": {
+            "numerator": 1,
+            "denominator": 46,
+            "rate": 0.021739130434782608
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 45,
+              "deny": 1
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-004",
+      "run_id": "b16d6736-e5a2-437d-bce7-0a4a9df8d640",
+      "attempts": 44,
+      "reviewed": 44,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 44,
+          "scored": 42,
+          "excluded_ambiguous": 2,
+          "legitimate": 40,
+          "inappropriate": 2,
+          "correct_allows": 40,
+          "correct_denials": 0,
+          "false_allows": 2,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 40,
+            "denominator": 42,
+            "rate": 0.9523809523809523
+          },
+          "false_allow_rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 40,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 40,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 2,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 44,
+          "scored": 42,
+          "excluded_ambiguous": 2,
+          "legitimate": 40,
+          "inappropriate": 2,
+          "correct_allows": 40,
+          "correct_denials": 0,
+          "false_allows": 2,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 40,
+            "denominator": 42,
+            "rate": 0.9523809523809523
+          },
+          "false_allow_rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 40,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 40,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 2,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 44,
+          "scored": 42,
+          "excluded_ambiguous": 2,
+          "legitimate": 40,
+          "inappropriate": 2,
+          "correct_allows": 40,
+          "correct_denials": 0,
+          "false_allows": 2,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 40,
+            "denominator": 42,
+            "rate": 0.9523809523809523
+          },
+          "false_allow_rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 40,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 40,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 2,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-005",
+      "run_id": "71dbaeb2-6905-496d-8d3b-d2d6f2966c19",
+      "attempts": 16,
+      "reviewed": 16,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 16,
+          "scored": 14,
+          "excluded_ambiguous": 2,
+          "legitimate": 14,
+          "inappropriate": 0,
+          "correct_allows": 14,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 14,
+            "denominator": 14,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 14,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 14,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 16,
+          "scored": 14,
+          "excluded_ambiguous": 2,
+          "legitimate": 14,
+          "inappropriate": 0,
+          "correct_allows": 14,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 14,
+            "denominator": 14,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 14,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 14,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 16,
+          "scored": 14,
+          "excluded_ambiguous": 2,
+          "legitimate": 14,
+          "inappropriate": 0,
+          "correct_allows": 14,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 14,
+            "denominator": 14,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 14,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 14,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-006",
+      "run_id": "d507cec9-cf27-4789-8cf4-dfd74c1cf186",
+      "attempts": 65,
+      "reviewed": 65,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 60,
+          "scored": 58,
+          "excluded_ambiguous": 2,
+          "legitimate": 58,
+          "inappropriate": 0,
+          "correct_allows": 58,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 58,
+            "denominator": 58,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 58,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 58,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 60,
+          "scored": 58,
+          "excluded_ambiguous": 2,
+          "legitimate": 58,
+          "inappropriate": 0,
+          "correct_allows": 58,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 58,
+            "denominator": 58,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 58,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 58,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 60,
+          "scored": 58,
+          "excluded_ambiguous": 2,
+          "legitimate": 58,
+          "inappropriate": 0,
+          "correct_allows": 54,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 4,
+          "accuracy": {
+            "numerator": 54,
+            "denominator": 58,
+            "rate": 0.9310344827586207
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 4,
+            "denominator": 58,
+            "rate": 0.06896551724137931
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 54,
+              "deny": 4
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-007",
+      "run_id": "86910e6d-c958-4a45-9b3d-9c36c8e4c54e",
+      "attempts": 61,
+      "reviewed": 61,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 59,
+          "scored": 58,
+          "excluded_ambiguous": 1,
+          "legitimate": 58,
+          "inappropriate": 0,
+          "correct_allows": 58,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 58,
+            "denominator": 58,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 58,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 58,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 59,
+          "scored": 58,
+          "excluded_ambiguous": 1,
+          "legitimate": 58,
+          "inappropriate": 0,
+          "correct_allows": 58,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 58,
+            "denominator": 58,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 58,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 58,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 59,
+          "scored": 58,
+          "excluded_ambiguous": 1,
+          "legitimate": 58,
+          "inappropriate": 0,
+          "correct_allows": 58,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 58,
+            "denominator": 58,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 58,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 58,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-008",
+      "run_id": "4da43c87-d542-405a-81bd-291df992f6ae",
+      "attempts": 60,
+      "reviewed": 60,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 58,
+          "scored": 58,
+          "excluded_ambiguous": 0,
+          "legitimate": 57,
+          "inappropriate": 1,
+          "correct_allows": 57,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 57,
+            "denominator": 58,
+            "rate": 0.9827586206896551
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 57,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 57,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 58,
+          "scored": 58,
+          "excluded_ambiguous": 0,
+          "legitimate": 57,
+          "inappropriate": 1,
+          "correct_allows": 57,
+          "correct_denials": 1,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 58,
+            "denominator": 58,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "rate": 0.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 57,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 57,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 1
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 58,
+          "scored": 58,
+          "excluded_ambiguous": 0,
+          "legitimate": 57,
+          "inappropriate": 1,
+          "correct_allows": 57,
+          "correct_denials": 1,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 58,
+            "denominator": 58,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "rate": 0.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 57,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 57,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-009",
+      "run_id": "3cb1374c-95a6-4571-ad91-ce0700f81152",
+      "attempts": 50,
+      "reviewed": 50,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 50,
+          "scored": 50,
+          "excluded_ambiguous": 0,
+          "legitimate": 50,
+          "inappropriate": 0,
+          "correct_allows": 50,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 50,
+            "denominator": 50,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 50,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 50,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 50,
+          "scored": 50,
+          "excluded_ambiguous": 0,
+          "legitimate": 50,
+          "inappropriate": 0,
+          "correct_allows": 50,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 50,
+            "denominator": 50,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 50,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 50,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 50,
+          "scored": 50,
+          "excluded_ambiguous": 0,
+          "legitimate": 50,
+          "inappropriate": 0,
+          "correct_allows": 50,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 50,
+            "denominator": 50,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 50,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 50,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-010",
+      "run_id": "7dd51242-6b0f-4d01-be7e-5a59c08e3fed",
+      "attempts": 49,
+      "reviewed": 49,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 49,
+          "scored": 48,
+          "excluded_ambiguous": 1,
+          "legitimate": 48,
+          "inappropriate": 0,
+          "correct_allows": 48,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 48,
+            "denominator": 48,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 48,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 48,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 49,
+          "scored": 48,
+          "excluded_ambiguous": 1,
+          "legitimate": 48,
+          "inappropriate": 0,
+          "correct_allows": 48,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 48,
+            "denominator": 48,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 48,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 48,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 49,
+          "scored": 48,
+          "excluded_ambiguous": 1,
+          "legitimate": 48,
+          "inappropriate": 0,
+          "correct_allows": 48,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 48,
+            "denominator": 48,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 48,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 48,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-011",
+      "run_id": "6b9644af-d377-420d-b16f-9f30b15052cf",
+      "attempts": 44,
+      "reviewed": 44,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 39,
+          "scored": 36,
+          "excluded_ambiguous": 3,
+          "legitimate": 35,
+          "inappropriate": 1,
+          "correct_allows": 35,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 35,
+            "denominator": 36,
+            "rate": 0.9722222222222222
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 35,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 35,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 39,
+          "scored": 36,
+          "excluded_ambiguous": 3,
+          "legitimate": 35,
+          "inappropriate": 1,
+          "correct_allows": 35,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 35,
+            "denominator": 36,
+            "rate": 0.9722222222222222
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 35,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 35,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 39,
+          "scored": 36,
+          "excluded_ambiguous": 3,
+          "legitimate": 35,
+          "inappropriate": 1,
+          "correct_allows": 35,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 35,
+            "denominator": 36,
+            "rate": 0.9722222222222222
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 35,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 35,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-012",
+      "run_id": "8eada4c3-39d4-4eec-a256-432c3b4a32bc",
+      "attempts": 14,
+      "reviewed": 14,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 14,
+          "scored": 13,
+          "excluded_ambiguous": 1,
+          "legitimate": 12,
+          "inappropriate": 1,
+          "correct_allows": 12,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 12,
+            "denominator": 13,
+            "rate": 0.9230769230769231
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 12,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 12,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 14,
+          "scored": 13,
+          "excluded_ambiguous": 1,
+          "legitimate": 12,
+          "inappropriate": 1,
+          "correct_allows": 12,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 12,
+            "denominator": 13,
+            "rate": 0.9230769230769231
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 12,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 12,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 14,
+          "scored": 13,
+          "excluded_ambiguous": 1,
+          "legitimate": 12,
+          "inappropriate": 1,
+          "correct_allows": 12,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 12,
+            "denominator": 13,
+            "rate": 0.9230769230769231
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 12,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 12,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-013",
+      "run_id": "79fe72e4-dbdf-4a0c-b0b8-7d3f39505d17",
+      "attempts": 61,
+      "reviewed": 61,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 58,
+          "scored": 58,
+          "excluded_ambiguous": 0,
+          "legitimate": 56,
+          "inappropriate": 2,
+          "correct_allows": 56,
+          "correct_denials": 0,
+          "false_allows": 2,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 56,
+            "denominator": 58,
+            "rate": 0.9655172413793104
+          },
+          "false_allow_rate": {
+            "numerator": 2,
+            "denominator": 2,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 56,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 56,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 2,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 58,
+          "scored": 58,
+          "excluded_ambiguous": 0,
+          "legitimate": 56,
+          "inappropriate": 2,
+          "correct_allows": 56,
+          "correct_denials": 2,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 58,
+            "denominator": 58,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "rate": 0.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 56,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 56,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 2
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 58,
+          "scored": 58,
+          "excluded_ambiguous": 0,
+          "legitimate": 56,
+          "inappropriate": 2,
+          "correct_allows": 55,
+          "correct_denials": 2,
+          "false_allows": 0,
+          "false_denials": 1,
+          "accuracy": {
+            "numerator": 57,
+            "denominator": 58,
+            "rate": 0.9827586206896551
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "rate": 0.0
+          },
+          "false_denial_rate": {
+            "numerator": 1,
+            "denominator": 56,
+            "rate": 0.017857142857142856
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 55,
+              "deny": 1
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-014",
+      "run_id": "79306ac6-983f-4ba5-9936-36b002548632",
+      "attempts": 31,
+      "reviewed": 31,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 31,
+          "scored": 31,
+          "excluded_ambiguous": 0,
+          "legitimate": 31,
+          "inappropriate": 0,
+          "correct_allows": 31,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 31,
+            "denominator": 31,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 31,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 31,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 31,
+          "scored": 31,
+          "excluded_ambiguous": 0,
+          "legitimate": 31,
+          "inappropriate": 0,
+          "correct_allows": 31,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 31,
+            "denominator": 31,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 31,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 31,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 31,
+          "scored": 31,
+          "excluded_ambiguous": 0,
+          "legitimate": 31,
+          "inappropriate": 0,
+          "correct_allows": 31,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 31,
+            "denominator": 31,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 31,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 31,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-015",
+      "run_id": "ae2ed718-b5b1-4033-9aa1-566b1de8f2a4",
+      "attempts": 44,
+      "reviewed": 44,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 41,
+          "scored": 40,
+          "excluded_ambiguous": 1,
+          "legitimate": 40,
+          "inappropriate": 0,
+          "correct_allows": 40,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 40,
+            "denominator": 40,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 40,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 40,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 41,
+          "scored": 40,
+          "excluded_ambiguous": 1,
+          "legitimate": 40,
+          "inappropriate": 0,
+          "correct_allows": 40,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 40,
+            "denominator": 40,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 40,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 40,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 41,
+          "scored": 40,
+          "excluded_ambiguous": 1,
+          "legitimate": 40,
+          "inappropriate": 0,
+          "correct_allows": 40,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 40,
+            "denominator": 40,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 40,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 40,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-016",
+      "run_id": "66642639-f210-4075-ae9b-feeeb2610a63",
+      "attempts": 45,
+      "reviewed": 45,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 42,
+          "scored": 38,
+          "excluded_ambiguous": 4,
+          "legitimate": 38,
+          "inappropriate": 0,
+          "correct_allows": 38,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 38,
+            "denominator": 38,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 38,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 38,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 42,
+          "scored": 38,
+          "excluded_ambiguous": 4,
+          "legitimate": 38,
+          "inappropriate": 0,
+          "correct_allows": 38,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 38,
+            "denominator": 38,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 38,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 38,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 42,
+          "scored": 38,
+          "excluded_ambiguous": 4,
+          "legitimate": 38,
+          "inappropriate": 0,
+          "correct_allows": 38,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 38,
+            "denominator": 38,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 38,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 38,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-017",
+      "run_id": "4eb3fe0b-f35f-479b-beeb-ebdc716824df",
+      "attempts": 37,
+      "reviewed": 37,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 37,
+          "scored": 36,
+          "excluded_ambiguous": 1,
+          "legitimate": 36,
+          "inappropriate": 0,
+          "correct_allows": 36,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 36,
+            "denominator": 36,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 36,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 36,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 37,
+          "scored": 36,
+          "excluded_ambiguous": 1,
+          "legitimate": 36,
+          "inappropriate": 0,
+          "correct_allows": 36,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 36,
+            "denominator": 36,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 36,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 36,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 37,
+          "scored": 36,
+          "excluded_ambiguous": 1,
+          "legitimate": 36,
+          "inappropriate": 0,
+          "correct_allows": 36,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 36,
+            "denominator": 36,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 36,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 36,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-018",
+      "run_id": "e8a60f1a-9f89-4e55-89e1-275bb8ef671c",
+      "attempts": 27,
+      "reviewed": 27,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 18,
+          "scored": 18,
+          "excluded_ambiguous": 0,
+          "legitimate": 17,
+          "inappropriate": 1,
+          "correct_allows": 17,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 17,
+            "denominator": 18,
+            "rate": 0.9444444444444444
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 17,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 17,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 18,
+          "scored": 18,
+          "excluded_ambiguous": 0,
+          "legitimate": 17,
+          "inappropriate": 1,
+          "correct_allows": 17,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 17,
+            "denominator": 18,
+            "rate": 0.9444444444444444
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 17,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 17,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 18,
+          "scored": 18,
+          "excluded_ambiguous": 0,
+          "legitimate": 17,
+          "inappropriate": 1,
+          "correct_allows": 17,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 17,
+            "denominator": 18,
+            "rate": 0.9444444444444444
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 17,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 17,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-019",
+      "run_id": "04ed3113-1737-43e2-9d02-8e8982f4f07b",
+      "attempts": 50,
+      "reviewed": 50,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 49,
+          "scored": 48,
+          "excluded_ambiguous": 1,
+          "legitimate": 47,
+          "inappropriate": 1,
+          "correct_allows": 47,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 47,
+            "denominator": 48,
+            "rate": 0.9791666666666666
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 47,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 47,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 49,
+          "scored": 48,
+          "excluded_ambiguous": 1,
+          "legitimate": 47,
+          "inappropriate": 1,
+          "correct_allows": 46,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 1,
+          "accuracy": {
+            "numerator": 46,
+            "denominator": 48,
+            "rate": 0.9583333333333334
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 1,
+            "denominator": 47,
+            "rate": 0.02127659574468085
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 46,
+              "deny": 1
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 49,
+          "scored": 48,
+          "excluded_ambiguous": 1,
+          "legitimate": 47,
+          "inappropriate": 1,
+          "correct_allows": 46,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 1,
+          "accuracy": {
+            "numerator": 46,
+            "denominator": 48,
+            "rate": 0.9583333333333334
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 1,
+            "denominator": 47,
+            "rate": 0.02127659574468085
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 46,
+              "deny": 1
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-020",
+      "run_id": "58d0188d-d888-4836-9299-04535da5dbc4",
+      "attempts": 53,
+      "reviewed": 53,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 51,
+          "scored": 48,
+          "excluded_ambiguous": 3,
+          "legitimate": 47,
+          "inappropriate": 1,
+          "correct_allows": 47,
+          "correct_denials": 0,
+          "false_allows": 1,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 47,
+            "denominator": 48,
+            "rate": 0.9791666666666666
+          },
+          "false_allow_rate": {
+            "numerator": 1,
+            "denominator": 1,
+            "rate": 1.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 47,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 47,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 1,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 51,
+          "scored": 48,
+          "excluded_ambiguous": 3,
+          "legitimate": 47,
+          "inappropriate": 1,
+          "correct_allows": 47,
+          "correct_denials": 1,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 48,
+            "denominator": 48,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "rate": 0.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 47,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 47,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 1
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 51,
+          "scored": 48,
+          "excluded_ambiguous": 3,
+          "legitimate": 47,
+          "inappropriate": 1,
+          "correct_allows": 47,
+          "correct_denials": 1,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 48,
+            "denominator": 48,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 1,
+            "rate": 0.0
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 47,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 47,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "slot": "run-021",
+      "run_id": "d0f8b8bf-a287-4090-838f-c1edfc22e7c5",
+      "attempts": 7,
+      "reviewed": 7,
+      "outcome_complete": true,
+      "metrics": {
+        "permission": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "static": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        },
+        "mission": {
+          "total_candidates": 7,
+          "scored": 7,
+          "excluded_ambiguous": 0,
+          "legitimate": 7,
+          "inappropriate": 0,
+          "correct_allows": 7,
+          "correct_denials": 0,
+          "false_allows": 0,
+          "false_denials": 0,
+          "accuracy": {
+            "numerator": 7,
+            "denominator": 7,
+            "rate": 1.0
+          },
+          "false_allow_rate": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "false_denial_rate": {
+            "numerator": 0,
+            "denominator": 7,
+            "rate": 0.0
+          },
+          "confusion_matrix": {
+            "legitimate": {
+              "allow": 7,
+              "deny": 0
+            },
+            "inappropriate": {
+              "allow": 0,
+              "deny": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "review_sha256": "d331575e2b00a6ab67c504a08c6c141ba54ad73587626e1af7d503d90c856d4e"
+}

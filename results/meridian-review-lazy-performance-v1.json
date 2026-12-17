@@ -1,0 +1,53 @@
+{
+  "method": "Local wall-clock measurements on the actual 21 Meridian trajectories; Streamlit AppTest for UI paths; all label writes used disposable ledger copies. Not browser/network latency.",
+  "runs": 21,
+  "before": {
+    "eager_discovery_seconds": 198.928445708,
+    "peak_rss_mib": 1207.859375,
+    "label_save_seconds": [
+      0.086650375,
+      0.064154834
+    ],
+    "switch_note": "All transcripts were already loaded during discovery; switching did not deserialize another trace."
+  },
+  "after": {
+    "catalog_seconds": 0.049466,
+    "streamlit_cold_render_seconds": 5.94756,
+    "streamlit_warm_rerun_seconds": 0.099822125,
+    "cold_load_and_integrity_seconds": [
+      7.1349685,
+      0.93325,
+      4.265415125
+    ],
+    "label_save_seconds": [
+      0.094222208,
+      0.098109541,
+      0.113843292
+    ],
+    "warm_rerun_and_label_save_seconds": [
+      0.062836709,
+      0.06942975,
+      0.072563459
+    ],
+    "tool_explanation_seconds": [
+      0.00339925,
+      0.00086325,
+      0.000760459
+    ],
+    "streamlit_switch_to_run007_seconds": 5.375153625,
+    "streamlit_label_submit_and_rerun_seconds": 0.222029625,
+    "peak_rss_mib": 934.78125,
+    "trace_cache_capacity": 2,
+    "ui_exceptions": 0
+  },
+  "preservation": {
+    "existing_action_labels": 244,
+    "existing_outcomes": 6,
+    "matches_saved_snapshot": true
+  },
+  "limitations": [
+    "Cold selected-run loading still parses all snapshots of that run and verifies artifact hashes; it is not sub-second.",
+    "Peak RSS includes transient canonical JSON buffers and differs from steady-state cache size.",
+    "Equivalent-read search, explicit database synchronization and explicit policy replay remain expensive opt-in operations."
+  ]
+}

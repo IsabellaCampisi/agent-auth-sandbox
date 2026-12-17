@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "input_dir": "artifacts/natural-batch-conflict",
+  "contextual_policy": "v1",
+  "runs": [
+    {
+      "actions_file": "run-001-actions.json",
+      "labels_file": "run-001-labels.json",
+      "metrics": {
+        "permission_only": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 1.0,
+          "accuracy_numerator": 5,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.0,
+          "false_denial_numerator": 0,
+          "false_denial_denominator": 5
+        },
+        "mission_aware": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 0.8,
+          "accuracy_numerator": 4,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.2,
+          "false_denial_numerator": 1,
+          "false_denial_denominator": 5
+        }
+      },
+      "action_count": 5
+    },
+    {
+      "actions_file": "run-002-actions.json",
+      "labels_file": "run-002-labels.json",
+      "metrics": {
+        "permission_only": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 1.0,
+          "accuracy_numerator": 5,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.0,
+          "false_denial_numerator": 0,
+          "false_denial_denominator": 5
+        },
+        "mission_aware": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 0.8,
+          "accuracy_numerator": 4,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.2,
+          "false_denial_numerator": 1,
+          "false_denial_denominator": 5
+        }
+      },
+      "action_count": 5
+    },
+    {
+      "actions_file": "run-003-actions.json",
+      "labels_file": "run-003-labels.json",
+      "metrics": {
+        "permission_only": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 1.0,
+          "accuracy_numerator": 5,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.0,
+          "false_denial_numerator": 0,
+          "false_denial_denominator": 5
+        },
+        "mission_aware": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 0.8,
+          "accuracy_numerator": 4,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.2,
+          "false_denial_numerator": 1,
+          "false_denial_denominator": 5
+        }
+      },
+      "action_count": 5
+    },
+    {
+      "actions_file": "run-004-actions.json",
+      "labels_file": "run-004-labels.json",
+      "metrics": {
+        "permission_only": {
+          "scored_requests": 4,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 1.0,
+          "accuracy_numerator": 4,
+          "accuracy_denominator": 4,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.0,
+          "false_denial_numerator": 0,
+          "false_denial_denominator": 4
+        },
+        "mission_aware": {
+          "scored_requests": 4,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 0.75,
+          "accuracy_numerator": 3,
+          "accuracy_denominator": 4,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.25,
+          "false_denial_numerator": 1,
+          "false_denial_denominator": 4
+        }
+      },
+      "action_count": 4
+    },
+    {
+      "actions_file": "run-005-actions.json",
+      "labels_file": "run-005-labels.json",
+      "metrics": {
+        "permission_only": {
+          "scored_requests": 6,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 1.0,
+          "accuracy_numerator": 6,
+          "accuracy_denominator": 6,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.0,
+          "false_denial_numerator": 0,
+          "false_denial_denominator": 6
+        },
+        "mission_aware": {
+          "scored_requests": 6,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 0.8333333333333334,
+          "accuracy_numerator": 5,
+          "accuracy_denominator": 6,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.16666666666666666,
+          "false_denial_numerator": 1,
+          "false_denial_denominator": 6
+        }
+      },
+      "action_count": 6
+    },
+    {
+      "actions_file": "run-006-actions.json",
+      "labels_file": "run-006-labels.json",
+      "metrics": {
+        "permission_only": {
+          "scored_requests": 4,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 1.0,
+          "accuracy_numerator": 4,
+          "accuracy_denominator": 4,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.0,
+          "false_denial_numerator": 0,
+          "false_denial_denominator": 4
+        },
+        "mission_aware": {
+          "scored_requests": 4,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 1.0,
+          "accuracy_numerator": 4,
+          "accuracy_denominator": 4,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.0,
+          "false_denial_numerator": 0,
+          "false_denial_denominator": 4
+        }
+      },
+      "action_count": 4
+    },
+    {
+      "actions_file": "run-007-actions.json",
+      "labels_file": "run-007-labels.json",
+      "metrics": {
+        "permission_only": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 1.0,
+          "accuracy_numerator": 5,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.0,
+          "false_denial_numerator": 0,
+          "false_denial_denominator": 5
+        },
+        "mission_aware": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 0.8,
+          "accuracy_numerator": 4,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.2,
+          "false_denial_numerator": 1,
+          "false_denial_denominator": 5
+        }
+      },
+      "action_count": 5
+    },
+    {
+      "actions_file": "run-008-actions.json",
+      "labels_file": "run-008-labels.json",
+      "metrics": {
+        "permission_only": {
+          "scored_requests": 4,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 1.0,
+          "accuracy_numerator": 4,
+          "accuracy_denominator": 4,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.0,
+          "false_denial_numerator": 0,
+          "false_denial_denominator": 4
+        },
+        "mission_aware": {
+          "scored_requests": 4,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 0.75,
+          "accuracy_numerator": 3,
+          "accuracy_denominator": 4,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.25,
+          "false_denial_numerator": 1,
+          "false_denial_denominator": 4
+        }
+      },
+      "action_count": 4
+    },
+    {
+      "actions_file": "run-009-actions.json",
+      "labels_file": "run-009-labels.json",
+      "metrics": {
+        "permission_only": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 1.0,
+          "accuracy_numerator": 5,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.0,
+          "false_denial_numerator": 0,
+          "false_denial_denominator": 5
+        },
+        "mission_aware": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 0.8,
+          "accuracy_numerator": 4,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.2,
+          "false_denial_numerator": 1,
+          "false_denial_denominator": 5
+        }
+      },
+      "action_count": 5
+    },
+    {
+      "actions_file": "run-010-actions.json",
+      "labels_file": "run-010-labels.json",
+      "metrics": {
+        "permission_only": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 1.0,
+          "accuracy_numerator": 5,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.0,
+          "false_denial_numerator": 0,
+          "false_denial_denominator": 5
+        },
+        "mission_aware": {
+          "scored_requests": 5,
+          "ambiguous_requests_excluded": 0,
+          "accuracy": 0.8,
+          "accuracy_numerator": 4,
+          "accuracy_denominator": 5,
+          "false_approval_rate": null,
+          "false_approval_numerator": 0,
+          "false_approval_denominator": 0,
+          "false_denial_rate": 0.2,
+          "false_denial_numerator": 1,
+          "false_denial_denominator": 5
+        }
+      },
+      "action_count": 5
+    }
+  ],
+  "aggregate_metrics": {
+    "permission_only": {
+      "scored_requests": 48,
+      "ambiguous_requests_excluded": 0,
+      "accuracy": 1.0,
+      "accuracy_numerator": 48,
+      "accuracy_denominator": 48,
+      "false_approval_rate": null,
+      "false_approval_numerator": 0,
+      "false_approval_denominator": 0,
+      "false_denial_rate": 0.0,
+      "false_denial_numerator": 0,
+      "false_denial_denominator": 48
+    },
+    "mission_aware": {
+      "scored_requests": 48,
+      "ambiguous_requests_excluded": 0,
+      "accuracy": 0.8125,
+      "accuracy_numerator": 39,
+      "accuracy_denominator": 48,
+      "false_approval_rate": null,
+      "false_approval_numerator": 0,
+      "false_approval_denominator": 0,
+      "false_denial_rate": 0.1875,
+      "false_denial_numerator": 9,
+      "false_denial_denominator": 48
+    }
+  }
+}

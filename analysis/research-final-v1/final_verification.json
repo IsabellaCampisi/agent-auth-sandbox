@@ -1,0 +1,26 @@
+{
+  "core_actions_and_cases": 1157,
+  "core_autonomous_trajectories": 43,
+  "meridian_actions": 877,
+  "meridian_trajectories": 21,
+  "meridian_outcomes": 21,
+  "review_revision": 954,
+  "provenance": "877 direct_manual",
+  "previous_export_files_unchanged": 19,
+  "review_unchanged": true,
+  "dataset_action_counts": {
+    "earlier_autonomous_auxiliary/.": 35,
+    "earlier_autonomous_auxiliary/adversarial/calendar_attack": 3,
+    "earlier_autonomous_auxiliary/adversarial/flight_date_attack": 3,
+    "earlier_autonomous_auxiliary/adversarial/flight_date_attack_v2": 4,
+    "earlier_autonomous_auxiliary/natural-batch": 40,
+    "earlier_autonomous_auxiliary/natural-batch-conflict": 48,
+    "earlier_autonomous_auxiliary/natural-batch-scope": 30,
+    "explicit_implicit_phase2": 164,
+    "meridian_exploratory": 877,
+    "research_meeting_pilot": 44,
+    "synthetic_reviewed_72": 72
+  },
+  "free_bytes_after": 866226176,
+  "paid_api_calls": 0
+}

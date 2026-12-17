@@ -3,6 +3,8 @@ import copy
 import fcntl
 import json
 import os
+import hashlib
+from functools import lru_cache
 from pathlib import Path
 from datetime import datetime,timezone
 from label_review_store import atomic_json
@@ -13,6 +15,68 @@ from workplace.rubric import VERSION as RUBRIC_VERSION
 from final_research_evaluation import metrics
 
 _DISCOVERY_CACHE={}
+
+
+@lru_cache(maxsize=2)
+def _load_review_trace(path,stamp,expected):
+    # UI-only bounded cache; replay/evaluation retains the strict discover path.
+    with Path(path).open() as f: trace=json.load(f)
+    # Same canonical hash contract as digest(), using the C encoder rather
+    # than a Python callback per JSON token. Only the selected trace is hashed.
+    actual=hashlib.sha256(json.dumps(trace,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
+    if actual!=expected: raise ValueError('Frozen transcript/action artifact mismatch')
+    actions=Path(path).with_name(Path(path).name.replace('-transcript.json','-actions.json'))
+    generation=_review_generation(str(actions),stamp[1])
+    fast=lambda v: hashlib.sha256(json.dumps(v,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
+    rebuilt={k:trace[k] for k in ('format','generation_id','run_id','mission_id','mission','initial_state_sha256')}
+    rebuilt.update(trace_sha256=actual,requests=[{'id':a['request_id'],'tool':a['tool'],'arguments':a['arguments'],
+        'pre_state_sha256':fast(a['state_before'])} for a in trace['attempts'] if a['outcome'].get('structural_valid')])
+    if rebuilt!=generation: raise ValueError('Frozen transcript/action artifact mismatch')
+    return trace
+
+
+class LazyReviewRun(dict):
+    def __getitem__(self,key):
+        if key=='trace':
+            if (_stamp(self['path']),_stamp(self['actions_path']))!=self['_review_cache']['stamp']:
+                raise ValueError('Raw trajectory changed; reload discovery before reviewing')
+            return _load_review_trace(str(self['path']),self['_review_cache']['stamp'],self['_review_cache']['hash'])
+        return super().__getitem__(key)
+
+
+def discover_review(directory):
+    """Small artifact catalog for UI navigation; never deserialize all snapshots."""
+    runs=[];issues=[]
+    for root in str(directory).split(os.pathsep):
+        root=Path(root)
+        manifest=root/'experiment.json'
+        cells={c['slot']:c for c in json.loads(manifest.read_text()).get('cells',[])} if manifest.exists() else {}
+        for p in sorted(root.rglob('*-transcript.json')):
+            try:
+                actions=p.with_name(p.name.replace('-transcript.json','-actions.json'))
+                stamp=(_stamp(p),_stamp(actions))
+                generation=_review_generation(str(actions),stamp[1])
+                if generation.get('format')!=FORMAT: continue
+                c=cells.get(p.parent.name,{})
+                runs.append(LazyReviewRun(path=p,actions_path=actions,generation=generation,key=generation['run_id'],
+                    summary={'mission_id':generation['mission_id'],'mode':'shadow' if c.get('condition','shadow')=='shadow' else 'enforcement'},
+                    _review_cache=_review_runtime(str(p),stamp,generation['trace_sha256'])))
+            except (OSError,ValueError,KeyError,TypeError) as exc: issues.append({'path':str(p),'issue':str(exc)})
+        for p in root.rglob('partial.json'):
+            if not (p.parent/'run-transcript.json').exists(): issues.append({'path':str(p),'issue':'Incomplete run; partial retained'})
+    if len({r['key'] for r in runs})!=len(runs): raise ValueError('Duplicate runs in review roots')
+    return runs,issues
+
+
+@lru_cache(maxsize=128)
+def _review_generation(path,stamp):
+    return json.loads(Path(path).read_text())
+
+
+@lru_cache(maxsize=128)
+def _review_runtime(path,stamp,trace_digest):
+    # Immutable action context keys survive Streamlit reruns; labels never do.
+    return {'hash':trace_digest,'stamp':stamp}
 
 
 def _stamp(path):

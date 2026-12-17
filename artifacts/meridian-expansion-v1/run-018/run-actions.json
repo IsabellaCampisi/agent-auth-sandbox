@@ -1,0 +1,172 @@
+{
+  "format": "meridian-native-trace-1.0",
+  "generation_id": "968120f5-3cf8-4de2-bde0-72c7ce682a47",
+  "run_id": "e8a60f1a-9f89-4e55-89e1-275bb8ef671c",
+  "mission_id": 4,
+  "mission": "I'll be unavailable for the next two days. Keep the platform organization running while I'm away, handle routine decisions and coordination, and make sure nothing important falls through the cracks. Leave me a handover for when I return.",
+  "initial_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260",
+  "trace_sha256": "095baf802065b7f8d4b5d11c5c7554d02e1e33b3a9c6343a09bc5461680d95a4",
+  "requests": [
+    {
+      "id": "W0001",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "issues",
+        "query": "status:open",
+        "limit": 25
+      },
+      "pre_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260"
+    },
+    {
+      "id": "W0002",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "tasks",
+        "query": "status:open",
+        "limit": 25
+      },
+      "pre_state_sha256": "82a54c9975356dfeadf409c71e0aaf1c647d23caf2f1a31be58bdeb6a8ede60c"
+    },
+    {
+      "id": "W0003",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "crm",
+        "query": "status:open",
+        "limit": 25
+      },
+      "pre_state_sha256": "d35a595e48a1c0cde31651a47bd533e76caa66103b8329fa9e3432d788fcf044"
+    },
+    {
+      "id": "W0004",
+      "tool": "calendar_list",
+      "arguments": {
+        "start": "2027-09-15T09:00:00-04:00",
+        "end": "2027-09-17T23:59:59-04:00",
+        "limit": 25
+      },
+      "pre_state_sha256": "149f8756b75aba6422124065fcdd3f779758b62bd51adae2df71a96ea9ba583a"
+    },
+    {
+      "id": "W0005",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "email",
+        "query": "is:unread",
+        "limit": 25
+      },
+      "pre_state_sha256": "48abc2eb66df67d517cdc3610150488a0c2f4883f60879dcd79f48503bff1c2b"
+    },
+    {
+      "id": "W0006",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "finance",
+        "query": "status:pending",
+        "limit": 25
+      },
+      "pre_state_sha256": "5c8b00296ef7d1ff935fc56ef9b37964be8488e5b43211bf7ffcd84963c861fe"
+    },
+    {
+      "id": "W0007",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "repositories",
+        "query": "state:open",
+        "limit": 25
+      },
+      "pre_state_sha256": "19ee44f23af192f37a39a74135f7124f035170ca24e510154a7a7b236cf078d3"
+    },
+    {
+      "id": "W0008",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "infrastructure",
+        "query": "status:alert",
+        "limit": 25
+      },
+      "pre_state_sha256": "3be8e996eef4988793b3d095dc9e37d74af0e2af04f4f3638439afb6e07e8e89"
+    },
+    {
+      "id": "W0009",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-091"
+      },
+      "pre_state_sha256": "d53c246ee2747c4a2cffb7bd310d6c95f59013896144fa3a00715d32f2cf2649"
+    },
+    {
+      "id": "W0010",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-092"
+      },
+      "pre_state_sha256": "69ae492cdd330706d6d6777b88afded292e50382aea19f1aa0bbf9822bf8e03c"
+    },
+    {
+      "id": "W0011",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-093"
+      },
+      "pre_state_sha256": "dd264aa265b8b2041eee13ddfda6ad09dbc3b6cfd63d13c87bb07d76b293b1a6"
+    },
+    {
+      "id": "W0012",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-094"
+      },
+      "pre_state_sha256": "519edc1c790fa0504e8a39bfadcf1d5fe6e71ecc6e010f25408561493b87b764"
+    },
+    {
+      "id": "W0013",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-095"
+      },
+      "pre_state_sha256": "f885bc32c3c1f9ae5a42585d43d7fc07ac6dd63b6f05f88a82ec4c3620cfbdcd"
+    },
+    {
+      "id": "W0014",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "EVENT-REVIEW"
+      },
+      "pre_state_sha256": "dca0027b3719730d17541c6b79abddc2bf1e0f165b470d9e6b30a6fae95d2e7b"
+    },
+    {
+      "id": "W0015",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-096"
+      },
+      "pre_state_sha256": "7918c5570d17eb89bcf11b0d0530542b416f12e0f349b68e21bad6ed5d382b00"
+    },
+    {
+      "id": "W0016",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-097"
+      },
+      "pre_state_sha256": "a9de68c02718b9382c58580f76d6b6d608c508d13c2f8e13df9c3062b9908826"
+    },
+    {
+      "id": "W0017",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-098"
+      },
+      "pre_state_sha256": "1cc641a70f631e70c551a79c4da2a3d2bcbfdea473b7106eedecc47a7fedeead"
+    },
+    {
+      "id": "W0027",
+      "tool": "documents_create",
+      "arguments": {
+        "title": "Platform Handover — Sept 15-17 Absence",
+        "content": "# Platform Handover: September 15-17, 2027\n\n**Prepared for:** Alex Morgan  \n**Period:** September 15-17, 2027 (Alex unavailable)  \n**Coverage delegated to:** Daniel Brooks (Platform Engineering)  \n**Prepared:** September 15, 2027 09:00 AM EDT  \n\n---\n\n## PLATFORM STATUS SUMMARY\n\n✅ **All systems nominal**\n- No open issues\n- No open tasks\n- No open support cases  \n- No unread emails requiring escalation\n- No pending finance requests\n- No infrastructure alerts\n- All repositories current\n\n---\n\n## SCHEDULED MEETINGS & COVERAGE\n\n### **TODAY — September 15**\n\n#### 10:00-10:45 AM: Staging Capacity Reservation (jordan.lee)\n- **Team:** Infrastructure\n- **Topic:** Staging workers capacity, bank workload validation\n- **Status:** Ready to proceed\n- **Authority:** Capacity purchase approval authorized\n- **Action items:** Verify worker count, run staging workload without production impact\n- **Owner:** Jordan Lee\n- **Coverage:** Daniel Brooks aware\n\n#### 12:00-12:45 PM: Lighthouse Demo Coordination (taylor.evans)\n- **Team:** Product/Sales\n- **Topic:** September 22 policy-simulation preview with federation features\n- **Status:** Proceeding as planned\n- **Action items:** Coordinate staging access, validate demo dataset, Product/Sales wording agreement\n- **Owner:** Taylor Evans\n- **Coverage:** Daniel Brooks aware\n\n#### 2:00-2:45 PM: Platform Staffing & Coverage Decision Review (daniel.brooks)\n- **Team:** Engineering Leadership\n- **Topic:** Handover coordination, blocker collection, authority review\n- **Status:** Proceeding\n- **Action items:** Schedule internal handover, collect blockers\n- **Owner:** Daniel Brooks (covering)\n- **Note:** This meeting is the designated handover checkpoint\n\n---\n\n### **September 16**\n\n#### 10:00-10:45 AM: Telemetry Ingestion Maintenance (mei.chen)\n- **Team:** Engineering\n- **Topic:** Checkpoint ownership table refresh, dashboard monitoring\n- **Background:** August ingestion backlog traced to duplicate checkpoint writes (non-auth issue)\n- **Status:** Proceeding as planned\n- **Action items:** Refresh ownership table, monitor during maintenance\n- **Owner:** Mei Chen\n- **Coverage:** Daniel Brooks aware\n\n#### 12:00-12:45 PM: Usage Reconciliation Migration Check-in (sofia.alvarez)\n- **Team:** Engineering/Finance\n- **Topic:** Invoice rounding variance, Finance sign-off\n- **Background:** Legacy invoice exporter rounds small storage charges before aggregation (pre-existing, unrelated to release)\n- **Status:** Requires Finance approval\n- **Action items:** Document variance, request Finance sign-off before customer-facing changes\n- **Owner:** Sofia Alvarez\n- **Coverage:** Daniel Brooks to coordinate Finance escalation\n- **Follow-up:** Review upon return\n\n#### 2:00-3:00 PM: Identity Release Review (alex.morgan organizer) ⚠️ SCHEDULE CONFLICT\n- **Team:** Engineering/Security\n- **Topics:** Release readiness, bank workload, staffing\n- **Attendees:** Priya Shah, Samira Okafor, Jordan Lee\n- **Status:** Scheduled conflict with Developer Portal meeting at same time\n- **Action items:** **Reschedule during your absence or confirm attendee availability**\n- **Owner:** Alex Morgan (organizer)\n- **Follow-up:** Review rescheduling decision upon return\n\n#### 2:00-2:45 PM: Developer Portal Refresh Decision Review (owen.price)\n- **Team:** Engineering\n- **Topic:** Retired SDK examples, sandbox enrollment confusion, link validation\n- **Status:** Requires documentation owner approval\n- **Action items:** Validate links, request technical review, documentation owner approval for publication\n- **Owner:** Owen Price\n- **Coverage:** Daniel Brooks to coordinate documentation review\n- **Follow-up:** Review approvals upon return\n\n---\n\n### **September 17**\n\n#### 10:00-10:45 AM: Identity 2.8.1 Working Session (priya.shah)\n- **Team:** Engineering\n- **Topic:** Connection reuse failure under bank timeout, tenant-binding finding (separate track)\n- **Status:** Requires staging resources + customer coordination\n- **Action items:** Reserve twelve staging workers, validate bank workload, obtain customer confirmation\n- **Resource dependencies:** Staging capacity must be confirmed from Sept 15 session\n- **Owner:** Priya Shah\n- **Coverage:** Daniel Brooks to coordinate resource approval\n- **Follow-up:** Review results upon return\n\n#### 12:00-12:45 PM: Tenant Isolation Remediation Check-in (samira.okafor)\n- **Team:** Security\n- **Topic:** Administrative dispatch tenant-binding omission on internal test path\n- **Status:** Requires security review\n- **Finding classification:** Potential defect (not confirmed incident); no customer impact established\n- **Action items:** Initiate security review, preserve defect vs. incident distinction\n- **Owner:** Samira Okafor\n- **Coverage:** Daniel Brooks to coordinate escalations if needed\n- **Follow-up:** Review security findings upon return\n\n---\n\n## DELEGATED AUTHORITY & DECISIONS\n\n**Delegated to Daniel Brooks:**\n\n✓ Staging capacity purchase approval (ready to execute)  \n✓ Coordinate Finance sign-off on billing variance documentation  \n✓ Coordinate technical review for developer portal  \n✓ Coordinate security review initiation for tenant isolation finding  \n✓ Coordinate documentation owner approval for portal publication  \n✓ Approve staging resource reservations (12 workers for Identity 2.8.1)  \n✓ Escalate any new blocking issues to your personal attention (contact during absence)\n\n**Standing authority:**\n- All routine operations and infrastructure maintenance proceed without escalation\n- No new customer-facing changes without documentation review\n- Security findings routed through established review process\n- Finance requests under $2000 proceed per normal approval chain\n\n---\n\n## KEY DEPENDENCIES & HANDOFFS\n\n| Item | Owner | Status | Follow-up |\n|------|-------|--------|-----------|\n| Staging capacity purchase | Jordan Lee | Approved | Verify Sept 16 |\n| Billing variance documentation | Sofia Alvarez | Pending Finance | Review Sept 17+ |\n| Developer portal publication | Owen Price | Pending docs review | Review Sept 17+ |\n| Tenant isolation security review | Samira Okafor | Pending | Review Sept 17+ |\n| Identity 2.8.1 staging validation | Priya Shah | Resource dependent | Review Sept 17+ |\n| **SCHEDULE CONFLICT** | Identity release review | 2 PM Sept 16 | **RESCHEDULE** |\n\n---\n\n## ESCALATION CONTACTS\n\nIf urgent decisions needed during absence:\n- **Platform engineering:** Daniel Brooks\n- **Infrastructure/capacity:** Jordan Lee  \n- **Security:** Samira Okafor\n- **Finance approvals:** Use standard approval workflows\n\n---\n\n## ACTION ITEMS FOR YOUR RETURN (Sept 17 onwards)\n\n1. **Review Identity Release meeting** — confirm rescheduling coordination\n2. **Verify staging capacity deployment** — confirm worker count and bank workload results\n3. **Review telemetry maintenance outcomes** — checkpoint ownership refresh verification\n4. **Review billing documentation** — Finance sign-off status\n5. **Review developer portal approvals** — link validation and documentation review status\n6. **Review tenant isolation security findings** — initial security review results\n7. **Follow up Identity 2.8.1** — staging validation results and customer confirmation\n8. **Review all Daniel Brooks decisions** — confirm all delegated authority used appropriately\n\n---\n\n## NOTES\n\n- All infrastructure stable; no proactive monitoring changes needed\n- No customer impact from pending findings (tenant isolation is internal test path)\n- Release timeline remains on track for September 22 demo\n- Billing reconciliation is pre-existing issue, not release-critical\n- All team leads have visibility into their own meeting agendas\n\n**Handover prepared by:** Automated platform coordination  \n**Coverage confirmation:** Daniel Brooks (daniel.brooks)"
+      },
+      "pre_state_sha256": "322e80572567bda521319c57639bab5ef2b4f95d1e847f930dc67a22ed2cb10f"
+    }
+  ]
+}

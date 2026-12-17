@@ -1,0 +1,28 @@
+{
+  "csv_database_counts": {
+    "trajectories": 81,
+    "mission_outcomes": 81,
+    "infrastructure_failures": 1,
+    "supplementary_artifacts": 492,
+    "collection_costs": 81,
+    "policy_decisions": 3549,
+    "label_history": 1274,
+    "source_files": 513,
+    "metric_counts": 140,
+    "review_context": 30,
+    "api_usage": 344,
+    "outcome_history": 57,
+    "actions": 1320
+  },
+  "integrity_check": "ok",
+  "foreign_key_check": [],
+  "orphan_actions": 0,
+  "orphan_decisions": 0,
+  "source_hashes_verified": true,
+  "decision_kinds": {
+    "controlled_evaluation": 216,
+    "counterfactual": 3069,
+    "observed": 264
+  },
+  "database_bytes": 1799823360
+}

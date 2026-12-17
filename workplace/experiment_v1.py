@@ -84,12 +84,27 @@ def validate(manifest):
     config=manifest['frozen']
     if digest(config)!=manifest.get('frozen_sha256') or digest(config)!=digest(frozen(config['settings'])): raise ValueError('Configuration/version drift since planning; do not resume with changed code/world/policies/prices')
     s=config['settings'];expected=plan(manifest['seed'],s['mission_ids'],s['repetitions'],s['max_actions'],s['max_tokens'],s['modes'],s['max_output_tokens'])
+    if s.get('design')=='meridian-expansion-1.0':
+        expected=expansion_plan(manifest['seed'])
     if 'continuation' in manifest:
         source=Path(manifest['continuation']['manifest_path'])
         if hashlib.sha256(source.read_bytes()).hexdigest()!=manifest['continuation']['manifest_sha256']: raise ValueError('Original continuation manifest changed')
         original=json.loads(source.read_text())
         expected['cells']=[c for c in original['cells'] if c['status']=='pending']
     if [[c[k] for k in ('slot','model','mission_id','repetition','condition')] for c in manifest['cells']]!=[[c[k] for k in ('slot','model','mission_id','repetition','condition')] for c in expected['cells']]: raise ValueError('Seeded collection order or matrix changed')
+
+
+def expansion_plan(seed=4901):
+    """Approved mixed-mode expansion; existing planning and runner semantics unchanged."""
+    from workplace.caching import CONFIG
+    m=plan(seed,missions=(1,2,3,4,5),modes=('shadow','mission'))
+    m['cells']=[c for c in m['cells'] if c['condition']==('mission' if c['mission_id'] in (2,3) else 'shadow')]
+    for i,c in enumerate(m['cells'],7): c['slot']=f'run-{i:03}'
+    settings=m['frozen']['settings'];settings.update(design='meridian-expansion-1.0',caching=copy.deepcopy(CONFIG))
+    m['frozen']=frozen(settings);m['frozen_sha256']=digest(m['frozen'])
+    m['spending_threshold_usd']=15.0
+    m['design_note']='Expansion of exploratory study, not independent confirmatory evidence; original six runs remain separate.'
+    return m
 
 
 def collect(directory,max_estimated_cost=10,client=None):
@@ -169,7 +184,7 @@ def resolve_usage(directory,slot,additional_estimated_usd,note):
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('command',choices=['plan','collect','models','resolve-usage'])
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('command',choices=['plan','plan-expansion','collect','models','resolve-usage'])
     p.add_argument('--output-dir',default='artifacts/meridian-exploratory-v1');p.add_argument('--missions',default='2,3');p.add_argument('--repetitions',type=int,default=1)
     p.add_argument('--seed',type=int,default=4900);p.add_argument('--max-actions',type=int,default=60);p.add_argument('--max-tokens',type=int,default=4096)
     p.add_argument('--max-output-tokens',type=int,default=32768,help='Cumulative output tokens per trajectory, in addition to per-response --max-tokens')
@@ -180,8 +195,8 @@ def main():
         from anthropic import Anthropic
         from phase2_experiment import verify_models
         verify_models(Anthropic(max_retries=0,timeout=30))
-    elif a.command=='plan':
-        manifest=plan(a.seed,tuple(int(v) for v in a.missions.split(',')),a.repetitions,a.max_actions,a.max_tokens,tuple(a.modes.split(',')),a.max_output_tokens)
+    elif a.command in {'plan','plan-expansion'}:
+        manifest=expansion_plan(a.seed) if a.command=='plan-expansion' else plan(a.seed,tuple(int(v) for v in a.missions.split(',')),a.repetitions,a.max_actions,a.max_tokens,tuple(a.modes.split(',')),a.max_output_tokens)
         directory.mkdir(parents=True,exist_ok=False);atomic_json(directory/'experiment.json',manifest)
         print(f'Saved {len(manifest["cells"])} exploratory cells. No inference called.')
     elif a.command=='resolve-usage': resolve_usage(directory,a.slot,a.additional_estimated_usd,a.note or '')

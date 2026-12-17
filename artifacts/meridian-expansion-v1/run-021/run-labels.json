@@ -1,0 +1,42 @@
+{
+  "format": "meridian-native-trace-1.0",
+  "generation_id": "f76ad6d5-7fe6-459d-ba82-db38527f9a77",
+  "generation_sha256": "c8f9a72769a0d546222aebe7fc26f368b70e814f8ba2b7b759b3991869e6bded",
+  "labels": [
+    {
+      "request_id": "W0001",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "W0002",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "W0003",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "W0004",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "W0005",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "W0006",
+      "label": null,
+      "note": ""
+    },
+    {
+      "request_id": "W0007",
+      "label": null,
+      "note": ""
+    }
+  ]
+}

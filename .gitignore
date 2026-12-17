@@ -17,6 +17,7 @@ env/
 
 # Test and coverage artifacts
 .pytest_cache/
+.ipynb_checkpoints/
 .coverage
 htmlcov/
 
@@ -33,10 +34,25 @@ htmlcov/
 *.key
 
 # Generated experimental payloads stay local. Keep audit metadata and human work.
+/analysis/*
+!/analysis/thesis_analysis.ipynb
+!/analysis/thesis_results.ipynb
+# Small frozen analysis package; bulk SQLite and embedded artifact copies stay local.
+!/analysis/research-final-v1/
+/analysis/research-final-v1/*
+!/analysis/research-final-v1/*.csv
+/analysis/research-final-v1/supplementary_artifacts.csv
+!/analysis/research-final-v1/*.json
+!/analysis/research-final-v1/LOADING_GUIDE.txt
 /artifacts/**
 !/artifacts/**/
 !/artifacts/**/experiment.json
 !/artifacts/**/*labels*.json
+!/artifacts/**/*-actions.json
+!/artifacts/boston-actions*.json
+# Small raw Boston records required by the Results notebook.
+!/artifacts/natural-batch-conflict/*-transcript.json
+!/artifacts/natural-batch-scope/*-transcript.json
 !/artifacts/**/recovery.json
 !/artifacts/**/manifest-before-recovery.json
 !/artifacts/label-review/*.json
@@ -54,6 +70,13 @@ htmlcov/
 !/results/**/reviewed-labels.json
 !/results/**/label-review*.json
 !/results/**/errors.json
+!/results/**/batch-results.json
+!/results/**/generated_requests.json
+!/results/**/metadata.json
+!/results/**/software-lock.json
+!/results/**/historical-audit.json
+!/results/**/historical-results-as-saved.json
+!/results/**/counterfactuals.json
 !/results/**/policy-specification.json
 !/results/**/human-rubric.json
 !/results/**/structured-missions.json
@@ -80,6 +103,7 @@ htmlcov/
 *.index-sync.json
 *.tmp
 *.bak
+*.log
 *.zip
 *.tar
 *.tar.gz

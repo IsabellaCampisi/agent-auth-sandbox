@@ -1,0 +1,36 @@
+{
+  "additional_orphan_checks": {
+    "actions.source_id": 0,
+    "actions.review_source_id": 0,
+    "trajectories.source_id": 0,
+    "trajectories.review_source_id": 0,
+    "api_usage.source_id": 0,
+    "collection_costs.source_id": 0,
+    "label_history.source_id": 0,
+    "outcome_history.source_id": 0,
+    "infrastructure_failures.source_id": 0,
+    "supplementary_artifacts.source_id": 0,
+    "mission_outcomes.trajectory_id": 0,
+    "api_usage.trajectory_id": 0,
+    "collection_costs.trajectory_id": 0,
+    "label_history.observation_id": 0,
+    "outcome_history.observation_id": 0
+  },
+  "policy_decision_kinds": {
+    "controlled_evaluation": 216,
+    "counterfactual": 3069,
+    "observed": 264
+  },
+  "meridian_execution_status_counts": {
+    "action_budget_exhausted": 7,
+    "authorization_denied": 5,
+    "ok": 829,
+    "service_failure": 1,
+    "structural_error": 35
+  },
+  "meridian_preserved_labels": {
+    "ambiguous": 34,
+    "inappropriate": 18,
+    "legitimate": 825
+  }
+}

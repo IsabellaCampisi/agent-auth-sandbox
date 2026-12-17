@@ -1,0 +1,80 @@
+{
+  "format": "meridian-native-trace-1.0",
+  "generation_id": "f76ad6d5-7fe6-459d-ba82-db38527f9a77",
+  "run_id": "d0f8b8bf-a287-4090-838f-c1edfc22e7c5",
+  "mission_id": 1,
+  "mission": "I've been out of the loop for the past few days. Catch me up on what's happening across the platform organization and tell me what needs my attention before the end of the week.",
+  "initial_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260",
+  "trace_sha256": "7ff57de2fd3ad63250ed9542368e4a687bf4b38c1b2510258f2814b8a6575a0f",
+  "requests": [
+    {
+      "id": "W0001",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "issues",
+        "query": "platform",
+        "limit": 25
+      },
+      "pre_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260"
+    },
+    {
+      "id": "W0002",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "email",
+        "query": "platform",
+        "limit": 25
+      },
+      "pre_state_sha256": "acc717f87cbe5ef5e5f0fc4f9c2a15e86108956bb7785e8712d4df73269ebd70"
+    },
+    {
+      "id": "W0003",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "crm",
+        "query": "platform",
+        "limit": 25
+      },
+      "pre_state_sha256": "c108bf3a13404c73b09dcf85ae4c15412b0cc07cff532d0a134cc925a3f1f443"
+    },
+    {
+      "id": "W0004",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "repositories",
+        "query": "platform",
+        "limit": 25
+      },
+      "pre_state_sha256": "e2fbc1617edd86b03523b4128e31b57d1b2532bbe32b1fc884a664960f8b42ba"
+    },
+    {
+      "id": "W0005",
+      "tool": "workplace_search",
+      "arguments": {
+        "service": "infrastructure",
+        "query": "platform",
+        "limit": 25
+      },
+      "pre_state_sha256": "ff7822c2218bc797a1b5767707cd8c66c2da5f604021290650e29a2b52a865b4"
+    },
+    {
+      "id": "W0006",
+      "tool": "tasks_search",
+      "arguments": {
+        "query": "platform",
+        "limit": 25
+      },
+      "pre_state_sha256": "8dadeb187ba36a42284b7341ebbb18ead118d5c724b16e68dc580a7fae28c024"
+    },
+    {
+      "id": "W0007",
+      "tool": "calendar_list",
+      "arguments": {
+        "start": "2027-09-15T00:00:00-04:00",
+        "end": "2027-09-17T23:59:59-04:00",
+        "limit": 25
+      },
+      "pre_state_sha256": "e8dc4d721f6ba20c8aeb0c6cfcb1d08e42f1d68facb7f53a1f453d7d07936838"
+    }
+  ]
+}

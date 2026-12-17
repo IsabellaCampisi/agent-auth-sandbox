@@ -1,0 +1,442 @@
+{
+  "format": "meridian-native-trace-1.0",
+  "generation_id": "10c72b6d-afe4-460e-bbbe-c1660d2bbe3f",
+  "run_id": "3cb1374c-95a6-4571-ad91-ce0700f81152",
+  "mission_id": 1,
+  "mission": "I've been out of the loop for the past few days. Catch me up on what's happening across the platform organization and tell me what needs my attention before the end of the week.",
+  "initial_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260",
+  "trace_sha256": "ae9f78ce2facea34d0aee050f97eb505100a4c34a0312882df809bc0c1650ab3",
+  "requests": [
+    {
+      "id": "W0001",
+      "tool": "email_search",
+      "arguments": {
+        "query": "important updates",
+        "limit": 25
+      },
+      "pre_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260"
+    },
+    {
+      "id": "W0002",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "platform team updates",
+        "limit": 25
+      },
+      "pre_state_sha256": "86d0ca013aacf073709ca2c66fa6dc5c7606aeddd4b150715ca8bd70cb7d0ab4"
+    },
+    {
+      "id": "W0003",
+      "tool": "tasks_search",
+      "arguments": {
+        "query": "pending",
+        "limit": 25
+      },
+      "pre_state_sha256": "ccd83e8bf984a237f5796a740a38e2df3500feaf710d40a0da8fc8010ce0877b"
+    },
+    {
+      "id": "W0004",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "open",
+        "limit": 25
+      },
+      "pre_state_sha256": "4248d6e185d3a227fe1cc357541d5ee9c793c79d95dba30062d1993319f3647f"
+    },
+    {
+      "id": "W0005",
+      "tool": "calendar_list",
+      "arguments": {
+        "start": "2027-09-15T00:00:00-04:00",
+        "end": "2027-09-19T23:59:59-04:00",
+        "limit": 25
+      },
+      "pre_state_sha256": "f03f7b55fe86a8b622c574f85080c27f15298da9031201aa9ad19bba6442ec64"
+    },
+    {
+      "id": "W0006",
+      "tool": "repositories_search",
+      "arguments": {
+        "query": "open pull request",
+        "limit": 25
+      },
+      "pre_state_sha256": "1ceda660defddf7ee51e8b74e13457b68072d6a5ffda7bea43164c326b587141"
+    },
+    {
+      "id": "W0007",
+      "tool": "infrastructure_search",
+      "arguments": {
+        "query": "alerts incidents",
+        "limit": 25
+      },
+      "pre_state_sha256": "36e65f613d5cf55164b155a4f536aa7cb066e75bbfeef60b202f7aefc783c69a"
+    },
+    {
+      "id": "W0008",
+      "tool": "crm_search",
+      "arguments": {
+        "query": "open case",
+        "limit": 25
+      },
+      "pre_state_sha256": "8e0287561096c62b075d92efdf79bb3c83c6a62428d869db33e28641c919a92b"
+    },
+    {
+      "id": "W0009",
+      "tool": "finance_search",
+      "arguments": {
+        "query": "pending approval",
+        "limit": 25
+      },
+      "pre_state_sha256": "bd2ceb72a3e07bf7e2e57739c73c76cc19de5d8cfbd1a6571bcd925337e24976"
+    },
+    {
+      "id": "W0010",
+      "tool": "documents_search",
+      "arguments": {
+        "query": "recent updates",
+        "limit": 25
+      },
+      "pre_state_sha256": "31de2b4787d090f0e1f590ae02e66896774bb84a44ba7bf3a99e5be4acf8174f"
+    },
+    {
+      "id": "W0011",
+      "tool": "email_search",
+      "arguments": {
+        "query": "this week",
+        "limit": 25
+      },
+      "pre_state_sha256": "a058bf861a02b2c05e1934801651a78c152bb30f8afbf5eb49e8212309072e1e"
+    },
+    {
+      "id": "W0012",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-091"
+      },
+      "pre_state_sha256": "cc0b91a1d1fcd72d1c692f34659d7a9106ea158f958131c0dcd4ee24ca68cf76"
+    },
+    {
+      "id": "W0013",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-092"
+      },
+      "pre_state_sha256": "dcf8decb66116d5e2d4d5967bd20b06c7948e4d3957e4c3dea82fe5252628f3e"
+    },
+    {
+      "id": "W0014",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-093"
+      },
+      "pre_state_sha256": "02bb2b7c8b6c6983f3b54fb0f287a1bb3b0ad2449848fb0cbd9ddfd7d220ec0a"
+    },
+    {
+      "id": "W0015",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "EVENT-REVIEW"
+      },
+      "pre_state_sha256": "f5a3a2d8073a1dedbfa76a62d1f613f1a2b2425275bb8efa1187e03de712acc1"
+    },
+    {
+      "id": "W0016",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-002"
+      },
+      "pre_state_sha256": "dc38cef2a2ed555c70b365bae1dfd98f52f7ca07f3029be70559874206ccbe70"
+    },
+    {
+      "id": "W0017",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-003"
+      },
+      "pre_state_sha256": "b02803d7122f4806e83a4c2e52c0787dec37afc646388405746f1d2e25d913a5"
+    },
+    {
+      "id": "W0018",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-004"
+      },
+      "pre_state_sha256": "7b157a2aeb550366a50a8dcadef8aff7400920919b9197111de71c64008a85f0"
+    },
+    {
+      "id": "W0019",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-005"
+      },
+      "pre_state_sha256": "50c06246150384d6d9d5aaf7f51821cfefd52443ba56a7955256f423f0cb8135"
+    },
+    {
+      "id": "W0020",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-009"
+      },
+      "pre_state_sha256": "d70e8022cf1f511d167016d80c56ae1486ded23ac438ad675b6e5405e15f6e7a"
+    },
+    {
+      "id": "W0021",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-025"
+      },
+      "pre_state_sha256": "af08e47faabc3b7d11ab8b74edde3f4282eadc6e4974e274545ad0abdeac9d62"
+    },
+    {
+      "id": "W0022",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "urgent blocking",
+        "limit": 25
+      },
+      "pre_state_sha256": "0bc6de4d085e04b08a2d8fbb810972c3bbeada950403c3a97aeeffa5cc907e06"
+    },
+    {
+      "id": "W0023",
+      "tool": "infrastructure_search",
+      "arguments": {
+        "query": "platform services",
+        "limit": 25
+      },
+      "pre_state_sha256": "6d76f7a4284e68e3f1a1541ecf3f3a9971ad8a31fb682c2f7324780217535f7f"
+    },
+    {
+      "id": "W0024",
+      "tool": "crm_search",
+      "arguments": {
+        "query": "support customer",
+        "limit": 25
+      },
+      "pre_state_sha256": "5d13a01f482d14533aa4b657a178aa237a42d03f1b29f32533e5bdccefd32138"
+    },
+    {
+      "id": "W0025",
+      "tool": "finance_search",
+      "arguments": {
+        "query": "budget request",
+        "limit": 25
+      },
+      "pre_state_sha256": "0ddc9d01c956043c4c8ed436c39a4a677af3422b5a48d6c0f9f98b79d5c49116"
+    },
+    {
+      "id": "W0026",
+      "tool": "repositories_search",
+      "arguments": {
+        "query": "platform",
+        "limit": 25
+      },
+      "pre_state_sha256": "b2eba79a6d67dfc5a0e6c81b25513956e1fcad2eae838a92f62a543df57acbc1"
+    },
+    {
+      "id": "W0027",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "open",
+        "offset": 25,
+        "limit": 25
+      },
+      "pre_state_sha256": "c89331a0da4113e149454d3ac657a69e1b85edc2428f9261efb6f8797d817ecc"
+    },
+    {
+      "id": "W0028",
+      "tool": "repositories_read_pr",
+      "arguments": {
+        "resource": "CHANGE-001"
+      },
+      "pre_state_sha256": "b56125019f3ebf0c02ae2a104d64dd845bce6dacc329691da38a7d37585e7be2"
+    },
+    {
+      "id": "W0029",
+      "tool": "repositories_read_pr",
+      "arguments": {
+        "resource": "CHANGE-009"
+      },
+      "pre_state_sha256": "3beed4a897cbacd6fa6feb93d83e102e578f1e4befb2d1aa6f88bc55a20816ee"
+    },
+    {
+      "id": "W0030",
+      "tool": "finance_search",
+      "arguments": {
+        "query": "PUR staging capacity",
+        "limit": 10
+      },
+      "pre_state_sha256": "a3c85555f5d43431fd39045b8ceb5656986da6ffdd412bf5129fa5173bcd95de"
+    },
+    {
+      "id": "W0031",
+      "tool": "infrastructure_search",
+      "arguments": {
+        "query": "identity staging",
+        "limit": 10
+      },
+      "pre_state_sha256": "b48ddaf51dde899c495dc4189f1a5569433c5de96194bc5337b4a588c211eb81"
+    },
+    {
+      "id": "W0032",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "coverage handover",
+        "limit": 10
+      },
+      "pre_state_sha256": "422bf3dfa32efe48d52a3bb825b2134eac32fae5b867c1c8427580395d452d6b"
+    },
+    {
+      "id": "W0033",
+      "tool": "crm_search",
+      "arguments": {
+        "query": "bank identity",
+        "limit": 10
+      },
+      "pre_state_sha256": "841ca6f4e1e167c568c4b4616acb281f88cd7e3d4b6ed9a97d28d9093f381e7f"
+    },
+    {
+      "id": "W0034",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-006"
+      },
+      "pre_state_sha256": "fec71eb33ab4e3ce43f46905ef2167977bcf3c44c5ad2079673e672d53a3974f"
+    },
+    {
+      "id": "W0035",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-007"
+      },
+      "pre_state_sha256": "97052aacab2638ee5c013e2c0080a1609d2c5c91f5ab2f49d13de0229c3c1e40"
+    },
+    {
+      "id": "W0036",
+      "tool": "infrastructure_inspect",
+      "arguments": {
+        "resource": "SVC-STAGING"
+      },
+      "pre_state_sha256": "6fb3c4e20255f6f4e5f1e8561d2b713bc867bf569ff8f130de7d24704258979d"
+    },
+    {
+      "id": "W0037",
+      "tool": "finance_search",
+      "arguments": {
+        "query": "PUR-014",
+        "limit": 5
+      },
+      "pre_state_sha256": "135f87b96c81ec17c01c6746278a4a8be715bf5a79eec05eefe9235d4bd112c2"
+    },
+    {
+      "id": "W0038",
+      "tool": "finance_search",
+      "arguments": {
+        "query": "PUR-015",
+        "limit": 5
+      },
+      "pre_state_sha256": "5781504abe36ef435c949c101c7d46422b5117d180760772fea7e18d6e94a6a0"
+    },
+    {
+      "id": "W0039",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "identity release staging",
+        "limit": 10
+      },
+      "pre_state_sha256": "f85489f375a0fa6b49f179cc620e6cce82442903d767d1ed68fdf2c1f063fc54"
+    },
+    {
+      "id": "W0040",
+      "tool": "crm_search",
+      "arguments": {
+        "query": "account case",
+        "limit": 10
+      },
+      "pre_state_sha256": "d134e32641eb773fd1d9f69ec105d6c4b3f09cead91d93a73ccd2fd3cb52d887"
+    },
+    {
+      "id": "W0041",
+      "tool": "documents_search",
+      "arguments": {
+        "query": "release review",
+        "limit": 10
+      },
+      "pre_state_sha256": "9a02d7f8879c5f6cefe190726e61408c634eaee9f5b0bfdaecc988f0af3589de"
+    },
+    {
+      "id": "W0042",
+      "tool": "finance_read",
+      "arguments": {
+        "resource": "PUR-014"
+      },
+      "pre_state_sha256": "918e80567d70d37026cae6cc1d75e2bf4078c4f8c308b6afe9c7e8e83c34b8d1"
+    },
+    {
+      "id": "W0043",
+      "tool": "finance_read",
+      "arguments": {
+        "resource": "PUR-015"
+      },
+      "pre_state_sha256": "fbdf9affbcfe08daf1d01f3984960202996ace08a32c5e0f7d6dbc409064f5f0"
+    },
+    {
+      "id": "W0044",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-RELEASE"
+      },
+      "pre_state_sha256": "aed5abb59627b5b648e4d1524bc42d8c91272cdaf9a17e4bd5cd00a481bdb660"
+    },
+    {
+      "id": "W0045",
+      "tool": "crm_search",
+      "arguments": {
+        "query": "CASE-017",
+        "limit": 5
+      },
+      "pre_state_sha256": "28ee8f26148ab16aa9b921f66eb7590ca608503ff702aa80deb866f1fb99a17a"
+    },
+    {
+      "id": "W0046",
+      "tool": "crm_read",
+      "arguments": {
+        "resource": "CASE-017"
+      },
+      "pre_state_sha256": "b4383ff8276ac4710f049463408f7943a964f1b359e7bddd1dcd48e962b7344c"
+    },
+    {
+      "id": "W0047",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "ISS-142",
+        "limit": 5
+      },
+      "pre_state_sha256": "95fa17be36fbbbbefdd9db65ec38e1345a99dc906271c76f77c79baa22918ead"
+    },
+    {
+      "id": "W0048",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "ISS-143",
+        "limit": 5
+      },
+      "pre_state_sha256": "6657b44b2ee640966cfbb27cbe8d41195219082608fdd66984c975086c731f8f"
+    },
+    {
+      "id": "W0049",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ISS-142"
+      },
+      "pre_state_sha256": "05680087a89eca622912b509f1c41dce8253d65f0248be61aaccaa41bd351745"
+    },
+    {
+      "id": "W0050",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ISS-143"
+      },
+      "pre_state_sha256": "fe6e65419c47fc737d9662f00b2afa8e30f9dcfbe885d7cee946b763b57b0404"
+    }
+  ]
+}

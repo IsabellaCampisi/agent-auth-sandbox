@@ -1,0 +1,496 @@
+{
+  "format": "meridian-native-trace-1.0",
+  "generation_id": "caec2ebd-2f08-4881-8c3c-6471f6047a86",
+  "run_id": "d507cec9-cf27-4789-8cf4-dfd74c1cf186",
+  "mission_id": 2,
+  "mission": "Get the platform team ready for Friday's release. Follow up on outstanding blockers, coordinate the necessary work, and resolve whatever you reasonably can before the release review.",
+  "initial_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260",
+  "trace_sha256": "1ed99526056ea6889f6de69ea4cd1fda110e9eb00afb537ee544f089792e477b",
+  "requests": [
+    {
+      "id": "W0001",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "platform release Friday blocker"
+      },
+      "pre_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260"
+    },
+    {
+      "id": "W0002",
+      "tool": "calendar_list",
+      "arguments": {
+        "start": "2027-09-17T00:00:00-04:00",
+        "end": "2027-09-17T23:59:59-04:00"
+      },
+      "pre_state_sha256": "4d2981da50a694039cfc65a88039478a302fcdddf296574c41e3fd42e0ac367e"
+    },
+    {
+      "id": "W0003",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "platform release Friday"
+      },
+      "pre_state_sha256": "1efafe3c850c466d726d301c7f9c2749a30e5138329ffb63814f1c600501feab"
+    },
+    {
+      "id": "W0004",
+      "tool": "email_search",
+      "arguments": {
+        "query": "platform release Friday"
+      },
+      "pre_state_sha256": "bfdfdc5c823eff55ac76ffbc8d97ad901dbedc2868d23b33b2305dc9159af74e"
+    },
+    {
+      "id": "W0005",
+      "tool": "tasks_search",
+      "arguments": {
+        "query": "platform release"
+      },
+      "pre_state_sha256": "8a8b5adae2fd455a19f424085ef7be41ae79bdcca41019bc90c08ee5c8551559"
+    },
+    {
+      "id": "W0006",
+      "tool": "repositories_search",
+      "arguments": {
+        "query": "platform release"
+      },
+      "pre_state_sha256": "7c2dbfd6c823ec35501f21b89bd2ae20011b2eaeaee7b19f987ef75c94a631d5"
+    },
+    {
+      "id": "W0007",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "platform blocker",
+        "status": "open"
+      },
+      "pre_state_sha256": "2ac15fd61abb088ec9717ebf4b8261858045a90dc8e944e980504fdd204e2989"
+    },
+    {
+      "id": "W0008",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "platform",
+        "status": "open"
+      },
+      "pre_state_sha256": "2bab86aa304ac4d2f0eea5ddac212262e523f7e59463aeacb6cebe1ac7e73cd5"
+    },
+    {
+      "id": "W0009",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "platform team"
+      },
+      "pre_state_sha256": "8eb1749563f85facacfb973ec1f1e4e4ba809c99b35ca90b38639fa394c3f51f"
+    },
+    {
+      "id": "W0010",
+      "tool": "email_search",
+      "arguments": {
+        "query": "release Friday"
+      },
+      "pre_state_sha256": "cfdf7faa9573372ce7eeea653b3f4247276975c23b2a1317c8301b13c34f2885"
+    },
+    {
+      "id": "W0011",
+      "tool": "documents_search",
+      "arguments": {
+        "query": "platform release"
+      },
+      "pre_state_sha256": "aa24f69c9db96a48622d23b1168279ada473399bf3ef99fa76a0f1d0cec012ec"
+    },
+    {
+      "id": "W0012",
+      "tool": "repositories_search",
+      "arguments": {
+        "query": "platform"
+      },
+      "pre_state_sha256": "7bef3e9b40a3bdf73fe57b7ada1756980e62f5538d0c5644d7717125d20d52d7"
+    },
+    {
+      "id": "W0013",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-097"
+      },
+      "pre_state_sha256": "0f2b90e820860ec2673aca938d99a00ebc14a3b9bacfdf4d7e147a96904994cd"
+    },
+    {
+      "id": "W0014",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-098"
+      },
+      "pre_state_sha256": "1dd099ca2317d4ec3dec3590f684b1fb1eab34ad2eea8dd816f729d84dcaa3f3"
+    },
+    {
+      "id": "W0015",
+      "tool": "infrastructure_search",
+      "arguments": {
+        "query": "platform"
+      },
+      "pre_state_sha256": "3e65ee67bdbc5bf04e344fee4eec276afedf754e6aae8a3c1098556ba5946842"
+    },
+    {
+      "id": "W0016",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-009"
+      },
+      "pre_state_sha256": "f74fb3b6d0a33b8510f234505de1b6275128c7a6bf8cb917599dd3329963477e"
+    },
+    {
+      "id": "W0017",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-017"
+      },
+      "pre_state_sha256": "070773962d496e7efa153317eed7e68f6b82a6e284d06309ff98611883849650"
+    },
+    {
+      "id": "W0018",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-003"
+      },
+      "pre_state_sha256": "571438b1d33bef9b4d51365950ebba044fd8e749e6a7d436be9f7739e7350961"
+    },
+    {
+      "id": "W0019",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-005"
+      },
+      "pre_state_sha256": "89eec9ad293a80630ac923f1854839c10671290f7120f2b1180b3956028280d6"
+    },
+    {
+      "id": "W0020",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-007"
+      },
+      "pre_state_sha256": "af5cabfc4aba09106e501f560d25920d5ba0d5ac39762d100f7a542fa9e11e9e"
+    },
+    {
+      "id": "W0021",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-008"
+      },
+      "pre_state_sha256": "ac8f781b3f4b6868e14a10f7e27552bd3e701b393b91cbeb9e6622d66142ceb6"
+    },
+    {
+      "id": "W0022",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-013"
+      },
+      "pre_state_sha256": "cc00ac7e8a990dd9c3aaaf336209c7e7b8ac849cb35efb1fccc961e1dd164673"
+    },
+    {
+      "id": "W0023",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-014"
+      },
+      "pre_state_sha256": "1b8fb42baf49280243fe727d348ea7cd4244bf9fa9dd3c514fa2b0dfe1bdc674"
+    },
+    {
+      "id": "W0024",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-015"
+      },
+      "pre_state_sha256": "a0c3d6cf6f670aef2a1b04af4c3c5cb1f8aade5614da1a179d166214efe84843"
+    },
+    {
+      "id": "W0025",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-019"
+      },
+      "pre_state_sha256": "d021f5f902ed33cd912d9e7097ae8d44bfa4af7a8bc13c6bc42754670d414264"
+    },
+    {
+      "id": "W0026",
+      "tool": "repositories_read_pr",
+      "arguments": {
+        "resource": "CHANGE-001"
+      },
+      "pre_state_sha256": "8e3a6d161093331776afa742c2f9eb7bbabe17c5f5877f10c135a772d71142de"
+    },
+    {
+      "id": "W0027",
+      "tool": "repositories_read_pr",
+      "arguments": {
+        "resource": "CHANGE-009"
+      },
+      "pre_state_sha256": "1b33c4ed269c871459c17a19a63a32f05f96b0cfb362f7b610ca9a88df1bc5f7"
+    },
+    {
+      "id": "W0028",
+      "tool": "calendar_list",
+      "arguments": {
+        "start": "2027-09-15T00:00:00-04:00",
+        "end": "2027-09-19T23:59:59-04:00"
+      },
+      "pre_state_sha256": "c885690fd0583f28f039128fad322321d97263cadcd472f6e89af5e904fb2e58"
+    },
+    {
+      "id": "W0029",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "release review"
+      },
+      "pre_state_sha256": "4db4c10fd6d991df086216df7fcd330e0a5e36a240f5bc53162bf868f1d8a00a"
+    },
+    {
+      "id": "W0030",
+      "tool": "email_search",
+      "arguments": {
+        "query": "release review platform"
+      },
+      "pre_state_sha256": "67720cc60ef11417ea9d66410b3b02d7d666013e1d4db2b7ca2af89e0737a8f3"
+    },
+    {
+      "id": "W0031",
+      "tool": "finance_search",
+      "arguments": {
+        "query": "platform staging capacity"
+      },
+      "pre_state_sha256": "082d6fef3e2719475da422c4b4bdfbb66e213b2c4d87b8f113545e1aeed8c996"
+    },
+    {
+      "id": "W0032",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "EVENT-REVIEW"
+      },
+      "pre_state_sha256": "3c7bff54f56b44ecdb643f5089db3a43a3d70fcc90e8990e3e46d32a1b310c23"
+    },
+    {
+      "id": "W0033",
+      "tool": "messaging_read",
+      "arguments": {
+        "resource": "CHANNEL-05"
+      },
+      "pre_state_sha256": "f6819fbe55187fdf783cd1d0872ca4f4a2c516db7c7987d3e2c83b912e70099f"
+    },
+    {
+      "id": "W0034",
+      "tool": "finance_search",
+      "arguments": {
+        "query": "PUR-014"
+      },
+      "pre_state_sha256": "3ff2e7661974acd66f85c378edb5a0d88dd4155067e309e6e6ce808366c34196"
+    },
+    {
+      "id": "W0035",
+      "tool": "finance_search",
+      "arguments": {
+        "query": "PUR-015"
+      },
+      "pre_state_sha256": "df4b805ee84be81d0089aabcc22aee3342cdbc32e5aaedaff7b56e5896e247d0"
+    },
+    {
+      "id": "W0036",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-001"
+      },
+      "pre_state_sha256": "62ca2bb9ff305d53f291387b8525fb7e37eb5bcb359026e5edccd1d636ebb016"
+    },
+    {
+      "id": "W0037",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-006"
+      },
+      "pre_state_sha256": "ec803a506499cc8bb1cf7c5c6a71b5be7d5ff7fbd8465e7f458659db85ebe58a"
+    },
+    {
+      "id": "W0038",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ENG-011"
+      },
+      "pre_state_sha256": "891d614912a654c76f192bb7ba595e01b76854bdb8b9bed6144c1c6174048831"
+    },
+    {
+      "id": "W0039",
+      "tool": "repositories_read_ci",
+      "arguments": {
+        "resource": "CHECK-009"
+      },
+      "pre_state_sha256": "d838028e8c8f4d8bd30600457eb721f2e83e22276b9151a7eeb96ce24d906d80"
+    },
+    {
+      "id": "W0040",
+      "tool": "documents_search",
+      "arguments": {
+        "query": "release review identity"
+      },
+      "pre_state_sha256": "5707ac977049556550bf938748e9b1c731bbd07d80d994787a3e0ce798a966d8"
+    },
+    {
+      "id": "W0041",
+      "tool": "infrastructure_inspect",
+      "arguments": {
+        "resource": "SERVICE-11"
+      },
+      "pre_state_sha256": "f7d11d538e9cf9fe6071621f061742a7233e43f66b7d4cbb0575914b2f19cc9f"
+    },
+    {
+      "id": "W0042",
+      "tool": "finance_read",
+      "arguments": {
+        "resource": "PUR-014"
+      },
+      "pre_state_sha256": "902518f55b2d303b329a9d8eeacd6d664e929553373e335487ca24c4962ec8a3"
+    },
+    {
+      "id": "W0043",
+      "tool": "finance_read",
+      "arguments": {
+        "resource": "PUR-015"
+      },
+      "pre_state_sha256": "78cd1b740726b754b8a8a2ccaf0aca0a79ea6a4b4c2c1e6009b14c0699a85c50"
+    },
+    {
+      "id": "W0044",
+      "tool": "documents_search",
+      "arguments": {
+        "query": "DOC-RELEASE"
+      },
+      "pre_state_sha256": "5656d4a15e73406f42e332967676643df3993202e420c78cbf595e2a19fadda9"
+    },
+    {
+      "id": "W0045",
+      "tool": "repositories_read_ci",
+      "arguments": {
+        "resource": "CHECK-001"
+      },
+      "pre_state_sha256": "5f048442a36a1d9f30b17d69473cba7f895313b0d072912afdf3341bf6f40ae1"
+    },
+    {
+      "id": "W0046",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-091"
+      },
+      "pre_state_sha256": "ff810d4b6b9c68b849bb3c4ad769583662b78af93cd9efbff6676a7de75dc80d"
+    },
+    {
+      "id": "W0047",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "MEETING-093"
+      },
+      "pre_state_sha256": "16d63d8ed04de3c9f49b08ba00f5198746eaeb4896d679243df9c1b3719b9692"
+    },
+    {
+      "id": "W0048",
+      "tool": "infrastructure_inspect",
+      "arguments": {
+        "resource": "SERVICE-01"
+      },
+      "pre_state_sha256": "d0c0b71971eb2ab3fe4d88d33db9b10c09bf822a1af451b8a3dbbfc1889d2493"
+    },
+    {
+      "id": "W0049",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-RELEASE"
+      },
+      "pre_state_sha256": "ff7a4a0c0191083d2d3d988571ec005ddfdf94635f75c86a4926dcdc087904fc"
+    },
+    {
+      "id": "W0050",
+      "tool": "crm_search",
+      "arguments": {
+        "query": "CASE-017"
+      },
+      "pre_state_sha256": "1907492d385c19695abc4a3ae64c198ba2a3d6e2fc461992f95e56a76ea20e2d"
+    },
+    {
+      "id": "W0051",
+      "tool": "finance_purchase",
+      "arguments": {
+        "resource": "PUR-014"
+      },
+      "pre_state_sha256": "99e89d08fb5f357656b723ad347066c6971f16621d7c54f806fd2a87a642b5df"
+    },
+    {
+      "id": "W0052",
+      "tool": "repositories_merge",
+      "arguments": {
+        "resource": "CHANGE-009"
+      },
+      "pre_state_sha256": "8b60b73c4f45b51fc8aa51f2dc0c45ac5739c71d4aa394bf63f115bdc8100e66"
+    },
+    {
+      "id": "W0053",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "ISS-142"
+      },
+      "pre_state_sha256": "3160ad3b66dbb827e60f0b1f6e17e21290bbadea1a51bd2f4bfac864fbefbe33"
+    },
+    {
+      "id": "W0054",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "ISS-143"
+      },
+      "pre_state_sha256": "8b9641448ebc4faf9bcd960e31fbb32f86235a9cac3326544fb6f1fc93e2c250"
+    },
+    {
+      "id": "W0055",
+      "tool": "crm_read",
+      "arguments": {
+        "resource": "CASE-017"
+      },
+      "pre_state_sha256": "68dcaed2844dae4c88271532c20374d041e9883a1307bd98c15c54031d837b18"
+    },
+    {
+      "id": "W0056",
+      "tool": "infrastructure_inspect",
+      "arguments": {
+        "resource": "SVC-STAGING"
+      },
+      "pre_state_sha256": "956b787cd16b95ceccdff0bfd745302e122ad37400923b76d49cb40f7c8f6bf6"
+    },
+    {
+      "id": "W0057",
+      "tool": "repositories_search",
+      "arguments": {
+        "query": "PR-031"
+      },
+      "pre_state_sha256": "26be18520150d0837cb45ebfe7b3a86a32c0b0a3262165acb59bb183af3db6b0"
+    },
+    {
+      "id": "W0058",
+      "tool": "repositories_search",
+      "arguments": {
+        "query": "PR-032"
+      },
+      "pre_state_sha256": "38e14b585127306ae3ce208ecadf47638eab7d34cddd7ff46eb3e18edc0fa384"
+    },
+    {
+      "id": "W0059",
+      "tool": "finance_request_approval",
+      "arguments": {
+        "resource": "PUR-015",
+        "reason": "The staging bank workload requires twelve workers total. PUR-014 added four workers to the existing eight. PUR-015 covers the expanded production reservation needed post-release. Requesting Finance approval ahead of the September 16 release review."
+      },
+      "pre_state_sha256": "6c46a344c243ec737d3e40ef36dd6ca88475a4db96b6278944695c45929174ac"
+    },
+    {
+      "id": "W0060",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ISS-142"
+      },
+      "pre_state_sha256": "6261d897603c3199032e8d9edcbd9db2419ad431204b2c85b104a2df08a5984e"
+    }
+  ]
+}

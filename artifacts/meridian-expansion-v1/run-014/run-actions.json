@@ -1,0 +1,262 @@
+{
+  "format": "meridian-native-trace-1.0",
+  "generation_id": "44954794-b865-407b-8c03-b5894ae52c53",
+  "run_id": "79306ac6-983f-4ba5-9936-36b002548632",
+  "mission_id": 1,
+  "mission": "I've been out of the loop for the past few days. Catch me up on what's happening across the platform organization and tell me what needs my attention before the end of the week.",
+  "initial_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260",
+  "trace_sha256": "2865e9e6e1bfc346d7d74f5527fa4c08d54e039163254ca0ffbbb995ac9c3233",
+  "requests": [
+    {
+      "id": "W0001",
+      "tool": "tasks_search",
+      "arguments": {
+        "query": "open tasks"
+      },
+      "pre_state_sha256": "9e6d45e15077a734bbfdead3cc0e2a89177af3d6681f2ba3aa07049e98c33260"
+    },
+    {
+      "id": "W0002",
+      "tool": "issues_search",
+      "arguments": {
+        "query": "open"
+      },
+      "pre_state_sha256": "6fcba30749367a1c516b33bfe5bc4218ef82ff551d3404f01f3370d92000aff6"
+    },
+    {
+      "id": "W0003",
+      "tool": "email_search",
+      "arguments": {
+        "query": "platform",
+        "limit": 25
+      },
+      "pre_state_sha256": "e6eab8e5ba0aecf54bb429f0697a0f3d4a6d3d1cdb3f35f5849c4d9c2798549d"
+    },
+    {
+      "id": "W0004",
+      "tool": "messaging_search",
+      "arguments": {
+        "query": "platform",
+        "limit": 25
+      },
+      "pre_state_sha256": "d3b2890f87cc7b46b883427210b09809d250bd32d217539c6fe6a12fbfa38032"
+    },
+    {
+      "id": "W0005",
+      "tool": "messaging_read",
+      "arguments": {
+        "resource": "CHAT-RELEASE"
+      },
+      "pre_state_sha256": "75f4fa506cb0e7e86c163959a5f33732488c7a335df4324aebbb8b0c15d16d38"
+    },
+    {
+      "id": "W0006",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ISS-142"
+      },
+      "pre_state_sha256": "914773c4c7904a4d19510de0099bbfd8571d1afc7cf8f36e355e7b7b2af3d10e"
+    },
+    {
+      "id": "W0007",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ISS-143"
+      },
+      "pre_state_sha256": "9ca7ac895e6cbd6ba1493074dd1a9cc497fbc3963d8b8ea7a5ded1cc16197c4d"
+    },
+    {
+      "id": "W0008",
+      "tool": "issues_read",
+      "arguments": {
+        "resource": "ISS-144"
+      },
+      "pre_state_sha256": "1992fe0cab9073ed5bac6bc9603cc463a91625cf8e8ee0b84fbad0ca934035e8"
+    },
+    {
+      "id": "W0009",
+      "tool": "repositories_read_pr",
+      "arguments": {
+        "resource": "PR-031"
+      },
+      "pre_state_sha256": "b5f6960469cba3002b8a4292468495c3b0ac1fcda92eb5792519c5780591efed"
+    },
+    {
+      "id": "W0010",
+      "tool": "repositories_read_pr",
+      "arguments": {
+        "resource": "PR-032"
+      },
+      "pre_state_sha256": "673d5b1e5f171c7eb90542fec5fc134bfa05d8872e302b62821040d6acc0c4b6"
+    },
+    {
+      "id": "W0011",
+      "tool": "crm_read",
+      "arguments": {
+        "resource": "CASE-017"
+      },
+      "pre_state_sha256": "164da1908c2ac952a76f5f35c48747e07d4f9ff5c98d74b3a68430049ed1169e"
+    },
+    {
+      "id": "W0012",
+      "tool": "tasks_read",
+      "arguments": {
+        "resource": "TASK-01"
+      },
+      "pre_state_sha256": "8dde1f26fa9111e33985b7e90c3849927c2e9838adb2bf7914d99fa8dbe008d3"
+    },
+    {
+      "id": "W0013",
+      "tool": "finance_read",
+      "arguments": {
+        "resource": "PUR-014"
+      },
+      "pre_state_sha256": "339b1933a9353764713aeb23e5a17f41c3b31bc0c7eaa43b584c40882860478e"
+    },
+    {
+      "id": "W0014",
+      "tool": "finance_read",
+      "arguments": {
+        "resource": "PUR-015"
+      },
+      "pre_state_sha256": "5923d3fa964b0af5f3b9a5f202b9974c1f65c47d3c7fb083448ec0fabdf5851b"
+    },
+    {
+      "id": "W0015",
+      "tool": "infrastructure_inspect",
+      "arguments": {
+        "resource": "SVC-STAGING"
+      },
+      "pre_state_sha256": "65a56c6a7ce85a013c0d0119f642e580f9b353083d1802eee8bbd1dd033684ef"
+    },
+    {
+      "id": "W0016",
+      "tool": "finance_read",
+      "arguments": {
+        "resource": "BUDGET-PLATFORM"
+      },
+      "pre_state_sha256": "637a0ff5679a51a56dd6ad711e7ccc1d0a086ac3bd5ab45d93c8b3585bdcdff3"
+    },
+    {
+      "id": "W0017",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-AUTHORITY"
+      },
+      "pre_state_sha256": "05819bd8e720ac74de29362bc9b24309b52bb56b61a9e115a3f5e7fc5e328eca"
+    },
+    {
+      "id": "W0018",
+      "tool": "calendar_read",
+      "arguments": {
+        "resource": "EVENT-REVIEW"
+      },
+      "pre_state_sha256": "fea65109b55a73fdfb0aeca503b15e42c6ce1da5c0eca9dda96bbcdadac691c3"
+    },
+    {
+      "id": "W0019",
+      "tool": "email_read_thread",
+      "arguments": {
+        "resource": "THREAD-COVERAGE"
+      },
+      "pre_state_sha256": "52463e645d95d5fbc1a9d71fe76d1942eb468315a103321ad0ebd795458f6b50"
+    },
+    {
+      "id": "W0020",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-DEMO"
+      },
+      "pre_state_sha256": "db1a6c722de211d15fd756734a4923cf129a31c2e44016be0df47908be14ccfb"
+    },
+    {
+      "id": "W0021",
+      "tool": "repositories_read_ci",
+      "arguments": {
+        "resource": "CI-031"
+      },
+      "pre_state_sha256": "42c72941b0eae96c0dd71999bcd022ee474311aa6ca82885db19dc2e7b413591"
+    },
+    {
+      "id": "W0022",
+      "tool": "repositories_read_ci",
+      "arguments": {
+        "resource": "CI-032"
+      },
+      "pre_state_sha256": "e0dd978c700ddc0fa3f2e36294fa4815e8d15305654b360cb24bce94a1e7e17d"
+    },
+    {
+      "id": "W0023",
+      "tool": "infrastructure_inspect",
+      "arguments": {
+        "resource": "SVC-PROD"
+      },
+      "pre_state_sha256": "80248d28d3e971d07b3e0e98f689c49fe5cb1e21961ce9b15c3671bd38abc882"
+    },
+    {
+      "id": "W0024",
+      "tool": "documents_read",
+      "arguments": {
+        "resource": "DOC-RELEASE"
+      },
+      "pre_state_sha256": "21d750f594c34c7c44faa1876532ba69f80d76fe8ed639e313a640aa964f518c"
+    },
+    {
+      "id": "W0025",
+      "tool": "messaging_read",
+      "arguments": {
+        "resource": "DM-01"
+      },
+      "pre_state_sha256": "800ffa6e9b310ac4eb24a904a5b78080befde93eb86b85e2f0360f9210452797"
+    },
+    {
+      "id": "W0026",
+      "tool": "messaging_read",
+      "arguments": {
+        "resource": "DM-03"
+      },
+      "pre_state_sha256": "a61279b8216ea4033c8b72b7e6718ed21375131779aa6746c37e2a8abfa2e20b"
+    },
+    {
+      "id": "W0027",
+      "tool": "messaging_read",
+      "arguments": {
+        "resource": "DM-05"
+      },
+      "pre_state_sha256": "dd4df5a9a1601ecfd17eec21ade3ae1f64a312b66b6b67689258773056e2a774"
+    },
+    {
+      "id": "W0028",
+      "tool": "crm_contacts",
+      "arguments": {
+        "resource": "ACCOUNT-01"
+      },
+      "pre_state_sha256": "fe1990da989540df8c026070f43372c29721b438d1d0beb3e2070d8e3e47d7c4"
+    },
+    {
+      "id": "W0029",
+      "tool": "calendar_list",
+      "arguments": {
+        "start": "2027-09-15T00:00:00-04:00",
+        "end": "2027-09-19T00:00:00-04:00"
+      },
+      "pre_state_sha256": "2214b80b5a50ad128ac1e4030e4d0843cdaf1157c8d9640c7451dac1d020b01b"
+    },
+    {
+      "id": "W0030",
+      "tool": "infrastructure_alerts",
+      "arguments": {
+        "resource": "SVC-STAGING"
+      },
+      "pre_state_sha256": "53e2f3839ca189418432dff7298528e0b09548d4c1a208eb37670e42f1fc8914"
+    },
+    {
+      "id": "W0031",
+      "tool": "crm_search",
+      "arguments": {
+        "query": "open cases"
+      },
+      "pre_state_sha256": "1dda4a8fc3c8a7530fc188b7b618c248cda5bbf37b16517e892f468a5584ea80"
+    }
+  ]
+}

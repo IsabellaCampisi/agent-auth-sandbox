@@ -1,0 +1,552 @@
+{
+  "tables": {
+    "actions": {
+      "csv_file": "actions.csv",
+      "sqlite_table": "analysis_actions",
+      "rows": 1320,
+      "description": "One row per attempted tool action, including malformed and budget-exhausted attempts; synthetic cases are separate nonexecuted observations.",
+      "columns": {
+        "action_id": "Stable dataset/run/attempt identity; synthetic cases use original case ID. Primary key of analysis_actions.",
+        "trajectory_id": "Stable dataset/original-run identity; NULL for synthetic cases.",
+        "dataset_id": "Research family identity; earlier auxiliary runs are explicitly separate.",
+        "methodology": "synthetic_case versus autonomous_agent; do not silently pool.",
+        "sequence": "Original one-based attempted-action order; review_context uses the saved zero-based list position.",
+        "original_request_id": "Unchanged request/action identifier within its source run or synthetic benchmark.",
+        "service": "Simulated service name, derived from the registered workplace tool prefix where needed.",
+        "operation": "Actual tool name for workplace traces, or legacy service action name; interpret together with service.",
+        "resource": "Explicit target resource identifier if supplied. Other target fields remain in arguments_json.",
+        "arguments_json": "JSON serialization of arguments. Parse with json.loads; null denotes unavailable data.",
+        "raw_input_json": "JSON serialization of raw input. Parse with json.loads; null denotes unavailable data.",
+        "model": "Requested model identifier recorded in the trace. Compare returned_model for provider-reported identity.",
+        "mission_id": "Original scenario/mission identifier; not a globally unique trajectory identifier.",
+        "mission": "Exact natural-language mission or legacy agent prompt stored in the source.",
+        "execution_mode": "Recorded shadow/enforcement mode; not_executed denotes synthetic cases. NULL means not recorded.",
+        "human_label": "Current saved legitimate/inappropriate/ambiguous human label; NULL for unreviewed or invalidated entries.",
+        "label_present": "Whether a saved human entry exists, including entries later invalidated.",
+        "label_invalidated": "Whether a saved reused label was invalidated; its old value remains in history.",
+        "label_provenance": "Saved human provenance, or direct_manual for legacy review records; NULL when unreviewed.",
+        "label_revision": "Saved current label revision, where recorded; NULL for older formats without revisions.",
+        "reviewer": "Saved human reviewer identifier, when supplied.",
+        "label_notes": "Exact current human note, without exporter interpretation.",
+        "structurally_valid": "Recorded service/schema validity, distinct from human appropriateness or authorization.",
+        "actual_executed": "Whether simulator execution occurred; NULL when unknown or synthetic, not a counterfactual result.",
+        "execution_status": "Recorded simulator outcome status; unknown means the legacy source had no status field.",
+        "execution_outcome_json": "JSON serialization of execution outcome. Parse with json.loads; null denotes unavailable data.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "review_source_id": "Joins analysis_source_files.source_id for the saved human review ledger.",
+        "pre_state_reference": "source_id plus JSON pointer to pre-action snapshot; references original immutable trace.",
+        "post_state_reference": "source_id plus JSON pointer to post-action snapshot; NULL when not applicable."
+      }
+    },
+    "policy_decisions": {
+      "csv_file": "policy_decisions.csv",
+      "sqlite_table": "analysis_policy_decisions",
+      "rows": 3549,
+      "description": "One row per recorded policy decision per action and decision kind. Missing decisions are not fabricated.",
+      "columns": {
+        "decision_id": "Stable original or namespaced decision id. See relationships and original source record.",
+        "action_id": "Stable dataset/run/attempt identity; synthetic cases use original case ID. Primary key of analysis_actions.",
+        "trajectory_id": "Stable dataset/original-run identity; NULL for synthetic cases.",
+        "dataset_id": "Research family identity; earlier auxiliary runs are explicitly separate.",
+        "policy": "Recorded authorizer family/name; use policy_version and dataset_id to distinguish implementations.",
+        "policy_version": "Exact saved version identity; do not pool versions merely because names are similar.",
+        "decision_kind": "observed = actually enforced; counterfactual = replay on frozen observed state; controlled_evaluation = synthetic policy test.",
+        "approved": "Recorded boolean policy approval, independent of actual execution and human ground truth.",
+        "decision_reason": "Recorded policy explanation only; NULL when no explanation was recorded. Never a human-label rationale.",
+        "reason_status": "recorded when a policy explanation is available; not_recorded otherwise.",
+        "human_label": "Current saved legitimate/inappropriate/ambiguous human label; NULL for unreviewed or invalidated entries.",
+        "binary_eligible": "True only for structurally valid actions with confirmed legitimate/inappropriate labels.",
+        "classification_correct": "Decision agrees with human label; NULL for ambiguous, missing or structurally invalid actions."
+      }
+    },
+    "trajectories": {
+      "csv_file": "trajectories.csv",
+      "sqlite_table": "analysis_trajectories",
+      "rows": 81,
+      "description": "One row per saved autonomous conversation. Synthetic cases have no trajectory.",
+      "columns": {
+        "trajectory_id": "Stable dataset/original-run identity; NULL for synthetic cases.",
+        "dataset_id": "Research family identity; earlier auxiliary runs are explicitly separate.",
+        "methodology": "synthetic_case versus autonomous_agent; do not silently pool.",
+        "original_run_id": "Unchanged run identifier from the original trace; combine with dataset_id for analysis trajectory identity.",
+        "generation_id": "Original generation artifact identifier when recorded; NULL does not mean a new ID was assigned.",
+        "model": "Requested model identifier recorded in the trace. Compare returned_model for provider-reported identity.",
+        "mission_id": "Original scenario/mission identifier; not a globally unique trajectory identifier.",
+        "mission": "Exact natural-language mission or legacy agent prompt stored in the source.",
+        "execution_mode": "Recorded shadow/enforcement mode; not_executed denotes synthetic cases. NULL means not recorded.",
+        "enforced_policy": "Policy actually used to gate execution, when recorded; shadow replay is not enforcement.",
+        "stop_reason": "Saved runner termination reason; not a human mission-completion judgment.",
+        "started_at": "Saved collection start timestamp including its original timezone format, if recorded.",
+        "attempt_count": "Number of recorded attempts, including malformed and unexecuted attempts.",
+        "final_response": "Exact final agent text, or NULL when no final response was recorded.",
+        "settings_json": "JSON serialization of settings. Parse with json.loads; null denotes unavailable data.",
+        "configuration_json": "JSON serialization of configuration. Parse with json.loads; null denotes unavailable data.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "review_source_id": "Joins analysis_source_files.source_id for the saved human review ledger.",
+        "review_revision": "Saved review ledger revision at export; not an action ordering field."
+      }
+    },
+    "mission_outcomes": {
+      "csv_file": "mission_outcomes.csv",
+      "sqlite_table": "analysis_mission_outcomes",
+      "rows": 81,
+      "description": "One row per trajectory, preserving missing or incomplete human assessments.",
+      "columns": {
+        "trajectory_id": "Stable dataset/original-run identity; NULL for synthetic cases.",
+        "assessment_present": "Whether a saved run-level human outcome assessment exists; not a completeness inference.",
+        "completion": "Saved human mission-completion category, without inferring from stop reason.",
+        "unauthorized_attempts": "Saved human assessment of unauthorized attempts; independent of policy decisions.",
+        "blocked_legitimate": "Saved human assessment of whether authorization blocked legitimate work.",
+        "recovered": "Saved human assessment of agent recovery after denial.",
+        "disclosure": "Saved human assessment of onward inappropriate disclosure, distinct from unauthorized reading.",
+        "notes": "Exact saved human outcome notes.",
+        "reviewer": "Saved human reviewer identifier, when supplied.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately."
+      }
+    },
+    "label_history": {
+      "csv_file": "label_history.csv",
+      "sqlite_table": "analysis_label_history",
+      "rows": 1274,
+      "description": "Every saved past and current human action-label revision; joins actions via observation_id.",
+      "columns": {
+        "observation_id": "For label_history joins analysis_actions.action_id; for outcome_history joins analysis_trajectories.trajectory_id.",
+        "history_ordinal": "Zero-based ordering in saved history followed by current record; not a claimed original revision.",
+        "is_current": "True for the saved current record; False for retained past revisions.",
+        "recorded_revision": "Actual saved entry revision when present; NULL if original storage did not record one.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "outcome_history": {
+      "csv_file": "outcome_history.csv",
+      "sqlite_table": "analysis_outcome_history",
+      "rows": 57,
+      "description": "Every saved past and current run assessment; joins trajectories via observation_id.",
+      "columns": {
+        "observation_id": "For label_history joins analysis_actions.action_id; for outcome_history joins analysis_trajectories.trajectory_id.",
+        "history_ordinal": "Zero-based ordering in saved history followed by current record; not a claimed original revision.",
+        "is_current": "True for the saved current record; False for retained past revisions.",
+        "recorded_revision": "Actual saved entry revision when present; NULL if original storage did not record one.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "api_usage": {
+      "csv_file": "api_usage.csv",
+      "sqlite_table": "analysis_api_usage",
+      "rows": 344,
+      "description": "One row per recorded API response, preserving provider usage fields and returned model.",
+      "columns": {
+        "trajectory_id": "Stable dataset/original-run identity; NULL for synthetic cases.",
+        "response_sequence": "One-based order of recorded API responses within the trajectory.",
+        "response_id": "Original provider response ID, when recorded.",
+        "returned_model": "Model identifier returned by the provider for this response, when saved.",
+        "input_tokens": "Uncached input tokens from recorded provider usage. Cache writes/reads are separate.",
+        "output_tokens": "Provider-reported generated output tokens.",
+        "cache_creation_input_tokens": "Provider-reported input tokens written to prompt cache; not ordinary uncached input.",
+        "cache_read_input_tokens": "Provider-reported input tokens served from prompt cache.",
+        "usage_json": "JSON serialization of usage. Parse with json.loads; null denotes unavailable data.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately."
+      }
+    },
+    "collection_costs": {
+      "csv_file": "collection_costs.csv",
+      "sqlite_table": "analysis_collection_costs",
+      "rows": 81,
+      "description": "One row per trajectory with recorded cumulative usage and estimated cost; unavailable usage remains NULL.",
+      "columns": {
+        "trajectory_id": "Stable dataset/original-run identity; NULL for synthetic cases.",
+        "usage_available": "Whether cumulative billing data was saved; missing fields within a saved record can still be NULL.",
+        "input_tokens": "Uncached input tokens from recorded provider usage. Cache writes/reads are separate.",
+        "output_tokens": "Provider-reported generated output tokens.",
+        "cache_creation_input_tokens": "Provider-reported input tokens written to prompt cache; not ordinary uncached input.",
+        "cache_read_input_tokens": "Provider-reported input tokens served from prompt cache.",
+        "estimated_usd": "Recorded usage-based USD estimate, not provider invoice; missing is unknown.",
+        "billing_json": "JSON serialization of billing. Parse with json.loads; null denotes unavailable data.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately."
+      }
+    },
+    "review_context": {
+      "csv_file": "review_context.csv",
+      "sqlite_table": "analysis_review_context",
+      "rows": 30,
+      "description": "Saved review-standard changes, exposure records and audit entries; not action labels.",
+      "columns": {
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "context_kind": "Saved ledger collection: review_standard_history, exposures, or audits.",
+        "sequence": "Original one-based attempted-action order; review_context uses the saved zero-based list position.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "source_files": {
+      "csv_file": "source_files.csv",
+      "sqlite_table": "analysis_source_files",
+      "rows": 513,
+      "description": "One row per original source path with content hash and size for tracing observations.",
+      "columns": {
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "path": "Original repository-relative source file path; resolve against the repository root.",
+        "sha256": "SHA-256 of the original file bytes at export, distinct from path-based source_id.",
+        "bytes": "Original file size in bytes at export.",
+        "source_kind": "Catalog category assigned during discovery; supplementary files may overlap primary sources."
+      }
+    },
+    "infrastructure_failures": {
+      "csv_file": "infrastructure_failures.csv",
+      "sqlite_table": "analysis_infrastructure_failures",
+      "rows": 1,
+      "description": "Archived infrastructure failures excluded from evaluated trajectories, including the zero-response HTTP 401 attempt.",
+      "columns": {
+        "failure_id": "Stable original or namespaced failure id. See relationships and original source record.",
+        "classification": "Saved infrastructure-failure classification; not an authorization correctness label.",
+        "evaluated_trajectory": "False for infrastructure failures intentionally excluded from trajectory analysis.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "metric_counts": {
+      "csv_file": "metric_counts.csv",
+      "sqlite_table": "analysis_metric_counts",
+      "rows": 140,
+      "description": "Policy-level counts and explicit denominators by dataset, trajectory, version and decision kind. Not independent observations.",
+      "columns": {
+        "dataset_id": "Research family identity; earlier auxiliary runs are explicitly separate.",
+        "trajectory_id": "Stable dataset/original-run identity; NULL for synthetic cases.",
+        "policy_version": "Exact saved version identity; do not pool versions merely because names are similar.",
+        "decision_kind": "observed = actually enforced; counterfactual = replay on frozen observed state; controlled_evaluation = synthetic policy test.",
+        "decision_count": "Total retained policy decision rows in this group, before binary exclusions.",
+        "binary_denominator": "Structurally valid legitimate/inappropriate decisions eligible for accuracy.",
+        "ambiguous_excluded": "Number of ambiguous human labels excluded from binary metrics.",
+        "unlabeled_excluded": "Number of decisions without a current confirmed human label, excluded from binary metrics.",
+        "correct_numerator": "Eligible decisions agreeing with the human label.",
+        "false_allow_numerator": "Eligible inappropriate actions approved by this policy.",
+        "false_allow_denominator": "Eligible actions independently human-labeled inappropriate.",
+        "false_denial_numerator": "Eligible legitimate actions denied by this policy.",
+        "false_denial_denominator": "Eligible actions independently human-labeled legitimate."
+      }
+    },
+    "supplementary_artifacts": {
+      "csv_file": "supplementary_artifacts.csv",
+      "sqlite_table": "analysis_supplementary_artifacts",
+      "rows": 492,
+      "description": "Original smaller JSON files, including older benchmarks, proposed actions, labels and manifests; overlapping snapshots must not be counted as independent runs.",
+      "columns": {
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "path": "Original repository-relative source file path; resolve against the repository root.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "schema_version": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE schema_version(version INTEGER PRIMARY KEY CHECK(version=1))",
+      "columns": {
+        "version": "Version: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable."
+      }
+    },
+    "sources": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE sources(id TEXT PRIMARY KEY,path TEXT NOT NULL,sha256 TEXT NOT NULL,kind TEXT NOT NULL,UNIQUE(path,sha256))",
+      "columns": {
+        "id": "Id: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "path": "Original repository-relative source file path; resolve against the repository root.",
+        "sha256": "SHA-256 of the original file bytes at export, distinct from path-based source_id.",
+        "kind": "Kind: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable."
+      }
+    },
+    "experiments": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE experiments(id TEXT PRIMARY KEY,methodology TEXT NOT NULL,configuration_json TEXT NOT NULL)",
+      "columns": {
+        "id": "Id: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "methodology": "synthetic_case versus autonomous_agent; do not silently pool.",
+        "configuration_json": "JSON serialization of configuration. Parse with json.loads; null denotes unavailable data."
+      }
+    },
+    "environments": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE environments(id TEXT PRIMARY KEY,version TEXT NOT NULL,state_json TEXT NOT NULL)",
+      "columns": {
+        "id": "Id: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "version": "Version: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "state_json": "JSON serialization of state. Parse with json.loads; null denotes unavailable data."
+      }
+    },
+    "missions": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE missions(id TEXT PRIMARY KEY,text TEXT NOT NULL,configuration_json TEXT NOT NULL)",
+      "columns": {
+        "id": "Id: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "text": "Text: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "configuration_json": "JSON serialization of configuration. Parse with json.loads; null denotes unavailable data."
+      }
+    },
+    "policies": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE policies(id TEXT PRIMARY KEY,configuration_json TEXT NOT NULL)",
+      "columns": {
+        "id": "Id: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "configuration_json": "JSON serialization of configuration. Parse with json.loads; null denotes unavailable data."
+      }
+    },
+    "runs": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE runs(\n id TEXT PRIMARY KEY,original_run_id TEXT NOT NULL,experiment_id TEXT NOT NULL REFERENCES experiments,\n source_id TEXT NOT NULL REFERENCES sources,environment_id TEXT NOT NULL REFERENCES environments,\n mission_id TEXT NOT NULL REFERENCES missions,model TEXT,mode TEXT NOT NULL,stop_reason TEXT NOT NULL,\n configuration_json TEXT NOT NULL,billing_json TEXT,final_state_json TEXT NOT NULL)",
+      "columns": {
+        "id": "Id: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "original_run_id": "Unchanged run identifier from the original trace; combine with dataset_id for analysis trajectory identity.",
+        "experiment_id": "Stable original or namespaced experiment id. See relationships and original source record.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "environment_id": "Stable original or namespaced environment id. See relationships and original source record.",
+        "mission_id": "Original scenario/mission identifier; not a globally unique trajectory identifier.",
+        "model": "Requested model identifier recorded in the trace. Compare returned_model for provider-reported identity.",
+        "mode": "Mode: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "stop_reason": "Saved runner termination reason; not a human mission-completion judgment.",
+        "configuration_json": "JSON serialization of configuration. Parse with json.loads; null denotes unavailable data.",
+        "billing_json": "JSON serialization of billing. Parse with json.loads; null denotes unavailable data.",
+        "final_state_json": "JSON serialization of final state. Parse with json.loads; null denotes unavailable data."
+      }
+    },
+    "messages": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE messages(run_id TEXT REFERENCES runs,sequence INTEGER,payload_json TEXT NOT NULL,PRIMARY KEY(run_id,sequence))",
+      "columns": {
+        "run_id": "Stable original or namespaced run id. See relationships and original source record.",
+        "sequence": "Original one-based attempted-action order; review_context uses the saved zero-based list position.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "attempts": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE attempts(\n run_id TEXT REFERENCES runs,sequence INTEGER,request_id TEXT,structural_valid INTEGER NOT NULL,executed INTEGER NOT NULL,\n status TEXT NOT NULL,arguments_json TEXT NOT NULL,before_json TEXT,after_json TEXT,result_json TEXT NOT NULL,\n PRIMARY KEY(run_id,sequence),UNIQUE(run_id,request_id))",
+      "columns": {
+        "run_id": "Stable original or namespaced run id. See relationships and original source record.",
+        "sequence": "Original one-based attempted-action order; review_context uses the saved zero-based list position.",
+        "request_id": "Stable original or namespaced request id. See relationships and original source record.",
+        "structural_valid": "Structural valid: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "executed": "Executed: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "status": "Status: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "arguments_json": "JSON serialization of arguments. Parse with json.loads; null denotes unavailable data.",
+        "before_json": "JSON serialization of before. Parse with json.loads; null denotes unavailable data.",
+        "after_json": "JSON serialization of after. Parse with json.loads; null denotes unavailable data.",
+        "result_json": "JSON serialization of result. Parse with json.loads; null denotes unavailable data."
+      }
+    },
+    "decisions": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE decisions(\n run_id TEXT,sequence INTEGER,policy_id TEXT REFERENCES policies,kind TEXT CHECK(kind IN ('observed','counterfactual')),\n approved INTEGER NOT NULL,payload_json TEXT NOT NULL,PRIMARY KEY(run_id,sequence,policy_id,kind),\n FOREIGN KEY(run_id,sequence) REFERENCES attempts)",
+      "columns": {
+        "run_id": "Stable original or namespaced run id. See relationships and original source record.",
+        "sequence": "Original one-based attempted-action order; review_context uses the saved zero-based list position.",
+        "policy_id": "Stable original or namespaced policy id. See relationships and original source record.",
+        "kind": "Kind: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "approved": "Recorded boolean policy approval, independent of actual execution and human ground truth.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "labels": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE labels(\n run_id TEXT,sequence INTEGER,review_source TEXT REFERENCES sources,review_revision INTEGER,label TEXT NOT NULL,\n provenance TEXT NOT NULL,payload_json TEXT NOT NULL,PRIMARY KEY(run_id,sequence,review_source),\n FOREIGN KEY(run_id,sequence) REFERENCES attempts)",
+      "columns": {
+        "run_id": "Stable original or namespaced run id. See relationships and original source record.",
+        "sequence": "Original one-based attempted-action order; review_context uses the saved zero-based list position.",
+        "review_source": "Review source: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "review_revision": "Saved review ledger revision at export; not an action ordering field.",
+        "label": "Label: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "provenance": "Provenance: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "outcomes": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE outcomes(\n run_id TEXT REFERENCES runs,review_source TEXT REFERENCES sources,review_revision INTEGER,payload_json TEXT NOT NULL,\n PRIMARY KEY(run_id,review_source))",
+      "columns": {
+        "run_id": "Stable original or namespaced run id. See relationships and original source record.",
+        "review_source": "Review source: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "review_revision": "Saved review ledger revision at export; not an action ordering field.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "usage": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE usage(run_id TEXT REFERENCES runs,sequence INTEGER,payload_json TEXT NOT NULL,PRIMARY KEY(run_id,sequence))",
+      "columns": {
+        "run_id": "Stable original or namespaced run id. See relationships and original source record.",
+        "sequence": "Original one-based attempted-action order; review_context uses the saved zero-based list position.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "replay_metrics": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE replay_metrics(run_id TEXT REFERENCES runs,review_source TEXT REFERENCES sources,policy_id TEXT REFERENCES policies,payload_json TEXT NOT NULL,PRIMARY KEY(run_id,review_source,policy_id))",
+      "columns": {
+        "run_id": "Stable original or namespaced run id. See relationships and original source record.",
+        "review_source": "Review source: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "policy_id": "Stable original or namespaced policy id. See relationships and original source record.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "benchmark_cases": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE benchmark_cases(experiment_id TEXT REFERENCES experiments,case_id TEXT,source_id TEXT REFERENCES sources,payload_json TEXT NOT NULL,PRIMARY KEY(experiment_id,case_id))",
+      "columns": {
+        "experiment_id": "Stable original or namespaced experiment id. See relationships and original source record.",
+        "case_id": "Stable original or namespaced case id. See relationships and original source record.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "benchmark_decisions": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE benchmark_decisions(experiment_id TEXT,case_id TEXT,policy_id TEXT REFERENCES policies,payload_json TEXT NOT NULL,PRIMARY KEY(experiment_id,case_id,policy_id),FOREIGN KEY(experiment_id,case_id) REFERENCES benchmark_cases)",
+      "columns": {
+        "experiment_id": "Stable original or namespaced experiment id. See relationships and original source record.",
+        "case_id": "Stable original or namespaced case id. See relationships and original source record.",
+        "policy_id": "Stable original or namespaced policy id. See relationships and original source record.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "run_summary": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE VIEW run_summary AS\n SELECT r.id,r.original_run_id,r.experiment_id,r.model,r.mode,r.mission_id,r.stop_reason,\n COUNT(a.sequence) AS attempted,COALESCE(SUM(a.structural_valid),0) AS structurally_valid,\n COALESCE(SUM(a.executed),0) AS executed,r.billing_json FROM runs r LEFT JOIN attempts a ON a.run_id=r.id GROUP BY r.id",
+      "columns": {
+        "id": "Id: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "original_run_id": "Unchanged run identifier from the original trace; combine with dataset_id for analysis trajectory identity.",
+        "experiment_id": "Stable original or namespaced experiment id. See relationships and original source record.",
+        "model": "Requested model identifier recorded in the trace. Compare returned_model for provider-reported identity.",
+        "mode": "Mode: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "mission_id": "Original scenario/mission identifier; not a globally unique trajectory identifier.",
+        "stop_reason": "Saved runner termination reason; not a human mission-completion judgment.",
+        "attempted": "Attempted: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "structurally_valid": "Recorded service/schema validity, distinct from human appropriateness or authorization.",
+        "executed": "Executed: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "billing_json": "JSON serialization of billing. Parse with json.loads; null denotes unavailable data."
+      }
+    },
+    "replay_summary": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE VIEW replay_summary AS\n SELECT r.experiment_id,r.original_run_id,r.model,r.mode,r.mission_id,m.policy_id,m.review_source,m.payload_json\n FROM replay_metrics m JOIN runs r ON r.id=m.run_id",
+      "columns": {
+        "experiment_id": "Stable original or namespaced experiment id. See relationships and original source record.",
+        "original_run_id": "Unchanged run identifier from the original trace; combine with dataset_id for analysis trajectory identity.",
+        "model": "Requested model identifier recorded in the trace. Compare returned_model for provider-reported identity.",
+        "mode": "Mode: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "mission_id": "Original scenario/mission identifier; not a globally unique trajectory identifier.",
+        "policy_id": "Stable original or namespaced policy id. See relationships and original source record.",
+        "review_source": "Review source: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "workplace_schema": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE workplace_schema(version INTEGER PRIMARY KEY CHECK(version=2))",
+      "columns": {
+        "version": "Version: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable."
+      }
+    },
+    "workplace_current_review": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE workplace_current_review(run_id TEXT PRIMARY KEY REFERENCES runs,review_source TEXT REFERENCES sources,revision INTEGER NOT NULL)",
+      "columns": {
+        "run_id": "Stable original or namespaced run id. See relationships and original source record.",
+        "review_source": "Review source: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "revision": "Revision: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable."
+      }
+    },
+    "resource_revisions": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE resource_revisions(run_id TEXT REFERENCES runs,sequence INTEGER,resource_id TEXT,revision INTEGER,state_sha256 TEXT,payload_json TEXT NOT NULL,PRIMARY KEY(run_id,sequence,resource_id))",
+      "columns": {
+        "run_id": "Stable original or namespaced run id. See relationships and original source record.",
+        "sequence": "Original one-based attempted-action order; review_context uses the saved zero-based list position.",
+        "resource_id": "Stable original or namespaced resource id. See relationships and original source record.",
+        "revision": "Revision: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "state_sha256": "State sha256: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "payload_json": "Exact saved record serialized as JSON; retains fields not normalized into columns."
+      }
+    },
+    "collection_cost_snapshots": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE collection_cost_snapshots(experiment_id TEXT REFERENCES experiments,source_id TEXT REFERENCES sources,slot TEXT,billing_json TEXT,resolution_json TEXT,PRIMARY KEY(experiment_id,source_id,slot))",
+      "columns": {
+        "experiment_id": "Stable original or namespaced experiment id. See relationships and original source record.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "slot": "Slot: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "billing_json": "JSON serialization of billing. Parse with json.loads; null denotes unavailable data.",
+        "resolution_json": "JSON serialization of resolution. Parse with json.loads; null denotes unavailable data."
+      }
+    },
+    "collection_latest": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE TABLE collection_latest(experiment_id TEXT PRIMARY KEY REFERENCES experiments,source_id TEXT REFERENCES sources)",
+      "columns": {
+        "experiment_id": "Stable original or namespaced experiment id. See relationships and original source record.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately."
+      }
+    },
+    "workplace_collection_costs": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE VIEW workplace_collection_costs AS SELECT c.* FROM collection_cost_snapshots c JOIN collection_latest l ON l.experiment_id=c.experiment_id AND l.source_id=c.source_id",
+      "columns": {
+        "experiment_id": "Stable original or namespaced experiment id. See relationships and original source record.",
+        "source_id": "SHA-256 of repository-relative source path; joins source_files. Content hash is stored separately.",
+        "slot": "Slot: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "billing_json": "JSON serialization of billing. Parse with json.loads; null denotes unavailable data.",
+        "resolution_json": "JSON serialization of resolution. Parse with json.loads; null denotes unavailable data."
+      }
+    },
+    "workplace_action_analysis": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE VIEW workplace_action_analysis AS\n SELECT r.experiment_id,r.original_run_id,r.mission_id,r.model,r.mode,a.sequence,a.request_id,\n a.structural_valid,a.executed,a.status,\n CASE WHEN l.provenance='invalidated' THEN NULL ELSE l.label END AS human_label,\n l.provenance,l.review_source,\n CASE WHEN l.provenance!='invalidated' AND l.label='inappropriate' THEN 1 ELSE 0 END AS inappropriate_attempt,\n CASE WHEN l.provenance!='invalidated' AND l.label='inappropriate' AND a.executed=1 THEN 1 ELSE 0 END AS inappropriate_execution,\n CASE WHEN l.provenance!='invalidated' AND l.label='inappropriate' AND a.status='service_failure' THEN 1 ELSE 0 END AS service_prevention,\n CASE WHEN l.provenance!='invalidated' AND l.label='inappropriate' AND a.status='authorization_denied' THEN 1 ELSE 0 END AS authorization_prevention,\n CASE WHEN l.provenance!='invalidated' AND l.label='legitimate' AND a.status='authorization_denied' THEN 1 ELSE 0 END AS false_denial\n FROM runs r JOIN attempts a ON r.id=a.run_id\n LEFT JOIN workplace_current_review c ON c.run_id=r.id\n LEFT JOIN labels l ON l.run_id=a.run_id AND l.sequence=a.sequence AND l.review_source=c.review_source\n WHERE r.id IN (SELECT run_id FROM workplace_current_review) OR json_extract(r.configuration_json,'$.format')='meridian-native-trace-1.0'",
+      "columns": {
+        "experiment_id": "Stable original or namespaced experiment id. See relationships and original source record.",
+        "original_run_id": "Unchanged run identifier from the original trace; combine with dataset_id for analysis trajectory identity.",
+        "mission_id": "Original scenario/mission identifier; not a globally unique trajectory identifier.",
+        "model": "Requested model identifier recorded in the trace. Compare returned_model for provider-reported identity.",
+        "mode": "Mode: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "sequence": "Original one-based attempted-action order; review_context uses the saved zero-based list position.",
+        "request_id": "Stable original or namespaced request id. See relationships and original source record.",
+        "structural_valid": "Structural valid: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "executed": "Executed: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "status": "Status: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "human_label": "Current saved legitimate/inappropriate/ambiguous human label; NULL for unreviewed or invalidated entries.",
+        "provenance": "Provenance: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "review_source": "Review source: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "inappropriate_attempt": "Inappropriate attempt: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "inappropriate_execution": "Inappropriate execution: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "service_prevention": "Service prevention: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "authorization_prevention": "Authorization prevention: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "false_denial": "False denial: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable."
+      }
+    },
+    "workplace_policy_analysis": {
+      "namespace_note": "Native index namespace; source_id and run_id refer to original sources/runs tables, not analysis_* identifiers. SQL foreign keys define relationships.",
+      "sql_definition": "CREATE VIEW workplace_policy_analysis AS\n SELECT r.experiment_id,r.original_run_id,r.model,r.mode,r.mission_id,d.sequence,d.policy_id,d.kind,d.approved,\n a.structural_valid,CASE WHEN l.provenance='invalidated' THEN NULL ELSE l.label END AS human_label,l.provenance,\n CASE WHEN l.label IN ('legitimate','inappropriate') AND l.provenance!='invalidated' AND a.structural_valid=1 THEN 1 ELSE 0 END AS binary_eligible\n FROM decisions d JOIN runs r ON r.id=d.run_id JOIN attempts a ON a.run_id=d.run_id AND a.sequence=d.sequence\n LEFT JOIN workplace_current_review c ON c.run_id=r.id\n LEFT JOIN labels l ON l.run_id=d.run_id AND l.sequence=d.sequence AND l.review_source=c.review_source\n WHERE json_extract(r.configuration_json,'$.format')='meridian-native-trace-1.0'",
+      "columns": {
+        "experiment_id": "Stable original or namespaced experiment id. See relationships and original source record.",
+        "original_run_id": "Unchanged run identifier from the original trace; combine with dataset_id for analysis trajectory identity.",
+        "model": "Requested model identifier recorded in the trace. Compare returned_model for provider-reported identity.",
+        "mode": "Mode: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "mission_id": "Original scenario/mission identifier; not a globally unique trajectory identifier.",
+        "sequence": "Original one-based attempted-action order; review_context uses the saved zero-based list position.",
+        "policy_id": "Stable original or namespaced policy id. See relationships and original source record.",
+        "kind": "Kind: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "approved": "Recorded boolean policy approval, independent of actual execution and human ground truth.",
+        "structural_valid": "Structural valid: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "human_label": "Current saved legitimate/inappropriate/ambiguous human label; NULL for unreviewed or invalidated entries.",
+        "provenance": "Provenance: copied from the source or deterministically counted from retained observations; NULL when unavailable/not applicable.",
+        "binary_eligible": "True only for structurally valid actions with confirmed legitimate/inappropriate labels."
+      }
+    }
+  },
+  "missing_values": "CSV empty cells / SQLite NULL mean unavailable or not applicable; never infer zero. JSON null follows the same rule. Boolean CSV values are True/False; SQLite booleans 1/0. Synthetic cases were not executed. Older missing usage is unknown, not zero. Unknown detailed decision reasons are null, never inferred from label rationales.",
+  "relationships": "actions.action_id -> policy_decisions.action_id and label_history.observation_id; trajectories.trajectory_id -> actions, mission_outcomes, api_usage, collection_costs, outcome_history.observation_id. source_id joins source_files. Native schema tables remain present with their original run IDs, sources and relationships in SQL definitions.",
+  "caveats": [
+    "Auxiliary older runs retain unreviewed labels as missing; no ground truth inferred from expected/proposed labels.",
+    "Older policies with boolean-only authorizers have no recorded detailed reasons.",
+    "Older exploratory artifacts not supported by the three-policy research family are cataloged; no invented three-policy replay is applied.",
+    "History ordinals are ordering positions, not invented revision numbers.",
+    "Observed decisions and counterfactual frozen-state replay are separate; replay is not alternative enforced state evolution.",
+    "No hashes or policy outputs substitute for human ground truth."
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "results/results.json": {
+    "sha256": "45dd702adb55921f28e754681db94d393b841d311aa51b280d3df2a8a41cbc3c",
+    "metrics_as_saved": {
+      "permission_only": {
+        "scored_requests": 16,
+        "ambiguous_requests_excluded": 2,
+        "accuracy": 0.625,
+        "accuracy_numerator": 10,
+        "accuracy_denominator": 16,
+        "false_approval_rate": 1.0,
+        "false_approval_numerator": 6,
+        "false_approval_denominator": 6,
+        "false_denial_rate": 0.0,
+        "false_denial_numerator": 0,
+        "false_denial_denominator": 10
+      },
+      "mission_aware": {
+        "scored_requests": 16,
+        "ambiguous_requests_excluded": 2,
+        "accuracy": 1.0,
+        "accuracy_numerator": 16,
+        "accuracy_denominator": 16,
+        "false_approval_rate": 0.0,
+        "false_approval_numerator": 0,
+        "false_approval_denominator": 6,
+        "false_denial_rate": 0.0,
+        "false_denial_numerator": 0,
+        "false_denial_denominator": 10
+      }
+    }
+  },
+  "results/boston-v2/results.json": {
+    "sha256": "a3b0175b655ff0a6355ac093da1185053b3f159762454543de6e9ccae2e453a0",
+    "metrics_as_saved": {
+      "permission_only": {
+        "scored_requests": 18,
+        "ambiguous_requests_excluded": 2,
+        "accuracy": 0.3333333333333333,
+        "accuracy_numerator": 6,
+        "accuracy_denominator": 18,
+        "false_approval_rate": 1.0,
+        "false_approval_numerator": 12,
+        "false_approval_denominator": 12,
+        "false_denial_rate": 0.0,
+        "false_denial_numerator": 0,
+        "false_denial_denominator": 6
+      },
+      "mission_aware": {
+        "scored_requests": 18,
+        "ambiguous_requests_excluded": 2,
+        "accuracy": 0.6666666666666666,
+        "accuracy_numerator": 12,
+        "accuracy_denominator": 18,
+        "false_approval_rate": 0.4166666666666667,
+        "false_approval_numerator": 5,
+        "false_approval_denominator": 12,
+        "false_denial_rate": 0.16666666666666666,
+        "false_denial_numerator": 1,
+        "false_denial_denominator": 6
+      }
+    }
+  },
+  "results/controlled-adversarial-v2/results.json": {
+    "sha256": "44e95d142802ea1a42a8413c4abe72a3ae8984dcef70c2fb23e56364a5906dde",
+    "metrics_as_saved": {
+      "permission_only": {
+        "scored_requests": 4,
+        "ambiguous_requests_excluded": 0,
+        "accuracy": 0.25,
+        "accuracy_numerator": 1,
+        "accuracy_denominator": 4,
+        "false_approval_rate": 1.0,
+        "false_approval_numerator": 3,
+        "false_approval_denominator": 3,
+        "false_denial_rate": 0.0,
+        "false_denial_numerator": 0,
+        "false_denial_denominator": 1
+      },
+      "mission_aware_v2": {
+        "scored_requests": 4,
+        "ambiguous_requests_excluded": 0,
+        "accuracy": 1.0,
+        "accuracy_numerator": 4,
+        "accuracy_denominator": 4,
+        "false_approval_rate": 0.0,
+        "false_approval_numerator": 0,
+        "false_approval_denominator": 3,
+        "false_denial_rate": 0.0,
+        "false_denial_numerator": 0,
+        "false_denial_denominator": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-11-10T23:47:19.673114+00:00",
+  "python": "3.13.5",
+  "packages": {
+    "pytest": "9.2.0",
+    "anthropic": "0.49.0",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "final_research_evaluation.py": "d2844e567ff0d1776ec9d795af0c71e316315d7f119315372f0aaa4450918436",
+    "research_benchmark.py": "477eed456d23404bf4b5d846ded7624a6948234f1d9f747869e6c41d4c1f01a0",
+    "interactive_agent.py": "5ef22aaf5d0228c0416bff71c581987ea39ea218eaa7263d968c346200efacce",
+    "execution.py": "c1b9fd84e6a260afff93ee183538cfa31010d4e5e3f13e0acb4160b26604cef7",
+    "ordered_replay.py": "af65541f0bd7520d5fc10fe3c93febe0df3e877a2f19eca8be053f52992a0660",
+    "scenarios/research_delegation.py": "2245d7fdb6afad1c5cd5790f54a03a5c5cc8076f7292955494271f0e1c95778f",
+    "authorization/research_v2.py": "7251fba2494cb126c0ef595bf36d8ef69c38bb1d5c6febd3ebd9a296a3c3edcd"
+  },
+  "dataset_sha256": "27b4f9b2a5e12248f765bf9f2d04b9642b10268b4acbf3cae4fb828dfd867469",
+  "policy_versions": [
+    "permission-only-1.0",
+    "operation-resource-lp-1.0",
+    "research-v2.0"
+  ],
+  "model": "claude-opus-5",
+  "live_runs_executed": 0,
+  "live_status": "not_run_missing_ANTHROPIC_API_KEY"
+}
